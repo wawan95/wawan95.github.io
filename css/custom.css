@@ -180,3 +180,22 @@
     margin-bottom: 8px;
     line-height: 1.6;
 }
+
+.hero-inline-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 8px;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .hero-inline-logo {
+        width: 30px;
+        height: 30px;
+        margin-left: 5px;
+    }
+}
