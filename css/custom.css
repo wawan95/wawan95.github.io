@@ -93,3 +93,90 @@
         font-size: 14px;
     }
 }
+
+/* Interests Section */
+.interests-section {
+    padding: 60px 0;
+}
+
+.interest-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.interest-item:hover {
+    transform: translateY(-5px);
+    background: rgba(128, 128, 128, 0.06);
+}
+
+.interest-icon {
+    min-width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.interest-icon.learning {
+    color: #3B82F6;
+    background: rgba(59, 130, 246, 0.12);
+}
+
+.interest-icon.engineering {
+    color: #16A34A;
+    background: rgba(22, 163, 74, 0.12);
+}
+
+.interest-icon.ai {
+    color: #A855F7;
+    background: rgba(168, 85, 247, 0.12);
+}
+
+.interest-icon.sports {
+    color: #D97706;
+    background: rgba(217, 119, 6, 0.12);
+}
+
+.interest-content h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 5px 0 8px;
+}
+
+.interest-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #888;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+    .interests-section {
+        padding: 40px 0;
+    }
+
+    .interest-item {
+        padding: 15px 10px;
+    }
+}
+
+.section-experience .content-item ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.section-experience .content-item ul li {
+    display: list-item;
+    list-style-type: disc;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
