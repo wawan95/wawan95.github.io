@@ -5,9 +5,9 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!element) return;
 
     const phrases = [
-        "Full-Stack Development",
-        "QA Automation",
-        "Exploring AI Engineering"
+        "Software Engineer",
+        "Exploring AI Engineering",
+        "Lifelong Learner"
     ];
 
     let phraseIndex = 0;
