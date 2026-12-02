@@ -290,3 +290,52 @@
 .trending-bg {
     background-color: #eef5f0;
 }
+
+
+/* =====================================
+   RESPONSIVE RESUME BUTTONS
+===================================== */
+
+.resume-wrapper .row > .col-xs-12.col-sm-6 .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 16px;
+
+    text-align: center;
+    white-space: normal;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+
+    box-sizing: border-box;
+}
+
+.resume-wrapper .row > .col-xs-12.col-sm-6 .btn i {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+/* Tablet and mobile */
+@media (max-width: 991px) {
+    .resume-wrapper .row > .col-xs-12.col-sm-6 {
+        float: none;
+        width: 100%;
+    }
+
+    .resume-wrapper .row > .col-xs-12.col-sm-6 + .col-xs-12.col-sm-6 {
+        margin-top: 12px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+    .resume-wrapper .row > .col-xs-12.col-sm-6 .btn {
+        min-height: 48px;
+        padding: 11px 14px;
+        font-size: 14px;
+    }
+}
