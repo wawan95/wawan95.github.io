@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-12-02T06:38:29.863Z",
+  "isDemo": false,
+  "rankingMethod": "freshness-relevance-cross-source",
+  "articles": [
+    {
+      "title": "Prabowo targetkan RI berhenti impor BBM dalam 3--4 tahun ke depan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5892907/prabowo-targetkan-ri-berhenti-impor-bbm-dalam-3-4-tahun-ke-depan",
+      "publishedAt": "2026-12-02T05:44:30.000Z",
+      "category": "Ekonomi",
+      "trendScore": 99,
+      "coverageCount": 3
+    },
+    {
+      "title": "Presiden Prabowo Subianto panen bawang putih di Sembalun Lombok Timur",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/foto/5893043/presiden-prabowo-subianto-panen-bawang-putih-di-sembalun-lombok-timur",
+      "publishedAt": "2026-12-02T06:23:08.000Z",
+      "category": "Nasional",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Telkom Lanjutkan Streamlining demi Bisnis Grup yang Lebih Kompetitif",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261202123115-625-1434062/telkom-lanjutkan-streamlining-demi-bisnis-grup-yang-lebih-kompetitif",
+      "publishedAt": "2026-12-02T05:58:17.000Z",
+      "category": "Ekonomi",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Prabowo: Target Indonesia tak impor bawang putih-gula dalam 2-3 tahun",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5892887/prabowo-target-indonesia-tak-impor-bawang-putih-gula-dalam-2-3-tahun",
+      "publishedAt": "2026-12-02T05:39:47.000Z",
+      "category": "Nasional",
+      "trendScore": 86,
+      "coverageCount": 2
+    }
+  ]
+}
