@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-02T12:47:48.404Z",
+  "updatedAt": "2026-12-02T18:01:43.722Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Xiaomi 18 Pro series siap debut di Indonesia 9 Desember 2026",
+      "title": "DJBC Bali Nusra pisah wilayah mulai 2027, NTT punya Kanwil sendiri",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5894435/xiaomi-18-pro-series-siap-debut-di-indonesia-9-desember-2026",
-      "publishedAt": "2026-12-02T12:27:29.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
+      "url": "https://www.antaranews.com/video/5895015/djbc-bali-nusra-pisah-wilayah-mulai-2027-ntt-punya-kanwil-sendiri",
+      "publishedAt": "2026-12-02T16:36:07.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Penerimaan Bea Cukai Bali Nusra capai Rp2,96 T, lampaui target 2026",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5894891/penerimaan-bea-cukai-bali-nusra-capai-rp296-t-lampaui-target-2026",
+      "publishedAt": "2026-12-02T15:12:26.000Z",
+      "category": "Teknologi",
+      "trendScore": 84,
       "coverageCount": 2
     },
     {
@@ -18,7 +27,7 @@
       "url": "https://www.cnnindonesia.com/ekonomi/20261202181351-78-1434260/satgas-pasti-ojk-tutup-23-pergadaian-ilegal-ini-daftarnya",
       "publishedAt": "2026-12-02T11:26:43.000Z",
       "category": "Teknologi",
-      "trendScore": 86,
+      "trendScore": 79,
       "coverageCount": 2
     },
     {
@@ -27,16 +36,7 @@
       "url": "https://www.cnbcindonesia.com/news/20261202164911-8-790577/video-andi-amran-sulaiman-cawapres-no-urut-1-dan-sugiono-no-urut-2",
       "publishedAt": "2026-12-02T10:21:57.000Z",
       "category": "Teknologi",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "Amran dan Sugiono Teken Pakta Integritas Tak Mundur sebagai Cawapres",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261202164127-32-1434203/isi-pakta-integritas-yang-ditandatangani-sugiono-dan-amran",
-      "publishedAt": "2026-12-02T09:45:55.000Z",
-      "category": "Teknologi",
-      "trendScore": 84,
+      "trendScore": 78,
       "coverageCount": 2
     }
   ]
