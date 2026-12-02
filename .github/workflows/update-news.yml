@@ -3,7 +3,7 @@ name: Update Trending Indonesia News
 
 on:
   schedule:
-    - cron: "23 */3 * * *"
+    - cron: "*/5 * * * *"
 
   workflow_dispatch:
 
