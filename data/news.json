@@ -1,16 +1,25 @@
 {
-  "updatedAt": "2026-12-02T06:38:29.863Z",
+  "updatedAt": "2026-12-02T07:13:54.737Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Prabowo targetkan RI berhenti impor BBM dalam 3--4 tahun ke depan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5892907/prabowo-targetkan-ri-berhenti-impor-bbm-dalam-3-4-tahun-ke-depan",
-      "publishedAt": "2026-12-02T05:44:30.000Z",
-      "category": "Ekonomi",
-      "trendScore": 99,
-      "coverageCount": 3
+      "title": "Kabakom: Orang yang Paling Disayang Presiden Saat Ini adalah Kapolri",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261202133631-32-1434092/kabakom-orang-yang-paling-disayang-presiden-saat-ini-adalah-kapolri",
+      "publishedAt": "2026-12-02T06:58:50.000Z",
+      "category": "Nasional",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Prabowo: Banyak Bangsa Asing Heran Polisi di RI Ikut Tanam Jagung",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261202131146-20-1434078/prabowo-banyak-bangsa-asing-heran-polisi-di-ri-ikut-tanam-jagung",
+      "publishedAt": "2026-12-02T06:39:29.000Z",
+      "category": "Nasional",
+      "trendScore": 87,
+      "coverageCount": 2
     },
     {
       "title": "Presiden Prabowo Subianto panen bawang putih di Sembalun Lombok Timur",
@@ -18,24 +27,15 @@
       "url": "https://www.antaranews.com/foto/5893043/presiden-prabowo-subianto-panen-bawang-putih-di-sembalun-lombok-timur",
       "publishedAt": "2026-12-02T06:23:08.000Z",
       "category": "Nasional",
-      "trendScore": 87,
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Telkom Lanjutkan Streamlining demi Bisnis Grup yang Lebih Kompetitif",
+      "title": "Prabowo Pede RI Tak Impor BBM Lagi dalam 4 Tahun",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261202123115-625-1434062/telkom-lanjutkan-streamlining-demi-bisnis-grup-yang-lebih-kompetitif",
-      "publishedAt": "2026-12-02T05:58:17.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261202125601-532-1434073/prabowo-pede-ri-tak-impor-bbm-lagi-dalam-4-tahun",
+      "publishedAt": "2026-12-02T06:13:21.000Z",
       "category": "Ekonomi",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Prabowo: Target Indonesia tak impor bawang putih-gula dalam 2-3 tahun",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5892887/prabowo-target-indonesia-tak-impor-bawang-putih-gula-dalam-2-3-tahun",
-      "publishedAt": "2026-12-02T05:39:47.000Z",
-      "category": "Nasional",
       "trendScore": 86,
       "coverageCount": 2
     }
