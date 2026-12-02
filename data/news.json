@@ -1,25 +1,16 @@
 {
-  "updatedAt": "2026-12-02T18:20:05.540Z",
+  "updatedAt": "2026-12-02T21:01:01.866Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "DJBC Bali Nusra pisah wilayah mulai 2027, NTT punya Kanwil sendiri",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5895015/djbc-bali-nusra-pisah-wilayah-mulai-2027-ntt-punya-kanwil-sendiri",
-      "publishedAt": "2026-12-02T16:36:07.000Z",
-      "category": "Teknologi",
-      "trendScore": 85,
-      "coverageCount": 2
-    },
-    {
-      "title": "Satgas PASTI OJK Tutup 23 Pergadaian Ilegal, Ini Daftarnya",
+      "title": "Alasan Prabowo Minta Penambahan 70 Ribu Polisi Kehutanan",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261202181351-78-1434260/satgas-pasti-ojk-tutup-23-pergadaian-ilegal-ini-daftarnya",
-      "publishedAt": "2026-12-02T11:26:43.000Z",
-      "category": "Teknologi",
-      "trendScore": 79,
-      "coverageCount": 2
+      "url": "https://www.cnnindonesia.com/nasional/20261202145252-20-1434135/alasan-prabowo-minta-penambahan-70-ribu-polisi-kehutanan",
+      "publishedAt": "2026-12-02T20:02:33.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
     },
     {
       "title": "Video: Andi Amran Sulaiman Cawapres No. Urut 1 dan Sugiono No. Urut 2",
@@ -27,16 +18,25 @@
       "url": "https://www.cnbcindonesia.com/news/20261202164911-8-790577/video-andi-amran-sulaiman-cawapres-no-urut-1-dan-sugiono-no-urut-2",
       "publishedAt": "2026-12-02T10:21:57.000Z",
       "category": "Teknologi",
-      "trendScore": 78,
+      "trendScore": 74,
       "coverageCount": 2
     },
     {
-      "title": "Tiga Kementerian bersinergi perkuat perlindungan pekerja migran",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5895107/tiga-kementerian-bersinergi-perkuat-perlindungan-pekerja-migran",
-      "publishedAt": "2026-12-02T18:13:51.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
+      "title": "Neymar Cerita Cekcok dengan Mbappe Mulai Setelah Messi Tiba di PSG",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261202142424-142-1434118/neymar-cerita-cekcok-dengan-mbappe-mulai-setelah-messi-tiba-di-psg",
+      "publishedAt": "2026-12-02T19:45:37.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Gempar Saat Debut, Kapan Jadwal Boy Arnez Main Lagi di Liga Korea?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261202150226-178-1434147/gempar-saat-debut-kapan-jadwal-boy-arnez-main-lagi-di-liga-korea",
+      "publishedAt": "2026-12-02T18:15:11.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
