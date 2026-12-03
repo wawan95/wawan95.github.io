@@ -514,3 +514,34 @@
         padding: 6px 10px;
     }
 }
+/* Main Navigation */
+.site-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 12px 24px;
+    margin: 0 auto 25px;
+    width: fit-content;
+    background: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 30px;
+    position: relative;
+    z-index: 10;
+
+    /* Geser navigasi saja */
+    transform: translateY(15px);
+}
+
+.site-nav a {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-nav a:hover,
+.site-nav a.active {
+    color: #38bdf8;
+}
