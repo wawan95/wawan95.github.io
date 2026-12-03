@@ -12,7 +12,7 @@ const parser = new Parser({
 
 const OUTPUT_FILE = path.resolve("data/news.json");
 const MAX_AGE_HOURS = 48;
-const MAX_ARTICLES = 4;
+const MAX_ARTICLES = 6;
 
 const FEEDS = [
     {
