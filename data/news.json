@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-03T02:11:19.132Z",
+  "updatedAt": "2026-12-03T04:11:19.424Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Rupiah pada Kamis pagi menguat Rp18.421 per dolar AS",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5895339/rupiah-pada-kamis-pagi-menguat-rp18421-per-dolar-as",
-      "publishedAt": "2026-12-03T02:08:25.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Isuzu siapkan strategi bisnis hadapi zero ODOL 2027",
-      "source": "ANTARA",
-      "url": "https://otomotif.antaranews.com/berita/5895323/isuzu-siapkan-strategi-bisnis-hadapi-zero-odol-2027",
-      "publishedAt": "2026-12-03T01:59:46.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Toyota Veloz hybrid raih gelar mobil terbaik FCOTY 2026",
-      "source": "ANTARA",
-      "url": "https://otomotif.antaranews.com/berita/5895311/toyota-veloz-hybrid-raih-gelar-mobil-terbaik-fcoty-2026",
-      "publishedAt": "2026-12-03T01:51:35.000Z",
+      "title": "Trailer Star Wars: Starfighter Cetak Rekor 126 Juta Penonton",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/hiburan/20261203102908-220-1434453/lampaui-the-last-jedi-trailer-starfighter-cetak-rekor-star-wars",
+      "publishedAt": "2026-12-03T04:00:11.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Rupiah Dibuka di Rp18.390 per Dolar AS",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20261203085356-17-790694/rupiah-dibuka-di-rp18390-per-dolar-as",
-      "publishedAt": "2026-12-03T02:08:02.000Z",
+      "title": "Harga Minyak Dunia Naik Tembus US$95, Serangan Iran Bikin Pasar Waswas",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203105122-85-1434461/harga-minyak-dunia-naik-tembus-us-95-serangan-iran-bikin-pasar-waswas",
+      "publishedAt": "2026-12-03T03:58:24.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Rapor Hakim Danish di Moto3 2026: 2 Podium, 4 Kali Gagal Raih Poin",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261203083941-156-1434401/rapor-hakim-danish-di-moto3-2026-2-podium-4-kali-gagal-raih-poin",
+      "publishedAt": "2026-12-03T03:50:01.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Prabowo Heran Ekonomi RI Tumbuh 5% Tetapi Rakyat Miskin Tak Berkurang",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203103753-532-1434456/prabowo-heran-ekonomi-ri-tumbuh-5-tetapi-rakyat-miskin-tak-berkurang",
+      "publishedAt": "2026-12-03T03:48:55.000Z",
       "category": "Ekonomi",
       "trendScore": 75,
       "coverageCount": 1
