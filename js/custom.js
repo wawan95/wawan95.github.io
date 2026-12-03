@@ -43,8 +43,7 @@ document.addEventListener("DOMContentLoaded", function () {
     typeEffect();
 });
 
-// khusus buat news
-
+// khusus buat Trending news start
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -52,6 +51,10 @@ document.addEventListener("DOMContentLoaded", function () {
     const updatedElement = document.getElementById("trending-last-updated");
 
     if (!container) return;
+
+    const ARTICLES_PER_PAGE = 3;
+    let currentPage = 1;
+    let articles = [];
 
     function escapeHTML(value) {
         return String(value ?? "").replace(/[&<>"']/g, function (char) {
@@ -92,6 +95,106 @@ document.addEventListener("DOMContentLoaded", function () {
         }).format(date) + " WIB";
     }
 
+    function renderNews() {
+
+        const startIndex = (currentPage - 1) * ARTICLES_PER_PAGE;
+        const visibleArticles = articles.slice(
+            startIndex,
+            startIndex + ARTICLES_PER_PAGE
+        );
+
+        container.innerHTML = visibleArticles.map((item, index) => {
+
+            const url = safeURL(item.url);
+            const articleNumber = startIndex + index + 1;
+
+            return `
+                <div class="content-item">
+
+                    <span class="trending-news-category">
+                        ${escapeHTML(item.category || "General")}
+                    </span>
+
+                    <h3 class="trending-news-title">
+                        <a href="${escapeHTML(url)}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            ${escapeHTML(item.title)}
+                        </a>
+                    </h3>
+
+                    <div class="trending-news-meta">
+                        <span>
+                            <i class="fa fa-newspaper-o"></i>
+                            ${escapeHTML(item.source || "News source")}
+                        </span>
+
+                        <span>
+                            <i class="fa fa-clock-o"></i>
+                            ${formatDate(item.publishedAt)}
+                        </span>
+
+                        <span>
+                            <i class="fa fa-line-chart"></i>
+                            #${String(articleNumber).padStart(2, "0")}
+                        </span>
+                    </div>
+
+                </div>
+            `;
+        }).join("");
+
+        renderPagination();
+    }
+
+    function renderPagination() {
+
+        const totalPages = Math.ceil(
+            articles.length / ARTICLES_PER_PAGE
+        );
+
+        let pagination = document.getElementById(
+            "trending-news-pagination"
+        );
+
+        if (!pagination) {
+            pagination = document.createElement("div");
+            pagination.id = "trending-news-pagination";
+            pagination.className = "trending-news-pagination";
+
+            container.insertAdjacentElement("afterend", pagination);
+        }
+
+        if (totalPages <= 1) {
+            pagination.innerHTML = "";
+            return;
+        }
+
+        let buttons = "";
+
+        for (let page = 1; page <= totalPages; page++) {
+            buttons += `
+                <button
+                    type="button"
+                    class="news-page-btn ${page === currentPage ? "active" : ""}"
+                    data-page="${page}"
+                    aria-label="Go to news page ${page}"
+                    aria-current="${page === currentPage ? "page" : "false"}">
+                    ${page}
+                </button>
+            `;
+        }
+
+        pagination.innerHTML = buttons;
+
+        pagination.querySelectorAll(".news-page-btn").forEach(button => {
+            button.addEventListener("click", function () {
+                currentPage = Number(this.dataset.page);
+                renderNews();
+            });
+        });
+    }
+
     fetch("data/news.json")
         .then(response => {
             if (!response.ok) throw new Error("News data unavailable");
@@ -103,7 +206,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 throw new Error("Invalid news data");
             }
 
-            const articles = data.articles
+            articles = data.articles
                 .filter(item => item.title && safeURL(item.url))
                 .sort((a, b) => {
                     const scoreA = Number(a.trendScore) || 0;
@@ -111,7 +214,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
                     return scoreB - scoreA;
                 })
-                .slice(0, 4);
+                .slice(0, 6);
 
             if (articles.length === 0) {
                 container.innerHTML = `
@@ -122,45 +225,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 return;
             }
 
-            container.innerHTML = articles.map((item, index) => {
-
-                const url = safeURL(item.url);
-
-                return `
-                    <div class="content-item">
-
-                        <span class="trending-news-category">
-                            ${escapeHTML(item.category || "General")}
-                        </span>
-
-                        <h3 class="trending-news-title">
-                            <a href="${escapeHTML(url)}"
-                               target="_blank"
-                               rel="noopener noreferrer">
-                                ${escapeHTML(item.title)}
-                            </a>
-                        </h3>
-
-                        <div class="trending-news-meta">
-                            <span>
-                                <i class="fa fa-newspaper-o"></i>
-                                ${escapeHTML(item.source || "News source")}
-                            </span>
-
-                            <span>
-                                <i class="fa fa-clock-o"></i>
-                                ${formatDate(item.publishedAt)}
-                            </span>
-
-                            <span>
-                                <i class="fa fa-line-chart"></i>
-                                #${String(index + 1).padStart(2, "0")}
-                            </span>
-                        </div>
-
-                    </div>
-                `;
-            }).join("");
+            renderNews();
 
             if (updatedElement && data.updatedAt) {
                 updatedElement.textContent =
@@ -179,5 +244,6 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
 });
+
 
 // END SECTION NEWS
