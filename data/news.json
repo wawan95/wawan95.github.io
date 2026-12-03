@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-03T16:39:29.114Z",
+  "updatedAt": "2026-12-03T19:36:03.659Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Menkeu ingin perusahaan Danantara mengoptimalkan laba untuk investasi",
+      "title": "SIG raih Platinum-Gold ASRRAT berkat transparansi dan kredibilitas ESG",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897655/menkeu-ingin-perusahaan-danantara-mengoptimalkan-laba-untuk-investasi",
-      "publishedAt": "2026-12-03T16:35:45.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "PDIP desak pemulihan situasi usai kericuhan Kendari dan Papua",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897651/pdip-desak-pemulihan-situasi-usai-kericuhan-kendari-dan-papua",
-      "publishedAt": "2026-12-03T16:34:26.000Z",
+      "url": "https://www.antaranews.com/berita/5897719/sig-raih-platinum-gold-asrrat-berkat-transparansi-dan-kredibilitas-esg",
+      "publishedAt": "2026-12-03T18:14:20.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "Dubes: Italia siap transfer teknologi tingkatkan daya saing kopi RI",
+      "title": "Polrestabes Medan sita 68 ton balpres dari gudang pakaian ilegal",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897647/dubes-italia-siap-transfer-teknologi-tingkatkan-daya-saing-kopi-ri",
-      "publishedAt": "2026-12-03T16:30:19.000Z",
+      "url": "https://www.antaranews.com/video/5897691/polrestabes-medan-sita-68-ton-balpres-dari-gudang-pakaian-ilegal",
+      "publishedAt": "2026-12-03T17:35:49.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 72,
       "coverageCount": 1
     },
     {
-      "title": "Jerman dukung RI tambah pesawat angkut militer Airbus A400M",
+      "title": "Politikus sosialis Prancis mundur dari bursa capres 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897643/jerman-dukung-ri-tambah-pesawat-angkut-militer-airbus-a400m",
-      "publishedAt": "2026-12-03T16:28:40.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "INKA selesaikan 1.504 gerbong pesanan UGL untuk KiwiRail Selandia Baru",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897631/inka-selesaikan-1504-gerbong-pesanan-ugl-untuk-kiwirail-selandia-baru",
-      "publishedAt": "2026-12-03T16:26:20.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Vivo luncurkan X500 Series di Indonesia, harga mulai Rp19,9 juta",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897627/vivo-luncurkan-x500-series-di-indonesia-harga-mulai-rp199-juta",
-      "publishedAt": "2026-12-03T16:23:37.000Z",
+      "url": "https://www.antaranews.com/berita/5897699/politikus-sosialis-prancis-mundur-dari-bursa-capres-2027",
+      "publishedAt": "2026-12-03T17:27:14.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Kementerian Pariwisata dukung promosi tempe sebagai produk budaya",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897687/kementerian-pariwisata-dukung-promosi-tempe-sebagai-produk-budaya",
+      "publishedAt": "2026-12-03T17:16:24.000Z",
+      "category": "Nasional",
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Sumut bersama Austria jajaki peluang kerja sama ekonomi hingga budaya",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897679/sumut-bersama-austria-jajaki-peluang-kerja-sama-ekonomi-hingga-budaya",
+      "publishedAt": "2026-12-03T17:05:22.000Z",
+      "category": "Ekonomi",
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pakar AS: Eropa akan menanggung dampak eskalasi konflik Rusia-Ukraina",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897675/pakar-as-eropa-akan-menanggung-dampak-eskalasi-konflik-rusia-ukraina",
+      "publishedAt": "2026-12-03T17:04:40.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
