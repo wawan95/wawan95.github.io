@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-02T21:01:01.866Z",
+  "updatedAt": "2026-12-03T02:11:19.132Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Alasan Prabowo Minta Penambahan 70 Ribu Polisi Kehutanan",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261202145252-20-1434135/alasan-prabowo-minta-penambahan-70-ribu-polisi-kehutanan",
-      "publishedAt": "2026-12-02T20:02:33.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
+      "title": "Rupiah pada Kamis pagi menguat Rp18.421 per dolar AS",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5895339/rupiah-pada-kamis-pagi-menguat-rp18421-per-dolar-as",
+      "publishedAt": "2026-12-03T02:08:25.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Video: Andi Amran Sulaiman Cawapres No. Urut 1 dan Sugiono No. Urut 2",
+      "title": "Isuzu siapkan strategi bisnis hadapi zero ODOL 2027",
+      "source": "ANTARA",
+      "url": "https://otomotif.antaranews.com/berita/5895323/isuzu-siapkan-strategi-bisnis-hadapi-zero-odol-2027",
+      "publishedAt": "2026-12-03T01:59:46.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Toyota Veloz hybrid raih gelar mobil terbaik FCOTY 2026",
+      "source": "ANTARA",
+      "url": "https://otomotif.antaranews.com/berita/5895311/toyota-veloz-hybrid-raih-gelar-mobil-terbaik-fcoty-2026",
+      "publishedAt": "2026-12-03T01:51:35.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Rupiah Dibuka di Rp18.390 per Dolar AS",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261202164911-8-790577/video-andi-amran-sulaiman-cawapres-no-urut-1-dan-sugiono-no-urut-2",
-      "publishedAt": "2026-12-02T10:21:57.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 2
-    },
-    {
-      "title": "Neymar Cerita Cekcok dengan Mbappe Mulai Setelah Messi Tiba di PSG",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261202142424-142-1434118/neymar-cerita-cekcok-dengan-mbappe-mulai-setelah-messi-tiba-di-psg",
-      "publishedAt": "2026-12-02T19:45:37.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Gempar Saat Debut, Kapan Jadwal Boy Arnez Main Lagi di Liga Korea?",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261202150226-178-1434147/gempar-saat-debut-kapan-jadwal-boy-arnez-main-lagi-di-liga-korea",
-      "publishedAt": "2026-12-02T18:15:11.000Z",
-      "category": "Teknologi",
-      "trendScore": 72,
+      "url": "https://www.cnbcindonesia.com/market/20261203085356-17-790694/rupiah-dibuka-di-rp18390-per-dolar-as",
+      "publishedAt": "2026-12-03T02:08:02.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
