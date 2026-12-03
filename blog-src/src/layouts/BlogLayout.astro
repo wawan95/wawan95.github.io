@@ -1,0 +1,169 @@
+
+---
+const {
+  title = "Blog | Sugeng Kurniawan",
+  description = "Notes, tutorials, and experiences in software engineering.",
+  image,
+  schema
+} = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sugeng Kurniawan" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL} />
+    {image && (
+    <>
+        <meta property="og:image" content={image} />
+        <meta name="twitter:image" content={image} />
+    </>
+    )}
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <title>{title}</title>
+    {schema && (
+    <script
+        type="application/ld+json"
+        set:html={JSON.stringify(schema)}
+    />
+    )}
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="site-wrapper">
+      <header class="site-header">
+        <a href="/blog/" class="site-brand">
+          Sugeng Kurniawan
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="https://sugengkurniawan.web.id/">Home</a>
+            <a href="/blog/" class="active">Blog</a>
+        </nav>
+      </header>
+
+      <main>
+        <slot />
+      </main>
+
+      <footer class="site-footer">
+        <p>© {new Date().getFullYear()} Sugeng Kurniawan. All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
+
+<style>
+  :global(*) {
+    box-sizing: border-box;
+  }
+
+  :global(body) {
+    margin: 0;
+    font-family: "Hind", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #3d3d50;
+    background: #fff;
+    font-weight: 300;
+  }
+
+  :global(a) {
+    color: #2a54f5;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+
+  .site-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .site-header {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+  }
+
+  .site-brand {
+    color: #2b2b3d;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  .site-nav {
+    display: flex;
+    gap: 28px;
+  }
+
+  .site-nav a {
+    color: #3d3d50;
+    font-weight: 500;
+  }
+
+  .site-nav a:hover,
+  .site-nav a.active {
+    color: #2a54f5;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  .site-footer {
+    padding: 25px 0;
+    margin-top: 50px;
+    border-top: 1px solid #eee;
+    color: #888;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .site-footer p {
+    margin: 0;
+  }
+
+  @media (max-width: 600px) {
+    .site-wrapper {
+      padding: 0 20px;
+    }
+
+    .site-header {
+      min-height: 70px;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 15px 0;
+    }
+
+    .site-brand {
+      font-size: 18px;
+    }
+
+    .site-nav {
+      gap: 18px;
+    }
+  }
+</style>
