@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-03T07:46:49.339Z",
+  "updatedAt": "2026-12-03T08:42:44.626Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Sesuaikan Kebutuhan, Kasatgas PRR Serahkan Bantuan ke Aceh Tenggara",
+      "title": "Demutualisasi, OJK larang PT BEI melantai di bursa luar negeri",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5896127/demutualisasi-ojk-larang-pt-bei-melantai-di-bursa-luar-negeri",
+      "publishedAt": "2026-12-03T08:03:40.000Z",
+      "category": "Teknologi",
+      "trendScore": 99,
+      "coverageCount": 3
+    },
+    {
+      "title": "Pertamina Sambut Usia ke-69 Lewat Transformasi Energi Digital",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261203135015-25-1434578/sesuaikan-kebutuhan-kasatgas-prr-serahkan-bantuan-ke-aceh-tenggara",
-      "publishedAt": "2026-12-03T07:10:15.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203145446-625-1434624/pertamina-sambut-usia-ke-69-lewat-transformasi-energi-digital",
+      "publishedAt": "2026-12-03T08:16:55.000Z",
       "category": "Teknologi",
       "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Prabowo: Kurangi BUMN, sejumlah hotel milik pemerintah akan dijual",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5895915/prabowo-kurangi-bumn-sejumlah-hotel-milik-pemerintah-akan-dijual",
-      "publishedAt": "2026-12-03T06:46:19.000Z",
-      "category": "Nasional",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "OJK Larang BEI Melantai di Bursa Asing",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing",
-      "publishedAt": "2026-12-03T06:31:21.000Z",
+      "title": "Sesuaikan Kebutuhan, Kasatgas PRR Serahkan Bantuan ke Aceh Tenggara",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261203135015-25-1434578/sesuaikan-kebutuhan-kasatgas-prr-serahkan-bantuan-ke-aceh-tenggara",
+      "publishedAt": "2026-12-03T07:10:15.000Z",
       "category": "Teknologi",
       "trendScore": 86,
       "coverageCount": 2
@@ -36,7 +36,7 @@
       "url": "https://www.cnbcindonesia.com/news/20261203120425-4-790804/prabowo-ingin-sulap-batang-walini-subang-jadi-shenzhen-baru-indonesia",
       "publishedAt": "2026-12-03T05:32:38.000Z",
       "category": "Nasional",
-      "trendScore": 85,
+      "trendScore": 84,
       "coverageCount": 2
     }
   ]
