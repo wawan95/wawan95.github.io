@@ -379,3 +379,138 @@
         font-size: 14px;
     }
 }
+
+/*  */
+
+/* ========================================
+   SKILLS SECTION
+======================================== */
+
+.skills-wrapper .skills-subtitle {
+    margin-top: 10px;
+    color: #888;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.skills-grid {
+    margin-top: 15px;
+}
+
+.skill-card {
+    height: calc(100% - 30px);
+    min-height: 190px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    border-radius: 12px;
+    background: rgba(128, 128, 128, 0.035);
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #3498db;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.skill-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.skill-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.backend-icon {
+    color: #3498db;
+    background: rgba(52, 152, 219, 0.12);
+}
+
+.qa-icon {
+    color: #16a085;
+    background: rgba(22, 160, 133, 0.12);
+}
+
+.ai-icon {
+    color: #9b59b6;
+    background: rgba(155, 89, 182, 0.12);
+}
+
+.database-icon {
+    color: #e67e22;
+    background: rgba(230, 126, 34, 0.12);
+}
+
+.skill-card-header h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.skill-card-header p {
+    margin: 0;
+    color: #888;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 12px;
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    border-radius: 6px;
+    color: inherit;
+    background: rgba(128, 128, 128, 0.06);
+    font-size: 12px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.skill-tags span:hover {
+    color: #3498db;
+    border-color: #3498db;
+    background: rgba(52, 152, 219, 0.08);
+}
+
+.skill-tags span small {
+    color: #9b59b6;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .skill-card {
+        min-height: auto;
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    .skill-card-header h3 {
+        font-size: 16px;
+    }
+
+    .skill-tags span {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+}
