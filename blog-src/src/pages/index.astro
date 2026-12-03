@@ -1,0 +1,252 @@
+
+---
+import { getCollection } from "astro:content";
+import BlogLayout from "../layouts/BlogLayout.astro";
+import { Image } from "astro:assets";
+
+const posts = await getCollection("blog");
+
+const sortedPosts = posts.sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
+);
+---
+
+<BlogLayout
+  title="Blog | Sugeng Kurniawan"
+  description="Articles about software development, QA automation, and AI engineering."
+>
+  <section class="blog-hero">
+    <span class="eyebrow">PERSONAL BLOG</span>
+    <h1>Blog & Insights</h1>
+    <p>
+      Sharing knowledge, experiments, and experiences in software
+      development, QA engineering, and artificial intelligence.
+    </p>
+  </section>
+
+  <section class="articles-section">
+    <h2>Latest Articles</h2>
+
+    {sortedPosts.length > 0 ? (
+      <div class="article-grid">
+  {sortedPosts.map((post) => (
+    <article class="article-card">
+      {post.data.coverImage && (
+        <a
+          href={`${import.meta.env.BASE_URL}/${post.id}/`}
+          class="thumbnail-link"
+        >
+          <Image
+            src={post.data.coverImage}
+            alt={post.data.title}
+            class="article-thumbnail"
+            width={800}
+          />
+        </a>
+      )}
+
+      <div class="article-content">
+        <div class="article-meta">
+          <span class="category">{post.data.category}</span>
+          <time datetime={post.data.pubDate.toISOString()}>
+            {post.data.pubDate.toLocaleDateString("en-US", {
+              day: "numeric",
+              month: "long",
+              year: "numeric",
+            })}
+          </time>
+        </div>
+
+        <h3>
+          <a href={`${import.meta.env.BASE_URL}/${post.id}/`}>
+            {post.data.title}
+          </a>
+        </h3>
+
+        <p>{post.data.description}</p>
+
+        <div class="article-tags">
+          {post.data.tags.map((tag) => (
+            <span>{tag}</span>
+          ))}
+        </div>
+      </div>
+    </article>
+  ))}
+</div>
+    ) : (
+      <p>No articles published yet.</p>
+    )}
+  </section>
+</BlogLayout>
+
+<style>
+  .blog-hero {
+    padding: 75px 0 55px;
+    max-width: 750px;
+  }
+
+  .eyebrow,
+  .category {
+    color: #2a54f5;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .blog-hero h1 {
+    margin: 12px 0;
+    color: #2b2b3d;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .blog-hero p {
+    max-width: 650px;
+    color: #888;
+    font-size: 16px;
+  }
+
+  .articles-section {
+    padding: 30px 0;
+  }
+
+  .articles-section h2 {
+    margin-bottom: 25px;
+    color: #2b2b3d;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+.article-thumbnail {
+  display: block;
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}  
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.article-card {
+  overflow: hidden;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.article-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(43, 43, 61, 0.08);
+}
+
+.thumbnail-link {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.article-thumbnail {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.article-card:hover .article-thumbnail {
+  transform: scale(1.04);
+}
+
+.article-content {
+  padding: 22px;
+}
+
+.article-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #999;
+  font-size: 12px;
+}
+
+.category {
+  padding: 5px 10px;
+  border-radius: 4px;
+  background: #f0f3ff;
+  color: #2a54f5;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.article-card h3 {
+  margin: 16px 0 10px;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.article-card h3 a {
+  color: #2b2b3d;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.article-card h3 a:hover {
+  color: #2a54f5;
+}
+
+.article-card p {
+  margin-bottom: 18px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.article-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.article-tags span {
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: #f7f7fa;
+  color: #777;
+  font-size: 11px;
+}
+
+
+  @media (max-width: 600px) {
+	.article-grid {
+	grid-template-columns: 1fr;
+	gap: 20px;
+	}
+
+	.article-content {
+	padding: 18px;
+	}
+    .blog-hero {
+      padding: 50px 0 35px;
+    }
+
+    .blog-hero h1 {
+      font-size: 30px;
+    }
+
+    .article-card h3 {
+      font-size: 18px;
+    }
+  }
+</style>
