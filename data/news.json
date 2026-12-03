@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:49:22.573Z",
+  "updatedAt": "2026-12-03T08:56:58.960Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
@@ -49,11 +49,11 @@
       "coverageCount": 2
     },
     {
-      "title": "Menteri PU: Jalan Singaraja-Mengwitani dapat menjadi jalur alternatif",
+      "title": "Himpun data bencana lebih akurat, BNPB kembangkan aplikasi Century 97",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5896259/menteri-pu-jalan-singaraja-mengwitani-dapat-menjadi-jalur-alternatif",
-      "publishedAt": "2026-12-03T08:48:25.000Z",
-      "category": "Nasional",
+      "url": "https://www.antaranews.com/berita/5896287/himpun-data-bencana-lebih-akurat-bnpb-kembangkan-aplikasi-century-97",
+      "publishedAt": "2026-12-03T08:55:51.000Z",
+      "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     }
