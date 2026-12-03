@@ -1,61 +1,61 @@
 {
-  "updatedAt": "2026-12-03T09:10:58.663Z",
+  "updatedAt": "2026-12-03T16:39:29.114Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Prabowo targetkan sedan listrik nasional siap produksi 2028",
+      "title": "Menkeu ingin perusahaan Danantara mengoptimalkan laba untuk investasi",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5896319/prabowo-targetkan-sedan-listrik-nasional-siap-produksi-2028",
-      "publishedAt": "2026-12-03T09:05:48.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
-      "coverageCount": 2
+      "url": "https://www.antaranews.com/berita/5897655/menkeu-ingin-perusahaan-danantara-mengoptimalkan-laba-untuk-investasi",
+      "publishedAt": "2026-12-03T16:35:45.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
     },
     {
-      "title": "Presiden tegaskan filosofi ekonomi Indonesia adalah pragmatisme",
+      "title": "PDIP desak pemulihan situasi usai kericuhan Kendari dan Papua",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5896239/presiden-tegaskan-filosofi-ekonomi-indonesia-adalah-pragmatisme",
-      "publishedAt": "2026-12-03T08:44:39.000Z",
+      "url": "https://www.antaranews.com/berita/5897651/pdip-desak-pemulihan-situasi-usai-kericuhan-kendari-dan-papua",
+      "publishedAt": "2026-12-03T16:34:26.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Dubes: Italia siap transfer teknologi tingkatkan daya saing kopi RI",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897647/dubes-italia-siap-transfer-teknologi-tingkatkan-daya-saing-kopi-ri",
+      "publishedAt": "2026-12-03T16:30:19.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Jerman dukung RI tambah pesawat angkut militer Airbus A400M",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897643/jerman-dukung-ri-tambah-pesawat-angkut-militer-airbus-a400m",
+      "publishedAt": "2026-12-03T16:28:40.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "INKA selesaikan 1.504 gerbong pesanan UGL untuk KiwiRail Selandia Baru",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897631/inka-selesaikan-1504-gerbong-pesanan-ugl-untuk-kiwirail-selandia-baru",
+      "publishedAt": "2026-12-03T16:26:20.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Vivo luncurkan X500 Series di Indonesia, harga mulai Rp19,9 juta",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897627/vivo-luncurkan-x500-series-di-indonesia-harga-mulai-rp199-juta",
+      "publishedAt": "2026-12-03T16:23:37.000Z",
       "category": "Nasional",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Pertamina Sambut Usia ke-69 Lewat Transformasi Energi Digital",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261203145446-625-1434624/pertamina-sambut-usia-ke-69-lewat-transformasi-energi-digital",
-      "publishedAt": "2026-12-03T08:16:55.000Z",
-      "category": "Teknologi",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Sesuaikan Kebutuhan, Kasatgas PRR Serahkan Bantuan ke Aceh Tenggara",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261203135015-25-1434578/sesuaikan-kebutuhan-kasatgas-prr-serahkan-bantuan-ke-aceh-tenggara",
-      "publishedAt": "2026-12-03T07:10:15.000Z",
-      "category": "Teknologi",
-      "trendScore": 85,
-      "coverageCount": 2
-    },
-    {
-      "title": "OJK Larang BEI Melantai di Bursa Asing",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing",
-      "publishedAt": "2026-12-03T06:31:21.000Z",
-      "category": "Teknologi",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "Prabowo Ingin Sulap Batang, Walini-Subang Jadi Shenzhen Baru Indonesia",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261203120425-4-790804/prabowo-ingin-sulap-batang-walini-subang-jadi-shenzhen-baru-indonesia",
-      "publishedAt": "2026-12-03T05:32:38.000Z",
-      "category": "Nasional",
-      "trendScore": 83,
-      "coverageCount": 2
+      "trendScore": 75,
+      "coverageCount": 1
     }
   ]
 }
