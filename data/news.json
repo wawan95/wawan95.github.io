@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-02T18:20:05.540Z",
+  "updatedAt": "2026-12-03T07:46:49.339Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "DJBC Bali Nusra pisah wilayah mulai 2027, NTT punya Kanwil sendiri",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5895015/djbc-bali-nusra-pisah-wilayah-mulai-2027-ntt-punya-kanwil-sendiri",
-      "publishedAt": "2026-12-02T16:36:07.000Z",
+      "title": "Sesuaikan Kebutuhan, Kasatgas PRR Serahkan Bantuan ke Aceh Tenggara",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261203135015-25-1434578/sesuaikan-kebutuhan-kasatgas-prr-serahkan-bantuan-ke-aceh-tenggara",
+      "publishedAt": "2026-12-03T07:10:15.000Z",
       "category": "Teknologi",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Prabowo: Kurangi BUMN, sejumlah hotel milik pemerintah akan dijual",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5895915/prabowo-kurangi-bumn-sejumlah-hotel-milik-pemerintah-akan-dijual",
+      "publishedAt": "2026-12-03T06:46:19.000Z",
+      "category": "Nasional",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "OJK Larang BEI Melantai di Bursa Asing",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing",
+      "publishedAt": "2026-12-03T06:31:21.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Prabowo Ingin Sulap Batang, Walini-Subang Jadi Shenzhen Baru Indonesia",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261203120425-4-790804/prabowo-ingin-sulap-batang-walini-subang-jadi-shenzhen-baru-indonesia",
+      "publishedAt": "2026-12-03T05:32:38.000Z",
+      "category": "Nasional",
       "trendScore": 85,
       "coverageCount": 2
-    },
-    {
-      "title": "Satgas PASTI OJK Tutup 23 Pergadaian Ilegal, Ini Daftarnya",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261202181351-78-1434260/satgas-pasti-ojk-tutup-23-pergadaian-ilegal-ini-daftarnya",
-      "publishedAt": "2026-12-02T11:26:43.000Z",
-      "category": "Teknologi",
-      "trendScore": 79,
-      "coverageCount": 2
-    },
-    {
-      "title": "Video: Andi Amran Sulaiman Cawapres No. Urut 1 dan Sugiono No. Urut 2",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261202164911-8-790577/video-andi-amran-sulaiman-cawapres-no-urut-1-dan-sugiono-no-urut-2",
-      "publishedAt": "2026-12-02T10:21:57.000Z",
-      "category": "Teknologi",
-      "trendScore": 78,
-      "coverageCount": 2
-    },
-    {
-      "title": "Tiga Kementerian bersinergi perkuat perlindungan pekerja migran",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5895107/tiga-kementerian-bersinergi-perkuat-perlindungan-pekerja-migran",
-      "publishedAt": "2026-12-02T18:13:51.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
     }
   ]
 }
