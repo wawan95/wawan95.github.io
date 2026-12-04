@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-03T19:36:03.659Z",
+  "updatedAt": "2026-12-04T02:45:09.955Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "SIG raih Platinum-Gold ASRRAT berkat transparansi dan kredibilitas ESG",
+      "title": "Rupiah pada Jumat pagi menguat jadi Rp18.412 per dolar AS",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897719/sig-raih-platinum-gold-asrrat-berkat-transparansi-dan-kredibilitas-esg",
-      "publishedAt": "2026-12-03T18:14:20.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Polrestabes Medan sita 68 ton balpres dari gudang pakaian ilegal",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5897691/polrestabes-medan-sita-68-ton-balpres-dari-gudang-pakaian-ilegal",
-      "publishedAt": "2026-12-03T17:35:49.000Z",
-      "category": "Teknologi",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Politikus sosialis Prancis mundur dari bursa capres 2027",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897699/politikus-sosialis-prancis-mundur-dari-bursa-capres-2027",
-      "publishedAt": "2026-12-03T17:27:14.000Z",
-      "category": "Nasional",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kementerian Pariwisata dukung promosi tempe sebagai produk budaya",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897687/kementerian-pariwisata-dukung-promosi-tempe-sebagai-produk-budaya",
-      "publishedAt": "2026-12-03T17:16:24.000Z",
-      "category": "Nasional",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Sumut bersama Austria jajaki peluang kerja sama ekonomi hingga budaya",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897679/sumut-bersama-austria-jajaki-peluang-kerja-sama-ekonomi-hingga-budaya",
-      "publishedAt": "2026-12-03T17:05:22.000Z",
+      "url": "https://www.antaranews.com/berita/5897971/rupiah-pada-jumat-pagi-menguat-jadi-rp18412-per-dolar-as",
+      "publishedAt": "2026-12-04T02:10:15.000Z",
       "category": "Ekonomi",
-      "trendScore": 72,
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Malaysia perkuat koordinasi dengan negara tetangga waspadai Mossad",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5897983/malaysia-perkuat-koordinasi-dengan-negara-tetangga-waspadai-mossad",
+      "publishedAt": "2026-12-04T02:21:49.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Pakar AS: Eropa akan menanggung dampak eskalasi konflik Rusia-Ukraina",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5897675/pakar-as-eropa-akan-menanggung-dampak-eskalasi-konflik-rusia-ukraina",
-      "publishedAt": "2026-12-03T17:04:40.000Z",
-      "category": "Teknologi",
-      "trendScore": 72,
+      "title": "Kongres Diminta Tetapkan Keadaan Darurat Nasional di AS, Ada Apa?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261204093415-134-1434840/kongres-diminta-tetapkan-keadaan-darurat-nasional-di-as-ada-apa",
+      "publishedAt": "2026-12-04T02:37:59.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Drama Pemakzulan Wapres Panas Lagi, Mimpi Jadi Presiden Bisa Kandas",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261204085330-4-791046/drama-pemakzulan-wapres-panas-lagi-mimpi-jadi-presiden-bisa-kandas",
+      "publishedAt": "2026-12-04T02:40:00.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Danantara Gandeng Perusahaan Investasi AS, Bidik Proyek Infrastruktur",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261204072953-17-791030/danantara-gandeng-perusahaan-investasi-as-bidik-proyek-infrastruktur",
+      "publishedAt": "2026-12-04T02:35:02.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "15 Kota Kuliner Terbaik Dunia 2026, 3 dari Indonesia",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/lifestyle/20261204090405-33-791067/15-kota-kuliner-terbaik-dunia-2026-3-dari-indonesia",
+      "publishedAt": "2026-12-04T02:30:05.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
