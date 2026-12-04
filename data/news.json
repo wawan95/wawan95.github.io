@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-04T10:41:46.769Z",
+  "updatedAt": "2026-12-04T20:56:56.765Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Bareskrim sita 3 laptop dan 58 ponsel terkait kasus dugaan makar",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5898967/bareskrim-sita-3-laptop-dan-58-ponsel-terkait-kasus-dugaan-makar",
-      "publishedAt": "2026-12-04T10:04:06.000Z",
-      "category": "Teknologi",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Dari Saham ke Dana Pensiun: Skema Employee Share Allocation DPLK BRI",
+      "title": "Sampah Pertamina Eco RunFest 2026 Bakal Diolah Jadi Bernilai Ekonomi",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261204160657-625-1435087/dari-saham-ke-dana-pensiun-skema-employee-share-allocation-dplk-bri",
-      "publishedAt": "2026-12-04T09:35:57.000Z",
-      "category": "Ekonomi",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Video: BSU Rp900 Ribu Segera Cair! Menkeu: Anggaran Sudah Siap",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261204151803-8-791205/video-bsu-rp900-ribu-segera-cair-menkeu-anggaran-sudah-siap",
-      "publishedAt": "2026-12-04T09:40:19.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261204203646-85-1435202/sampah-pertamina-eco-runfest-2026-bakal-diolah-jadi-bernilai-ekonomi",
+      "publishedAt": "2026-12-04T14:10:24.000Z",
       "category": "Teknologi",
-      "trendScore": 86,
+      "trendScore": 79,
       "coverageCount": 2
     },
     {
-      "title": "Bea Cukai Musnahkan 1,8 Miliar Batang Rokok Ilegal Sepanjang 2026",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261204133649-532-1434970/bea-cukai-musnahkan-18-miliar-batang-rokok-ilegal-sepanjang-2026",
-      "publishedAt": "2026-12-04T07:32:33.000Z",
-      "category": "Teknologi",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "Mendag siapkan pengaturan impor kedelai untuk jaga stabilitas harga",
+      "title": "Tesla mulai distribusikan FSD untuk pasar China",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5899075/mendag-siapkan-pengaturan-impor-kedelai-untuk-jaga-stabilitas-harga",
-      "publishedAt": "2026-12-04T10:35:55.000Z",
+      "url": "https://otomotif.antaranews.com/berita/5900131/tesla-mulai-distribusikan-fsd-untuk-pasar-china",
+      "publishedAt": "2026-12-04T20:51:56.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Nezar minta ditjen ekosistem digital fokus pada program berdampak",
+      "title": "KKP apresiasi komitmen Donggala, progres KNMP capai 38 persen",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5899071/nezar-minta-ditjen-ekosistem-digital-fokus-pada-program-berdampak",
-      "publishedAt": "2026-12-04T10:35:26.000Z",
+      "url": "https://www.antaranews.com/video/5900111/kkp-apresiasi-komitmen-donggala-progres-knmp-capai-38-persen",
+      "publishedAt": "2026-12-04T20:24:45.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "New Asia Forum capai lebih 30 MoU dan peluang investasi 194 miliar USD",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5900107/new-asia-forum-capai-lebih-30-mou-dan-peluang-investasi-194-miliar-usd",
+      "publishedAt": "2026-12-04T20:21:10.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Yusril: Pengibaran dua bendera jadi momentum perdamaian di Aceh",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5900095/yusril-pengibaran-dua-bendera-jadi-momentum-perdamaian-di-aceh",
+      "publishedAt": "2026-12-04T19:16:37.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Jadwal Siaran Langsung Super League: Arema dan Borneo FC Main",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261204165635-142-1435100/jadwal-siaran-langsung-super-league-arema-dan-borneo-fc-main",
+      "publishedAt": "2026-12-04T19:30:32.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
       "coverageCount": 1
     }
   ]
