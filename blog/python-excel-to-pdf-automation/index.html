@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-4ee7rn3o><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Learn how to automate Excel to PDF conversion using Python, pywin32, and Microsoft Excel COM Automation."><link rel="canonical" href="https://sugengkurniawan.web.id/blog/python-excel-to-pdf-automation/"><meta property="og:type" content="website"><meta property="og:site_name" content="Sugeng Kurniawan"><meta property="og:title" content="Automating Excel to PDF Conversion Using Python and Microsoft Excel | Sugeng Kurniawan"><meta property="og:description" content="Learn how to automate Excel to PDF conversion using Python, pywin32, and Microsoft Excel COM Automation."><meta property="og:url" content="https://sugengkurniawan.web.id/blog/python-excel-to-pdf-automation/"><meta property="og:image" content="https://sugengkurniawan.web.id/blog/_astro/excel-to-pdf-cover.CwxYMHdY.jpg"><meta name="twitter:image" content="https://sugengkurniawan.web.id/blog/_astro/excel-to-pdf-cover.CwxYMHdY.jpg"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Automating Excel to PDF Conversion Using Python and Microsoft Excel | Sugeng Kurniawan"><meta name="twitter:description" content="Learn how to automate Excel to PDF conversion using Python, pywin32, and Microsoft Excel COM Automation."><title>Automating Excel to PDF Conversion Using Python and Microsoft Excel | Sugeng Kurniawan</title><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Automating Excel to PDF Conversion Using Python and Microsoft Excel","description":"Learn how to automate Excel to PDF conversion using Python, pywin32, and Microsoft Excel COM Automation.","image":"https://sugengkurniawan.web.id/blog/_astro/excel-to-pdf-cover.CwxYMHdY.jpg","datePublished":"2026-12-04T00:00:00.000Z","author":{"@type":"Person","name":"Sugeng Kurniawan","url":"https://sugengkurniawan.web.id/"},"publisher":{"@type":"Person","name":"Sugeng Kurniawan"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://sugengkurniawan.web.id/blog/python-excel-to-pdf-automation/"}}</script><link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{color:#3d3d50;background:#fff;margin:0;font-family:Hind,sans-serif;font-size:15px;font-weight:300;line-height:1.8}a{color:#2a54f5;text-decoration:none;transition:all .3s}.site-wrapper[data-astro-cid-4ee7rn3o]{flex-direction:column;width:100%;max-width:1100px;min-height:100vh;margin:0 auto;padding:0 40px;display:flex}.site-header[data-astro-cid-4ee7rn3o]{border-bottom:1px solid #eee;justify-content:space-between;align-items:center;min-height:80px;display:flex}.site-brand[data-astro-cid-4ee7rn3o]{color:#2b2b3d;font-size:20px;font-weight:700}.site-nav[data-astro-cid-4ee7rn3o]{gap:28px;display:flex}.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o]{color:#3d3d50;font-weight:500}.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o]:hover,.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o].active{color:#2a54f5}main[data-astro-cid-4ee7rn3o]{flex:1}.site-footer[data-astro-cid-4ee7rn3o]{color:#888;text-align:center;border-top:1px solid #eee;margin-top:50px;padding:25px 0;font-size:13px}.site-footer[data-astro-cid-4ee7rn3o] p[data-astro-cid-4ee7rn3o]{margin:0}@media (width<=600px){.site-wrapper[data-astro-cid-4ee7rn3o]{padding:0 20px}.site-header[data-astro-cid-4ee7rn3o]{flex-wrap:wrap;gap:10px;min-height:70px;padding:15px 0}.site-brand[data-astro-cid-4ee7rn3o]{font-size:18px}.site-nav[data-astro-cid-4ee7rn3o]{gap:18px}}
+.article-detail[data-astro-cid-z7xolria]{max-width:760px;margin:0 auto;padding:55px 0}.back-link[data-astro-cid-z7xolria]{margin-bottom:35px;font-weight:500;display:inline-block}.category[data-astro-cid-z7xolria]{color:#2a54f5;letter-spacing:1.5px;text-transform:uppercase;font-size:12px;font-weight:600}.article-header[data-astro-cid-z7xolria] h1[data-astro-cid-z7xolria]{color:#2b2b3d;letter-spacing:-.8px;margin:16px 0;font-size:42px;font-weight:700;line-height:1.25}.article-description[data-astro-cid-z7xolria]{color:#777;margin-top:20px;font-size:18px;line-height:1.7}.article-meta[data-astro-cid-z7xolria]{color:#999;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px;font-size:12px;display:flex}.article-content[data-astro-cid-z7xolria]{color:#3d3d50;max-width:740px;margin-top:45px;font-size:16px;line-height:1.85}.article-content[data-astro-cid-z7xolria] h1,.article-content[data-astro-cid-z7xolria] h2,.article-content[data-astro-cid-z7xolria] h3{color:#2b2b3d;margin:35px 0 15px;font-weight:700}.article-content[data-astro-cid-z7xolria] p{margin-bottom:22px;line-height:1.85}.article-content[data-astro-cid-z7xolria] ul{margin-bottom:20px;padding-left:25px}@media (width<=600px){.article-detail[data-astro-cid-z7xolria]{padding:40px 0}.article-header[data-astro-cid-z7xolria] h1[data-astro-cid-z7xolria]{font-size:30px}}.article-content[data-astro-cid-z7xolria] h2{margin-top:48px;margin-bottom:18px;font-size:27px;line-height:1.4}.article-content[data-astro-cid-z7xolria] h3{margin-top:32px;margin-bottom:14px;font-size:21px;line-height:1.5}.article-content[data-astro-cid-z7xolria] a{color:#2a54f5;text-underline-offset:3px;text-decoration:underline}.article-content[data-astro-cid-z7xolria] strong{color:#2b2b3d;font-weight:600}.article-content[data-astro-cid-z7xolria] blockquote{color:#666;background:#f7f8fc;border-left:4px solid #2a54f5;border-radius:0 8px 8px 0;margin:30px 0;padding:18px 24px;font-style:italic}.article-content[data-astro-cid-z7xolria] :not(pre)>code{color:#7657d5;background:#f3f4f6;border-radius:5px;padding:3px 7px;font-family:monospace;font-size:.9em}.article-content[data-astro-cid-z7xolria] pre{color:#f5f5f5;tab-size:2;background:#242438;border:1px solid #38384d;border-radius:10px;margin:25px 0;padding:22px;font-size:14px;line-height:1.7;overflow-x:auto}.article-content[data-astro-cid-z7xolria] pre code{color:inherit;background:0 0;padding:0}.article-content[data-astro-cid-z7xolria] img{border-radius:10px;max-width:100%;height:auto;margin:30px auto;display:block}.article-content[data-astro-cid-z7xolria] ol,.article-content[data-astro-cid-z7xolria] ul{margin-bottom:24px;padding-left:28px}.article-content[data-astro-cid-z7xolria] li{margin-bottom:10px;padding-left:5px}.article-cover[data-astro-cid-z7xolria]{object-fit:cover;border-radius:12px;width:100%;max-height:420px;margin:24px 0 32px;display:block}@media (width<=768px){.article-cover[data-astro-cid-z7xolria]{object-fit:contain;height:auto;max-height:none}}
+</style></head><body data-astro-cid-4ee7rn3o><div class="site-wrapper" data-astro-cid-4ee7rn3o><header class="site-header" data-astro-cid-4ee7rn3o><a href="/blog/" class="site-brand" data-astro-cid-4ee7rn3o>Sugeng Kurniawan</a><nav class="site-nav" aria-label="Main navigation" data-astro-cid-4ee7rn3o><a href="https://sugengkurniawan.web.id/" data-astro-cid-4ee7rn3o>Home</a><a href="/blog/" class="active" data-astro-cid-4ee7rn3o>Blog</a></nav></header><main data-astro-cid-4ee7rn3o><article class="article-detail" data-astro-cid-z7xolria><a href="/blog/" class="back-link" data-astro-cid-z7xolria>← Back to Blog</a><header class="article-header" data-astro-cid-z7xolria><span class="category" data-astro-cid-z7xolria>Python &amp; Automation</span><h1 data-astro-cid-z7xolria>Automating Excel to PDF Conversion Using Python and Microsoft Excel</h1><img src="/blog/_astro/excel-to-pdf-cover.CwxYMHdY_ZbVKL2.webp" alt="Automating Excel to PDF Conversion Using Python and Microsoft Excel" data-astro-cid-z7xolria="true" loading="lazy" decoding="async" width="1376" height="768" class="article-cover"><p class="article-description" data-astro-cid-z7xolria>Learn how to automate Excel to PDF conversion using Python, pywin32, and Microsoft Excel COM Automation.</p><div class="article-meta" data-astro-cid-z7xolria><time datetime="2026-12-04T00:00:00.000Z" data-astro-cid-z7xolria>December 4, 2026</time><span data-astro-cid-z7xolria>·</span><span data-astro-cid-z7xolria>10 min read</span><span data-astro-cid-z7xolria>·</span><span data-astro-cid-z7xolria>Python, Automation, Excel, PDF, pywin32</span></div></header><div class="article-content" data-astro-cid-z7xolria><h2 id="introduction">Introduction</h2>
+<p>Converting Excel spreadsheets into PDF documents is a common task in many business environments. Reports, financial statements, operational documents, and data summaries are often distributed in PDF format to maintain consistent layouts and make documents easier to share.</p>
+<p>Performing this task manually can become repetitive, especially when dealing with recurring reports or multiple documents.</p>
+<p>Python provides several ways to automate document processing. In this article, we will explore how to use Python, <code>pywin32</code>, and Microsoft Excel COM Automation to export an Excel worksheet directly into a PDF document.</p>
+<p>This tutorial is based on my personal project:</p>
+<p><strong>GitHub Repository:</strong> <a href="https://github.com/wawan95/exceltopdf_python">exceltopdf_python</a></p>
+<h2 id="1-understanding-the-problem">1. Understanding the Problem</h2>
+<p>Microsoft Excel is widely used for managing structured data, creating reports, and performing calculations.</p>
+<p>However, when spreadsheets need to be shared with other people, PDF is often a more suitable format because it preserves document presentation and makes accidental modifications less likely.</p>
+<p>A typical manual workflow looks like this:</p>
+<ol>
+<li>Open an Excel workbook.</li>
+<li>Select the worksheet.</li>
+<li>Navigate to the Export or Save As menu.</li>
+<li>Choose PDF as the output format.</li>
+<li>Configure the destination folder.</li>
+<li>Save the document.</li>
+</ol>
+<p>Although this process is straightforward, repeating it frequently can consume valuable time.</p>
+<p>The objective of this project is to automate the export process using Python.</p>
+<h2 id="2-project-overview">2. Project Overview</h2>
+<p>The project uses Python to communicate with Microsoft Excel through Windows COM Automation.</p>
+<p>The main technologies are:</p>
+<ul>
+<li><strong>Python:</strong> The programming language used to implement the automation.</li>
+<li><strong>pywin32:</strong> A Python package that provides access to Windows APIs and COM interfaces.</li>
+<li><strong>Microsoft Excel:</strong> The application responsible for opening and exporting the workbook.</li>
+<li><strong>PDF:</strong> The output format generated from the Excel worksheet.</li>
+</ul>
+<p>The general workflow is:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Excel File</span></span>
+<span class="line"><span>    |</span></span>
+<span class="line"><span>    v</span></span>
+<span class="line"><span>Python Script</span></span>
+<span class="line"><span>    |</span></span>
+<span class="line"><span>    v</span></span>
+<span class="line"><span>Microsoft Excel COM Automation</span></span>
+<span class="line"><span>    |</span></span>
+<span class="line"><span>    v</span></span>
+<span class="line"><span>PDF Export</span></span>
+<span class="line"><span>    |</span></span>
+<span class="line"><span>    v</span></span>
+<span class="line"><span>PDF File</span></span></code></pre>
+<p>This approach allows Python to control an installed Microsoft Excel application programmatically.</p>
+<h2 id="3-understanding-microsoft-excel-com-automation">3. Understanding Microsoft Excel COM Automation</h2>
+<p>COM stands for Component Object Model. It is a Microsoft technology that allows software applications to communicate with each other through defined interfaces.</p>
+<p>Microsoft Excel exposes an object model that can be controlled programmatically.</p>
+<p>For example, Python can interact with Excel objects such as:</p>
+<ul>
+<li>Application</li>
+<li>Workbooks</li>
+<li>Workbook</li>
+<li>Worksheets</li>
+<li>Worksheet</li>
+</ul>
+<p>Using these objects, a Python application can perform operations such as opening workbooks, accessing worksheets, modifying cell values, and exporting documents.</p>
+<p>In this project, we use COM Automation to open an Excel workbook and export a worksheet as a PDF.</p>
+<h2 id="4-project-requirements">4. Project Requirements</h2>
+<p>Before running the application, prepare the following environment.</p>
+<h3 id="software-requirements">Software Requirements</h3>
+<ul>
+<li>Windows operating system</li>
+<li>Python installed on the machine</li>
+<li>Microsoft Excel desktop application</li>
+<li>An Excel workbook to convert</li>
+</ul>
+<h3 id="install-python-dependency">Install Python Dependency</h3>
+<p>The project uses <code>pywin32</code> to communicate with Microsoft Excel.</p>
+<p>Install the package using pip:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> pywin32</span></span></code></pre>
+<p>Verify the installation:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> show</span><span style="color:#9ECBFF"> pywin32</span></span></code></pre>
+<p><strong>Important:</strong> This implementation depends on Windows COM Automation and an installed Microsoft Excel desktop application. It is not a cross-platform solution for Linux or macOS.</p>
+<h2 id="5-project-structure">5. Project Structure</h2>
+<p>The project contains a simple Python script:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>exceltopdf_python/</span></span>
+<span class="line"><span>|</span></span>
+<span class="line"><span>|-- README.md</span></span>
+<span class="line"><span>|-- appexlpdf.py</span></span></code></pre>
+<p>The main implementation is located in <code>appexlpdf.py</code>.</p>
+<p>The script handles Excel application initialization, workbook opening, worksheet selection, PDF export, and resource cleanup.</p>
+<h2 id="6-implementing-excel-to-pdf-conversion">6. Implementing Excel to PDF Conversion</h2>
+<p>Let’s examine the implementation step by step.</p>
+<h3 id="step-1-import-required-libraries">Step 1: Import Required Libraries</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> os</span></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> win32com.client </span><span style="color:#F97583">as</span><span style="color:#E1E4E8"> win32</span></span></code></pre>
+<p>The script imports two libraries.</p>
+<p><strong>os</strong></p>
+<p>The built-in Python <code>os</code> module provides operating system functionality.</p>
+<p>In this project, it is used to resolve file paths into absolute paths.</p>
+<p><strong>win32com.client</strong></p>
+<p>This module is provided by <code>pywin32</code>.</p>
+<p>It allows Python to communicate with COM-enabled Windows applications, including Microsoft Excel.</p>
+<h3 id="step-2-define-input-and-output-paths">Step 2: Define Input and Output Paths</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">excel_file </span><span style="color:#F97583">=</span><span style="color:#F97583"> r</span><span style="color:#9ECBFF">"</span><span style="color:#DBEDFF">C:</span><span style="color:#85E89D;font-weight:bold">\U</span><span style="color:#DBEDFF">sers</span><span style="color:#85E89D;font-weight:bold">\L</span><span style="color:#DBEDFF">ENOVO</span><span style="color:#79B8FF">\D</span><span style="color:#DBEDFF">ownloads</span><span style="color:#85E89D;font-weight:bold">\E</span><span style="color:#DBEDFF">xcel</span><span style="color:#79B8FF">.</span><span style="color:#DBEDFF">xlsx</span><span style="color:#9ECBFF">"</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">pdf_file </span><span style="color:#F97583">=</span><span style="color:#F97583"> r</span><span style="color:#9ECBFF">"</span><span style="color:#DBEDFF">C:</span><span style="color:#85E89D;font-weight:bold">\U</span><span style="color:#DBEDFF">sers</span><span style="color:#85E89D;font-weight:bold">\L</span><span style="color:#DBEDFF">ENOVO</span><span style="color:#79B8FF">\D</span><span style="color:#DBEDFF">ownloads</span><span style="color:#85E89D;font-weight:bold">\E</span><span style="color:#DBEDFF">xceldata</span><span style="color:#79B8FF">.</span><span style="color:#DBEDFF">pdf</span><span style="color:#9ECBFF">"</span></span></code></pre>
+<p>Two file paths are defined:</p>
+<ul>
+<li><code>excel_file</code>: The location of the source Excel workbook.</li>
+<li><code>pdf_file</code>: The destination path for the generated PDF document.</li>
+</ul>
+<p>The <code>r</code> prefix creates a raw string, which makes Windows paths easier to write because backslashes do not need to be escaped individually.</p>
+<p>For a different environment, update these paths according to the location of your files.</p>
+<h3 id="step-3-initialize-excel-application">Step 3: Initialize Excel Application</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">excel </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> None</span></span>
+<span class="line"><span style="color:#E1E4E8">workbook </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> None</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">try</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#E1E4E8">    excel </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> win32.DispatchEx(</span><span style="color:#9ECBFF">"Excel.Application"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">    excel.Visible </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> False</span></span>
+<span class="line"><span style="color:#E1E4E8">    excel.DisplayAlerts </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> False</span></span></code></pre>
+<p>This section initializes Microsoft Excel.</p>
+<p><code>win32.DispatchEx("Excel.Application")</code> creates a new Excel application instance through COM Automation.</p>
+<p>Two properties are configured:</p>
+<ul>
+<li><code>Visible = False</code>: Excel runs without displaying its graphical interface.</li>
+<li><code>DisplayAlerts = False</code>: Excel suppresses certain application alerts.</li>
+</ul>
+<p>This is useful for automation because it reduces the possibility of interactive dialogs interrupting the process.</p>
+<p>However, suppressing alerts should be used carefully because some warnings may be important.</p>
+<h3 id="step-4-open-the-excel-workbook">Step 4: Open the Excel Workbook</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">workbook </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> excel.Workbooks.Open(</span></span>
+<span class="line"><span style="color:#E1E4E8">    os.path.abspath(excel_file),</span></span>
+<span class="line"><span style="color:#FFAB70">    ReadOnly</span><span style="color:#F97583">=</span><span style="color:#79B8FF">True</span></span>
+<span class="line"><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>The script opens the source workbook using Excel’s Workbooks collection.</p>
+<p>The <code>os.path.abspath()</code> function resolves the specified path into an absolute path.</p>
+<p>The <code>ReadOnly=True</code> argument opens the workbook in read-only mode.</p>
+<p>This is appropriate for a conversion process because the source document does not need to be modified.</p>
+<h3 id="step-5-select-the-worksheet">Step 5: Select the Worksheet</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">worksheet </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> workbook.Worksheets(</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>This statement selects the first worksheet in the workbook.</p>
+<p>Excel worksheet collections use one-based indexing in this COM interface.</p>
+<p>For example:</p>
+<ul>
+<li><code>Worksheets(1)</code> selects the first worksheet.</li>
+<li><code>Worksheets(2)</code> selects the second worksheet.</li>
+<li><code>Worksheets(3)</code> selects the third worksheet.</li>
+</ul>
+<p>The current implementation exports only the first worksheet.</p>
+<h3 id="step-6-export-the-worksheet-to-pdf">Step 6: Export the Worksheet to PDF</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">worksheet.ExportAsFixedFormat(</span></span>
+<span class="line"><span style="color:#79B8FF">    0</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">    os.path.abspath(pdf_file)</span></span>
+<span class="line"><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>This is the main operation of the application.</p>
+<p>Excel provides the <code>ExportAsFixedFormat</code> method to publish worksheet content into a fixed-format document.</p>
+<p>The first argument is <code>0</code>, which represents PDF output.</p>
+<p>The second argument specifies the destination PDF path.</p>
+<p>Once this method executes successfully, Excel generates the PDF document at the specified location.</p>
+<p>The exported document follows Excel’s print and page layout settings.</p>
+<p>For example, page orientation, margins, print area, scaling, and page breaks can affect the resulting PDF.</p>
+<h3 id="step-7-handle-errors-and-clean-up-resources">Step 7: Handle Errors and Clean Up Resources</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">except</span><span style="color:#79B8FF"> Exception</span><span style="color:#F97583"> as</span><span style="color:#E1E4E8"> e:</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Export failed: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">e</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">finally</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> workbook </span><span style="color:#F97583">is</span><span style="color:#F97583"> not</span><span style="color:#79B8FF"> None</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#E1E4E8">        workbook.Close(</span><span style="color:#FFAB70">SaveChanges</span><span style="color:#F97583">=</span><span style="color:#79B8FF">False</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> excel </span><span style="color:#F97583">is</span><span style="color:#F97583"> not</span><span style="color:#79B8FF"> None</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#E1E4E8">        excel.Quit()</span></span></code></pre>
+<p>This section handles errors and releases application resources.</p>
+<p>The <code>except</code> block captures exceptions that occur during execution and displays an error message.</p>
+<p>The <code>finally</code> block executes whether the conversion succeeds or fails.</p>
+<p>Two cleanup operations are performed:</p>
+<ul>
+<li><code>workbook.Close(SaveChanges=False)</code>: Closes the opened workbook without saving changes.</li>
+<li><code>excel.Quit()</code>: Closes the Excel application instance created by the script.</li>
+</ul>
+<p>Resource cleanup is important when automating desktop applications. Without proper cleanup, background Excel processes may remain running after the Python script finishes.</p>
+<h2 id="7-complete-python-implementation">7. Complete Python Implementation</h2>
+<p>Here is the complete implementation from the project:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> os</span></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> win32com.client </span><span style="color:#F97583">as</span><span style="color:#E1E4E8"> win32</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D"># File location</span></span>
+<span class="line"><span style="color:#E1E4E8">excel_file </span><span style="color:#F97583">=</span><span style="color:#F97583"> r</span><span style="color:#9ECBFF">"</span><span style="color:#DBEDFF">C:</span><span style="color:#85E89D;font-weight:bold">\U</span><span style="color:#DBEDFF">sers</span><span style="color:#85E89D;font-weight:bold">\L</span><span style="color:#DBEDFF">ENOVO</span><span style="color:#79B8FF">\D</span><span style="color:#DBEDFF">ownloads</span><span style="color:#85E89D;font-weight:bold">\E</span><span style="color:#DBEDFF">xcel</span><span style="color:#79B8FF">.</span><span style="color:#DBEDFF">xlsx</span><span style="color:#9ECBFF">"</span></span>
+<span class="line"><span style="color:#E1E4E8">pdf_file </span><span style="color:#F97583">=</span><span style="color:#F97583"> r</span><span style="color:#9ECBFF">"</span><span style="color:#DBEDFF">C:</span><span style="color:#85E89D;font-weight:bold">\U</span><span style="color:#DBEDFF">sers</span><span style="color:#85E89D;font-weight:bold">\L</span><span style="color:#DBEDFF">ENOVO</span><span style="color:#79B8FF">\D</span><span style="color:#DBEDFF">ownloads</span><span style="color:#85E89D;font-weight:bold">\E</span><span style="color:#DBEDFF">xceldata</span><span style="color:#79B8FF">.</span><span style="color:#DBEDFF">pdf</span><span style="color:#9ECBFF">"</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">excel </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> None</span></span>
+<span class="line"><span style="color:#E1E4E8">workbook </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> None</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">try</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#6A737D">    # Initialize Excel</span></span>
+<span class="line"><span style="color:#E1E4E8">    excel </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> win32.DispatchEx(</span><span style="color:#9ECBFF">"Excel.Application"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">    excel.Visible </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> False</span></span>
+<span class="line"><span style="color:#E1E4E8">    excel.DisplayAlerts </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> False</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">    # Open workbook</span></span>
+<span class="line"><span style="color:#E1E4E8">    workbook </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> excel.Workbooks.Open(</span></span>
+<span class="line"><span style="color:#E1E4E8">        os.path.abspath(excel_file),</span></span>
+<span class="line"><span style="color:#FFAB70">        ReadOnly</span><span style="color:#F97583">=</span><span style="color:#79B8FF">True</span></span>
+<span class="line"><span style="color:#E1E4E8">    )</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">    # Select worksheet</span></span>
+<span class="line"><span style="color:#E1E4E8">    worksheet </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> workbook.Worksheets(</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">    # Export to PDF</span></span>
+<span class="line"><span style="color:#E1E4E8">    worksheet.ExportAsFixedFormat(</span></span>
+<span class="line"><span style="color:#79B8FF">        0</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">        os.path.abspath(pdf_file)</span></span>
+<span class="line"><span style="color:#E1E4E8">    )</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">"Export PDF successfully!"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"PDF location: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">pdf_file</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">except</span><span style="color:#79B8FF"> Exception</span><span style="color:#F97583"> as</span><span style="color:#E1E4E8"> e:</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Export failed: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">e</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">finally</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> workbook </span><span style="color:#F97583">is</span><span style="color:#F97583"> not</span><span style="color:#79B8FF"> None</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#E1E4E8">        workbook.Close(</span><span style="color:#FFAB70">SaveChanges</span><span style="color:#F97583">=</span><span style="color:#79B8FF">False</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> excel </span><span style="color:#F97583">is</span><span style="color:#F97583"> not</span><span style="color:#79B8FF"> None</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#E1E4E8">        excel.Quit()</span></span></code></pre>
+<h2 id="8-how-to-run-the-application">8. How to Run the Application</h2>
+<p>After preparing the environment and updating the file paths, follow these steps.</p>
+<h3 id="step-1-install-the-dependency">Step 1: Install the Dependency</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">pip</span><span style="color:#9ECBFF"> install</span><span style="color:#9ECBFF"> pywin32</span></span></code></pre>
+<h3 id="step-2-prepare-the-excel-file">Step 2: Prepare the Excel File</h3>
+<p>Place your Excel workbook in the directory configured in the script.</p>
+<h3 id="step-3-configure-the-output-location">Step 3: Configure the Output Location</h3>
+<p>Make sure the destination directory exists and that the Python process has permission to write the output file.</p>
+<h3 id="step-4-execute-the-script">Step 4: Execute the Script</h3>
+<p>Open Command Prompt or PowerShell and run:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">python</span><span style="color:#9ECBFF"> appexlpdf.py</span></span></code></pre>
+<h3 id="step-5-check-the-result">Step 5: Check the Result</h3>
+<p>If the export succeeds, the terminal displays:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Export PDF successfully!</span></span>
+<span class="line"><span>PDF location: C:\Users\LENOVO\Downloads\Exceldata.pdf</span></span></code></pre>
+<p>The generated PDF should now be available at the configured destination.</p>
+<h2 id="9-important-considerations-and-limitations">9. Important Considerations and Limitations</h2>
+<p>Although this implementation is useful for basic automation, there are several limitations worth understanding.</p>
+<h3 id="windows-dependency">Windows Dependency</h3>
+<p>The project uses <code>pywin32</code> and Microsoft Excel COM Automation.</p>
+<p>Consequently, it requires a Windows environment with Microsoft Excel desktop installed.</p>
+<p>It is not designed to run directly on Linux or macOS.</p>
+<h3 id="excel-application-dependency">Excel Application Dependency</h3>
+<p>The script controls the installed Excel application rather than implementing its own Excel-to-PDF rendering engine.</p>
+<p>This means that Excel must be available and properly configured.</p>
+<h3 id="fixed-file-paths">Fixed File Paths</h3>
+<p>The current implementation defines input and output paths directly in the Python source code.</p>
+<p>This works for a simple personal automation script, but it is less flexible when used across multiple computers.</p>
+<p>A future improvement would be to accept paths through command-line arguments or a configuration file.</p>
+<h3 id="first-worksheet-only">First Worksheet Only</h3>
+<p>The current implementation selects <code>Worksheets(1)</code>.</p>
+<p>Therefore, it does not automatically export every worksheet in a workbook.</p>
+<p>Additional logic would be required to support multiple worksheets or selected sheets.</p>
+<h3 id="print-layout-configuration">Print Layout Configuration</h3>
+<p>The resulting PDF depends on the worksheet’s print configuration.</p>
+<p>A spreadsheet with an unsuitable print area or scaling configuration may produce an unexpected PDF layout.</p>
+<p>It is important to validate the output document before distributing it.</p>
+<h2 id="10-potential-improvements">10. Potential Improvements</h2>
+<p>This project can be extended into a more flexible document automation utility.</p>
+<p>Some possible improvements include:</p>
+<ol>
+<li><strong>Dynamic File Selection:</strong> Allow users to specify the Excel source file without modifying the Python script.</li>
+<li><strong>Batch Conversion:</strong> Process multiple Excel files from a specified directory.</li>
+<li><strong>Worksheet Selection:</strong> Allow users to select a worksheet by name or export all worksheets.</li>
+<li><strong>Output Directory Management:</strong> Automatically create the destination directory when necessary.</li>
+<li><strong>Logging:</strong> Record conversion results, timestamps, and errors.</li>
+<li><strong>Validation:</strong> Check whether the source file exists and whether the output PDF was successfully generated.</li>
+<li><strong>Configuration Management:</strong> Separate file paths and application settings from the main implementation.</li>
+</ol>
+<p>These improvements would make the script more maintainable and suitable for more complex automation scenarios.</p>
+<h2 id="11-conclusion">11. Conclusion</h2>
+<p>Automating Excel-to-PDF conversion with Python is a practical example of how programming can simplify repetitive office tasks.</p>
+<p>By combining Python, <code>pywin32</code>, and Microsoft Excel COM Automation, we can control Excel programmatically, open workbooks, select worksheets, and export documents into PDF format.</p>
+<p>Although this project implements a relatively straightforward workflow, it demonstrates an important automation concept: using Python to interact with existing desktop applications and automate tasks that would otherwise require manual intervention.</p>
+<p>The same concept can be extended to more advanced document processing workflows, including batch report generation, scheduled exports, and automated reporting systems.</p>
+<p><strong>Explore the source code:</strong></p>
+<p><a href="https://github.com/wawan95/exceltopdf_python">GitHub Repository: exceltopdf_python</a></p>
+<hr>
+<p><em>This project is part of my personal learning and software automation experiments. I will continue exploring Python and automation techniques through practical projects and technical implementations.</em></p>
+</div></article></main><footer class="site-footer" data-astro-cid-4ee7rn3o><p data-astro-cid-4ee7rn3o>© 2026 Sugeng Kurniawan. All rights reserved.</p></footer></div></body></html>
