@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-03T08:50:39.012Z",
+  "updatedAt": "2026-12-05T12:44:35.338Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Demutualisasi, OJK larang PT BEI melantai di bursa luar negeri",
+      "title": "Dirut KAI Percepat Penanganan Kepadatan Commuter Line Jabodetabek",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5896127/demutualisasi-ojk-larang-pt-bei-melantai-di-bursa-luar-negeri",
-      "publishedAt": "2026-12-03T08:03:40.000Z",
+      "url": "https://www.antaranews.com/berita/5901155/dirut-kai-percepat-penanganan-kepadatan-commuter-line-jabodetabek",
+      "publishedAt": "2026-12-05T12:25:21.000Z",
       "category": "Teknologi",
-      "trendScore": 99,
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pelari Elite Dunia Siap Hadapi Panas Jakarta di Pertamina Eco RunFest",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261205170442-625-1435368/pelari-elite-dunia-siap-hadapi-panas-jakarta-di-pertamina-eco-runfest",
+      "publishedAt": "2026-12-05T10:14:17.000Z",
+      "category": "Internasional",
+      "trendScore": 84,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pertamina pastikan tak ada korban jiwa kebakaran Kilang Balikpapan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901035/pertamina-pastikan-tak-ada-korban-jiwa-kebakaran-kilang-balikpapan",
+      "publishedAt": "2026-12-05T11:06:08.000Z",
+      "category": "Umum",
+      "trendScore": 83,
       "coverageCount": 3
     },
     {
-      "title": "Presiden tegaskan filosofi ekonomi Indonesia adalah pragmatisme",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5896239/presiden-tegaskan-filosofi-ekonomi-indonesia-adalah-pragmatisme",
-      "publishedAt": "2026-12-03T08:44:39.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Pertamina Sambut Usia ke-69 Lewat Transformasi Energi Digital",
+      "title": "Jet Tempur AS F-16 Jatuh Dekat Hormuz, Trump Buka Suara",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261203145446-625-1434624/pertamina-sambut-usia-ke-69-lewat-transformasi-energi-digital",
-      "publishedAt": "2026-12-03T08:16:55.000Z",
-      "category": "Teknologi",
-      "trendScore": 87,
+      "url": "https://www.cnnindonesia.com/internasional/20261205113552-134-1435283/jet-tempur-as-f-16-jatuh-dekat-hormuz-trump-buka-suara",
+      "publishedAt": "2026-12-05T04:50:50.000Z",
+      "category": "Olahraga",
+      "trendScore": 78,
       "coverageCount": 2
     },
     {
-      "title": "Satgas PRR Kerahkan Bantuan di Aceh Tenggara Sesuai Kebutuhan Daerah",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261203141925-4-790870/satgas-prr-kerahkan-bantuan-di-aceh-tenggara-sesuai-kebutuhan-daerah",
-      "publishedAt": "2026-12-03T07:25:45.000Z",
-      "category": "Teknologi",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Prabowo Ingin Sulap Batang, Walini-Subang Jadi Shenzhen Baru Indonesia",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261203120425-4-790804/prabowo-ingin-sulap-batang-walini-subang-jadi-shenzhen-baru-indonesia",
-      "publishedAt": "2026-12-03T05:32:38.000Z",
-      "category": "Nasional",
-      "trendScore": 83,
-      "coverageCount": 2
-    },
-    {
-      "title": "Menteri PU: Jalan Singaraja-Mengwitani dapat menjadi jalur alternatif",
+      "title": "Terkendala mesin, TB Adhi tetap bidik final Piala Dunia Rallycross",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5896259/menteri-pu-jalan-singaraja-mengwitani-dapat-menjadi-jalur-alternatif",
-      "publishedAt": "2026-12-03T08:48:25.000Z",
-      "category": "Nasional",
+      "url": "https://www.antaranews.com/berita/5901163/terkendala-mesin-tb-adhi-tetap-bidik-final-piala-dunia-rallycross",
+      "publishedAt": "2026-12-05T12:28:37.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Wamenpora ingin olahraga putri dan disabilitas lebih disorot media",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901151/wamenpora-ingin-olahraga-putri-dan-disabilitas-lebih-disorot-media",
+      "publishedAt": "2026-12-05T12:23:54.000Z",
+      "category": "Olahraga",
       "trendScore": 75,
       "coverageCount": 1
     }
