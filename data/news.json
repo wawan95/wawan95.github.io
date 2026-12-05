@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-05T12:44:35.338Z",
+  "updatedAt": "2026-12-05T20:37:34.232Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Dirut KAI Percepat Penanganan Kepadatan Commuter Line Jabodetabek",
+      "title": "Bus pemain diadang suporter, sepak mula MU vs Coventry ditunda",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901155/dirut-kai-percepat-penanganan-kepadatan-commuter-line-jabodetabek",
-      "publishedAt": "2026-12-05T12:25:21.000Z",
+      "url": "https://www.antaranews.com/berita/5901423/bus-pemain-diadang-suporter-sepak-mula-mu-vs-coventry-ditunda",
+      "publishedAt": "2026-12-05T15:52:22.000Z",
       "category": "Teknologi",
-      "trendScore": 87,
+      "trendScore": 82,
+      "coverageCount": 2
+    },
+    {
+      "title": "Hasil Liga Inggris: Chelsea Hajar Liverpool 3-0, Barcola Kartu Merah",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261205211908-178-1435419/hasil-liga-inggris-chelsea-hajar-liverpool-3-0-barcola-kartu-merah",
+      "publishedAt": "2026-12-05T14:28:24.000Z",
+      "category": "Olahraga",
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
@@ -18,43 +27,34 @@
       "url": "https://www.cnnindonesia.com/ekonomi/20261205170442-625-1435368/pelari-elite-dunia-siap-hadapi-panas-jakarta-di-pertamina-eco-runfest",
       "publishedAt": "2026-12-05T10:14:17.000Z",
       "category": "Internasional",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "Pertamina pastikan tak ada korban jiwa kebakaran Kilang Balikpapan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901035/pertamina-pastikan-tak-ada-korban-jiwa-kebakaran-kilang-balikpapan",
-      "publishedAt": "2026-12-05T11:06:08.000Z",
-      "category": "Umum",
-      "trendScore": 83,
-      "coverageCount": 3
-    },
-    {
-      "title": "Jet Tempur AS F-16 Jatuh Dekat Hormuz, Trump Buka Suara",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261205113552-134-1435283/jet-tempur-as-f-16-jatuh-dekat-hormuz-trump-buka-suara",
-      "publishedAt": "2026-12-05T04:50:50.000Z",
-      "category": "Olahraga",
-      "trendScore": 78,
-      "coverageCount": 2
-    },
-    {
-      "title": "Terkendala mesin, TB Adhi tetap bidik final Piala Dunia Rallycross",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901163/terkendala-mesin-tb-adhi-tetap-bidik-final-piala-dunia-rallycross",
-      "publishedAt": "2026-12-05T12:28:37.000Z",
-      "category": "Internasional",
       "trendScore": 75,
+      "coverageCount": 2
+    },
+    {
+      "title": "Ini 8 Bau yang Tidak Disukai Tikus, Usir Hama Tanpa Effort",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261204100609-284-1434856/ini-8-bau-yang-tidak-disukai-tikus-usir-hama-tanpa-effort",
+      "publishedAt": "2026-12-05T20:00:27.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Wamenpora ingin olahraga putri dan disabilitas lebih disorot media",
+      "title": "Rheza Danica raih podium, AHRT jaga peluang juara ARRC 2026",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901151/wamenpora-ingin-olahraga-putri-dan-disabilitas-lebih-disorot-media",
-      "publishedAt": "2026-12-05T12:23:54.000Z",
-      "category": "Olahraga",
-      "trendScore": 75,
+      "url": "https://www.antaranews.com/berita/5901491/rheza-danica-raih-podium-ahrt-jaga-peluang-juara-arrc-2026",
+      "publishedAt": "2026-12-05T18:03:46.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Lavrov: Rusia tidak mengakui statistik Barat untuk korban di Ukraina",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901487/lavrov-rusia-tidak-mengakui-statistik-barat-untuk-korban-di-ukraina",
+      "publishedAt": "2026-12-05T18:01:14.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
