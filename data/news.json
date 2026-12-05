@@ -1,59 +1,59 @@
 {
-  "updatedAt": "2026-12-05T02:56:08.554Z",
+  "updatedAt": "2026-12-05T12:08:23.487Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Harga emas Antam Sabtu ini naik Rp15.000 ke Rp2,540 juta per gram",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5900359/harga-emas-antam-sabtu-ini-naik-rp15000-ke-rp2540-juta-per-gram",
-      "publishedAt": "2026-12-05T02:40:16.000Z",
-      "category": "Teknologi",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Jokowi Respons Kerap Dikaitkan dengan Makar, Penyadapan dan Pembunuhan",
+      "title": "Pelari Elite Dunia Siap Hadapi Panas Jakarta di Pertamina Eco RunFest",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261205065503-32-1435233/jokowi-respons-kerap-dikaitkan-dengan-makar-penyadapan-dan-pembunuhan",
-      "publishedAt": "2026-12-05T00:15:31.000Z",
-      "category": "Teknologi",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "KAI Hadirkan enterTrain, Nikmati Film hingga Video Musik Selama Perjalanan Kereta Api",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5900363/kai-hadirkan-entertrain-nikmati-film-hingga-video-musik-selama-perjalanan-kereta-api",
-      "publishedAt": "2026-12-05T02:45:25.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Ajang Understanding China Conference Resmikan Mekanisme Kerja Sama Bisnis Hong Kong-Tiongkok Daratan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5900351/ajang-understanding-china-conference-resmikan-mekanisme-kerja-sama-bisnis-hong-kong-tiongkok-daratan",
-      "publishedAt": "2026-12-05T02:38:40.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Sambut Tahun 2027, Pemasok Bahan Kosmetik Global Siap Bidik Peluang Baru di Ajang PCHi 2027",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5900343/sambut-tahun-2027-pemasok-bahan-kosmetik-global-siap-bidik-peluang-baru-di-ajang-pchi-2027",
-      "publishedAt": "2026-12-05T02:34:23.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261205170442-625-1435368/pelari-elite-dunia-siap-hadapi-panas-jakarta-di-pertamina-eco-runfest",
+      "publishedAt": "2026-12-05T10:14:17.000Z",
       "category": "Internasional",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pertamina pastikan tak ada korban jiwa kebakaran Kilang Balikpapan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901035/pertamina-pastikan-tak-ada-korban-jiwa-kebakaran-kilang-balikpapan",
+      "publishedAt": "2026-12-05T11:06:08.000Z",
+      "category": "Umum",
+      "trendScore": 84,
+      "coverageCount": 3
+    },
+    {
+      "title": "Jet Tempur AS F-16 Jatuh Dekat Hormuz, Trump Buka Suara",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261205113552-134-1435283/jet-tempur-as-f-16-jatuh-dekat-hormuz-trump-buka-suara",
+      "publishedAt": "2026-12-05T04:50:50.000Z",
+      "category": "Olahraga",
+      "trendScore": 78,
+      "coverageCount": 2
+    },
+    {
+      "title": "Madagaskar: Mantan Presiden dan PM masuk daftar buronan internasional",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901111/madagaskar-mantan-presiden-dan-pm-masuk-daftar-buronan-internasional",
+      "publishedAt": "2026-12-05T11:48:18.000Z",
+      "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Tips Siapkan Dana Pendidikan Anak: Tabungan, Deposito, atau Investasi?",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261204133101-83-1434968/tips-siapkan-dana-pendidikan-anak-tabungan-deposito-atau-investasi",
-      "publishedAt": "2026-12-05T02:50:37.000Z",
-      "category": "Ekonomi",
+      "title": "Tanpa Megawati Hangestri, Hyundai Hillstate bungkam Red Sparks 3-0",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901107/tanpa-megawati-hangestri-hyundai-hillstate-bungkam-red-sparks-3-0",
+      "publishedAt": "2026-12-05T11:48:17.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Wamensos Dorong Revitalisasi Sentra Menuju Center of Excellence untuk Dukung Program Prioritas Presiden",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901103/wamensos-dorong-revitalisasi-sentra-menuju-center-of-excellence-untuk-dukung-program-prioritas-presiden",
+      "publishedAt": "2026-12-05T11:44:35.000Z",
+      "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     }
