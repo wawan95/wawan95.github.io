@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-04T20:56:56.765Z",
+  "updatedAt": "2026-12-05T02:56:08.554Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Sampah Pertamina Eco RunFest 2026 Bakal Diolah Jadi Bernilai Ekonomi",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261204203646-85-1435202/sampah-pertamina-eco-runfest-2026-bakal-diolah-jadi-bernilai-ekonomi",
-      "publishedAt": "2026-12-04T14:10:24.000Z",
+      "title": "Harga emas Antam Sabtu ini naik Rp15.000 ke Rp2,540 juta per gram",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5900359/harga-emas-antam-sabtu-ini-naik-rp15000-ke-rp2540-juta-per-gram",
+      "publishedAt": "2026-12-05T02:40:16.000Z",
       "category": "Teknologi",
-      "trendScore": 79,
+      "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Tesla mulai distribusikan FSD untuk pasar China",
+      "title": "Jokowi Respons Kerap Dikaitkan dengan Makar, Penyadapan dan Pembunuhan",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261205065503-32-1435233/jokowi-respons-kerap-dikaitkan-dengan-makar-penyadapan-dan-pembunuhan",
+      "publishedAt": "2026-12-05T00:15:31.000Z",
+      "category": "Teknologi",
+      "trendScore": 84,
+      "coverageCount": 2
+    },
+    {
+      "title": "KAI Hadirkan enterTrain, Nikmati Film hingga Video Musik Selama Perjalanan Kereta Api",
       "source": "ANTARA",
-      "url": "https://otomotif.antaranews.com/berita/5900131/tesla-mulai-distribusikan-fsd-untuk-pasar-china",
-      "publishedAt": "2026-12-04T20:51:56.000Z",
+      "url": "https://www.antaranews.com/berita/5900363/kai-hadirkan-entertrain-nikmati-film-hingga-video-musik-selama-perjalanan-kereta-api",
+      "publishedAt": "2026-12-05T02:45:25.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "KKP apresiasi komitmen Donggala, progres KNMP capai 38 persen",
+      "title": "Ajang Understanding China Conference Resmikan Mekanisme Kerja Sama Bisnis Hong Kong-Tiongkok Daratan",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5900111/kkp-apresiasi-komitmen-donggala-progres-knmp-capai-38-persen",
-      "publishedAt": "2026-12-04T20:24:45.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5900351/ajang-understanding-china-conference-resmikan-mekanisme-kerja-sama-bisnis-hong-kong-tiongkok-daratan",
+      "publishedAt": "2026-12-05T02:38:40.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "New Asia Forum capai lebih 30 MoU dan peluang investasi 194 miliar USD",
+      "title": "Sambut Tahun 2027, Pemasok Bahan Kosmetik Global Siap Bidik Peluang Baru di Ajang PCHi 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5900107/new-asia-forum-capai-lebih-30-mou-dan-peluang-investasi-194-miliar-usd",
-      "publishedAt": "2026-12-04T20:21:10.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5900343/sambut-tahun-2027-pemasok-bahan-kosmetik-global-siap-bidik-peluang-baru-di-ajang-pchi-2027",
+      "publishedAt": "2026-12-05T02:34:23.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Yusril: Pengibaran dua bendera jadi momentum perdamaian di Aceh",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5900095/yusril-pengibaran-dua-bendera-jadi-momentum-perdamaian-di-aceh",
-      "publishedAt": "2026-12-04T19:16:37.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Jadwal Siaran Langsung Super League: Arema dan Borneo FC Main",
+      "title": "Tips Siapkan Dana Pendidikan Anak: Tabungan, Deposito, atau Investasi?",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261204165635-142-1435100/jadwal-siaran-langsung-super-league-arema-dan-borneo-fc-main",
-      "publishedAt": "2026-12-04T19:30:32.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
+      "url": "https://www.cnnindonesia.com/ekonomi/20261204133101-83-1434968/tips-siapkan-dana-pendidikan-anak-tabungan-deposito-atau-investasi",
+      "publishedAt": "2026-12-05T02:50:37.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
