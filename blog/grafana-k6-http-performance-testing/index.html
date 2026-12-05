@@ -1,0 +1,392 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-4ee7rn3o><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="A practical guide to HTTP performance testing with Grafana k6. Learn to create test scripts, measure response times, validate HTTP responses, and analyze performance metrics."><link rel="canonical" href="https://sugengkurniawan.web.id/blog/grafana-k6-http-performance-testing/"><meta property="og:type" content="website"><meta property="og:site_name" content="Sugeng Kurniawan"><meta property="og:title" content="Basic HTTP Performance Testing Using Grafana k6: A Practical Tutorial | Sugeng Kurniawan"><meta property="og:description" content="A practical guide to HTTP performance testing with Grafana k6. Learn to create test scripts, measure response times, validate HTTP responses, and analyze performance metrics."><meta property="og:url" content="https://sugengkurniawan.web.id/blog/grafana-k6-http-performance-testing/"><meta property="og:image" content="https://sugengkurniawan.web.id/blog/_astro/performance-test-report.9LzWlQo5.png"><meta name="twitter:image" content="https://sugengkurniawan.web.id/blog/_astro/performance-test-report.9LzWlQo5.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Basic HTTP Performance Testing Using Grafana k6: A Practical Tutorial | Sugeng Kurniawan"><meta name="twitter:description" content="A practical guide to HTTP performance testing with Grafana k6. Learn to create test scripts, measure response times, validate HTTP responses, and analyze performance metrics."><title>Basic HTTP Performance Testing Using Grafana k6: A Practical Tutorial | Sugeng Kurniawan</title><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Basic HTTP Performance Testing Using Grafana k6: A Practical Tutorial","description":"A practical guide to HTTP performance testing with Grafana k6. Learn to create test scripts, measure response times, validate HTTP responses, and analyze performance metrics.","image":"https://sugengkurniawan.web.id/blog/_astro/performance-test-report.9LzWlQo5.png","datePublished":"2026-12-05T00:00:00.000Z","author":{"@type":"Person","name":"Sugeng Kurniawan","url":"https://sugengkurniawan.web.id/"},"publisher":{"@type":"Person","name":"Sugeng Kurniawan"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://sugengkurniawan.web.id/blog/grafana-k6-http-performance-testing/"}}</script><link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{color:#3d3d50;background:#fff;margin:0;font-family:Hind,sans-serif;font-size:15px;font-weight:300;line-height:1.8}a{color:#2a54f5;text-decoration:none;transition:all .3s}.site-wrapper[data-astro-cid-4ee7rn3o]{flex-direction:column;width:100%;max-width:1100px;min-height:100vh;margin:0 auto;padding:0 40px;display:flex}.site-header[data-astro-cid-4ee7rn3o]{border-bottom:1px solid #eee;justify-content:space-between;align-items:center;min-height:80px;display:flex}.site-brand[data-astro-cid-4ee7rn3o]{color:#2b2b3d;font-size:20px;font-weight:700}.site-nav[data-astro-cid-4ee7rn3o]{gap:28px;display:flex}.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o]{color:#3d3d50;font-weight:500}.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o]:hover,.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o].active{color:#2a54f5}main[data-astro-cid-4ee7rn3o]{flex:1}.site-footer[data-astro-cid-4ee7rn3o]{color:#888;text-align:center;border-top:1px solid #eee;margin-top:50px;padding:25px 0;font-size:13px}.site-footer[data-astro-cid-4ee7rn3o] p[data-astro-cid-4ee7rn3o]{margin:0}@media (width<=600px){.site-wrapper[data-astro-cid-4ee7rn3o]{padding:0 20px}.site-header[data-astro-cid-4ee7rn3o]{flex-wrap:wrap;gap:10px;min-height:70px;padding:15px 0}.site-brand[data-astro-cid-4ee7rn3o]{font-size:18px}.site-nav[data-astro-cid-4ee7rn3o]{gap:18px}}
+.article-detail[data-astro-cid-z7xolria]{max-width:760px;margin:0 auto;padding:55px 0}.back-link[data-astro-cid-z7xolria]{margin-bottom:35px;font-weight:500;display:inline-block}.category[data-astro-cid-z7xolria]{color:#2a54f5;letter-spacing:1.5px;text-transform:uppercase;font-size:12px;font-weight:600}.article-header[data-astro-cid-z7xolria] h1[data-astro-cid-z7xolria]{color:#2b2b3d;letter-spacing:-.8px;margin:16px 0;font-size:42px;font-weight:700;line-height:1.25}.article-description[data-astro-cid-z7xolria]{color:#777;margin-top:20px;font-size:18px;line-height:1.7}.article-meta[data-astro-cid-z7xolria]{color:#999;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px;font-size:12px;display:flex}.article-content[data-astro-cid-z7xolria]{color:#3d3d50;max-width:740px;margin-top:45px;font-size:16px;line-height:1.85}.article-content[data-astro-cid-z7xolria] h1,.article-content[data-astro-cid-z7xolria] h2,.article-content[data-astro-cid-z7xolria] h3{color:#2b2b3d;margin:35px 0 15px;font-weight:700}.article-content[data-astro-cid-z7xolria] p{margin-bottom:22px;line-height:1.85}.article-content[data-astro-cid-z7xolria] ul{margin-bottom:20px;padding-left:25px}@media (width<=600px){.article-detail[data-astro-cid-z7xolria]{padding:40px 0}.article-header[data-astro-cid-z7xolria] h1[data-astro-cid-z7xolria]{font-size:30px}}.article-content[data-astro-cid-z7xolria] h2{margin-top:48px;margin-bottom:18px;font-size:27px;line-height:1.4}.article-content[data-astro-cid-z7xolria] h3{margin-top:32px;margin-bottom:14px;font-size:21px;line-height:1.5}.article-content[data-astro-cid-z7xolria] a{color:#2a54f5;text-underline-offset:3px;text-decoration:underline}.article-content[data-astro-cid-z7xolria] strong{color:#2b2b3d;font-weight:600}.article-content[data-astro-cid-z7xolria] blockquote{color:#666;background:#f7f8fc;border-left:4px solid #2a54f5;border-radius:0 8px 8px 0;margin:30px 0;padding:18px 24px;font-style:italic}.article-content[data-astro-cid-z7xolria] :not(pre)>code{color:#7657d5;background:#f3f4f6;border-radius:5px;padding:3px 7px;font-family:monospace;font-size:.9em}.article-content[data-astro-cid-z7xolria] pre{color:#f5f5f5;tab-size:2;background:#242438;border:1px solid #38384d;border-radius:10px;margin:25px 0;padding:22px;font-size:14px;line-height:1.7;overflow-x:auto}.article-content[data-astro-cid-z7xolria] pre code{color:inherit;background:0 0;padding:0}.article-content[data-astro-cid-z7xolria] img{border-radius:10px;max-width:100%;height:auto;margin:30px auto;display:block}.article-content[data-astro-cid-z7xolria] ol,.article-content[data-astro-cid-z7xolria] ul{margin-bottom:24px;padding-left:28px}.article-content[data-astro-cid-z7xolria] li{margin-bottom:10px;padding-left:5px}.article-cover[data-astro-cid-z7xolria]{object-fit:cover;border-radius:12px;width:100%;max-height:420px;margin:24px 0 32px;display:block}@media (width<=768px){.article-cover[data-astro-cid-z7xolria]{object-fit:contain;height:auto;max-height:none}}.article-content[data-astro-cid-z7xolria] table{border-collapse:collapse;border-spacing:0;background:#fff;border:1px solid #dce1eb;border-radius:8px;width:100%;margin:28px 0;font-size:14px;line-height:1.6;overflow:hidden}.article-content[data-astro-cid-z7xolria] th{color:#2b2b3d;text-align:left;background:#eaf0ff;border:1px solid #dce1eb;padding:13px 16px;font-weight:700}.article-content[data-astro-cid-z7xolria] td{color:#3d3d50;border:1px solid #e2e5ec;padding:12px 16px}.article-content[data-astro-cid-z7xolria] tbody tr:nth-child(2n){background:#f7f8fc}.article-content[data-astro-cid-z7xolria] tbody tr:hover{background:#eef2ff}@media (width<=600px){.article-content[data-astro-cid-z7xolria] table{white-space:nowrap;display:block;overflow-x:auto}}
+</style></head><body data-astro-cid-4ee7rn3o><div class="site-wrapper" data-astro-cid-4ee7rn3o><header class="site-header" data-astro-cid-4ee7rn3o><a href="/blog/" class="site-brand" data-astro-cid-4ee7rn3o>Sugeng Kurniawan</a><nav class="site-nav" aria-label="Main navigation" data-astro-cid-4ee7rn3o><a href="https://sugengkurniawan.web.id/" data-astro-cid-4ee7rn3o>Home</a><a href="/blog/" class="active" data-astro-cid-4ee7rn3o>Blog</a></nav></header><main data-astro-cid-4ee7rn3o><article class="article-detail" data-astro-cid-z7xolria><a href="/blog/" class="back-link" data-astro-cid-z7xolria>← Back to Blog</a><header class="article-header" data-astro-cid-z7xolria><span class="category" data-astro-cid-z7xolria>QA Automation</span><h1 data-astro-cid-z7xolria>Basic HTTP Performance Testing Using Grafana k6: A Practical Tutorial</h1><img src="/blog/_astro/performance-test-report.9LzWlQo5_1l8MQh.webp" alt="Basic HTTP Performance Testing Using Grafana k6: A Practical Tutorial" data-astro-cid-z7xolria="true" loading="lazy" decoding="async" width="912" height="870" class="article-cover"><p class="article-description" data-astro-cid-z7xolria>A practical guide to HTTP performance testing with Grafana k6. Learn to create test scripts, measure response times, validate HTTP responses, and analyze performance metrics.</p><div class="article-meta" data-astro-cid-z7xolria><time datetime="2026-12-05T00:00:00.000Z" data-astro-cid-z7xolria>December 5, 2026</time><span data-astro-cid-z7xolria>·</span><span data-astro-cid-z7xolria>13 min read</span><span data-astro-cid-z7xolria>·</span><span data-astro-cid-z7xolria>Grafana k6, Performance Testing, Load Testing, QA Automation, JavaScript</span></div></header><div class="article-content" data-astro-cid-z7xolria><h2 id="introduction">Introduction</h2>
+<p>Performance is an important aspect of web application quality. A website should not only function correctly but also provide a reliable and responsive experience when users access it.</p>
+<p>In this tutorial, we will explore how to perform basic HTTP performance testing using <strong>Grafana k6</strong>, an open-source load testing tool.</p>
+<p>As a practical example, I will use my personal website, <a href="https://sugengkurniawan.web.id/">sugengkurniawan.web.id</a>, as the testing target. The project focuses on evaluating HTTP response times and validating the availability of three pages: the homepage, blog page, and an article page.</p>
+<p>Throughout this tutorial, we will learn how to:</p>
+<ul>
+<li>Create HTTP performance test scripts using JavaScript and Grafana k6.</li>
+<li>Configure Virtual Users (VUs), test duration, and test stages.</li>
+<li>Measure HTTP response times and validate HTTP status codes.</li>
+<li>Understand performance metrics such as Average Response Time and P95 latency.</li>
+<li>Generate JSON test summaries.</li>
+<li>Build an HTML performance dashboard and export test reports to PDF.</li>
+</ul>
+<p>By the end of this tutorial, you will understand the fundamentals of HTTP performance testing and how to present test results in a structured report.</p>
+<p><strong>Note:</strong> This is a beginner-level project focused on HTTP response performance and basic validation under low-load conditions. It is not intended to measure high-load capacity or backend performance.</p>
+<h2 id="1-what-is-grafana-k6">1. What Is Grafana k6?</h2>
+<p><a href="https://grafana.com/docs/k6/latest/">Grafana k6</a> is an open-source load testing tool designed to evaluate the performance and reliability of applications and APIs.</p>
+<p>It allows testers and developers to simulate virtual users accessing an application and measure how the system responds under different testing conditions.</p>
+<p>Unlike browser-based testing tools, k6 primarily focuses on protocol-level performance testing. For HTTP testing, it sends requests directly to the target endpoints without rendering web pages in a browser.</p>
+<p>Some important features include:</p>
+<ul>
+<li><strong>JavaScript-based scripting:</strong> Write test scenarios using JavaScript.</li>
+<li><strong>Virtual Users (VUs):</strong> Simulate users accessing an application concurrently.</li>
+<li><strong>Performance metrics:</strong> Collect response times, request counts, and other measurements.</li>
+<li><strong>Checks:</strong> Validate expected conditions, such as HTTP status codes.</li>
+<li><strong>Thresholds:</strong> Define performance expectations that determine whether a test passes or fails.</li>
+</ul>
+<p>These capabilities make k6 useful for basic performance testing as well as more advanced load testing scenarios.</p>
+<h2 id="2-project-overview">2. Project Overview</h2>
+<p>For this project, I created a simple HTTP performance testing suite using Grafana k6.</p>
+<p>The target application is my personal website:</p>
+<p><strong>Website:</strong> <a href="https://sugengkurniawan.web.id/">https://sugengkurniawan.web.id/</a></p>
+<p>The test suite evaluates three website pages:</p>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homepage</td>
+<td><code>/</code></td>
+</tr>
+<tr>
+<td>Blog</td>
+<td><code>/blog/</code></td>
+</tr>
+<tr>
+<td>Article</td>
+<td><code>/blog/python-excel-to-pdf-automation/</code></td>
+</tr>
+</tbody>
+</table>
+<p>The project includes three main test scripts:</p>
+<ul>
+<li><strong>single-page-test.js:</strong> Tests the response performance of an individual article page.</li>
+<li><strong>multi-page-test.js:</strong> Tests the homepage, blog page, and article page in one test execution.</li>
+<li><strong>load-test.js:</strong> Simulates a small number of virtual users accessing the homepage.</li>
+</ul>
+<p>The project also generates JSON summaries and provides an HTML dashboard to present the results.</p>
+<h3 id="project-structure">Project Structure</h3>
+<p>The repository has the following structure:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>grafana-k6-http-performance-testing/</span></span>
+<span class="line"><span>|</span></span>
+<span class="line"><span>|-- scripts/</span></span>
+<span class="line"><span>|   |-- load-test.js</span></span>
+<span class="line"><span>|   |-- multi-page-test.js</span></span>
+<span class="line"><span>|   |-- single-page-test.js</span></span>
+<span class="line"><span>|</span></span>
+<span class="line"><span>|-- reports/</span></span>
+<span class="line"><span>|   |-- homepage-summary.json</span></span>
+<span class="line"><span>|   |-- blog-summary.json</span></span>
+<span class="line"><span>|   |-- article-summary.json</span></span>
+<span class="line"><span>|</span></span>
+<span class="line"><span>|-- screenshots/</span></span>
+<span class="line"><span>|</span></span>
+<span class="line"><span>|-- report.html</span></span>
+<span class="line"><span>|-- README.md</span></span>
+<span class="line"><span>|-- .gitignore</span></span></code></pre>
+<p><strong>GitHub Repository:</strong> <a href="https://github.com/wawan95/grafana-k6-http-performance-testing">grafana-k6-http-performance-testing</a></p>
+<h2 id="3-understanding-the-test-scenarios">3. Understanding the Test Scenarios</h2>
+<p>Before executing performance tests, it is important to understand several basic concepts.</p>
+<h3 id="virtual-users-vus">Virtual Users (VUs)</h3>
+<p>A Virtual User represents a simulated user executing a test scenario.</p>
+<p>For example:</p>
+<ul>
+<li>1 VU represents one simulated user.</li>
+<li>3 VUs represent three simulated users running concurrently.</li>
+</ul>
+<p>Increasing the number of VUs allows us to observe how response times behave as more users access the application.</p>
+<p>However, a small number of VUs should not be interpreted as a comprehensive capacity test.</p>
+<h3 id="test-duration">Test Duration</h3>
+<p>Test duration defines how long a test scenario runs.</p>
+<p>For example, a 20-second test runs for approximately 20 seconds, depending on the scenario and execution configuration.</p>
+<h3 id="test-stages">Test Stages</h3>
+<p>Stages allow us to gradually increase or decrease the number of virtual users during a test.</p>
+<p>This project uses the following configuration in its staged scenarios:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#B392F0">stages</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">  { duration: </span><span style="color:#9ECBFF">'10s'</span><span style="color:#E1E4E8">, target: </span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#E1E4E8">  { duration: </span><span style="color:#9ECBFF">'10s'</span><span style="color:#E1E4E8">, target: </span><span style="color:#79B8FF">3</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#E1E4E8">  { duration: </span><span style="color:#9ECBFF">'10s'</span><span style="color:#E1E4E8">, target: </span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#E1E4E8">],</span></span></code></pre>
+<p>The configuration represents three phases:</p>
+<ol>
+<li><strong>Ramp-up:</strong> Increase the number of virtual users to 1 over 10 seconds.</li>
+<li><strong>Increase load:</strong> Increase the number of virtual users to 3 over the next 10 seconds.</li>
+<li><strong>Ramp-down:</strong> Gradually reduce the number of virtual users to 0 over 10 seconds.</li>
+</ol>
+<p>This provides a simple way to observe application response behavior during a small load variation.</p>
+<h3 id="think-time">Think Time</h3>
+<p>Think time is the waiting period between iterations of a virtual user’s activity.</p>
+<p>In k6, this can be implemented using the <code>sleep()</code> function.</p>
+<p>For example:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#B392F0">sleep</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">2</span><span style="color:#E1E4E8">);</span></span></code></pre>
+<p>This adds a two-second pause before the virtual user continues to the next iteration.</p>
+<p>Think time helps make simulated activity less aggressive than sending requests continuously without a pause.</p>
+<h2 id="4-prerequisites-and-installation">4. Prerequisites and Installation</h2>
+<p>Before running the project, prepare the following environment.</p>
+<h3 id="software-requirements">Software Requirements</h3>
+<ul>
+<li>Windows, Linux, or macOS.</li>
+<li>Grafana k6 installed.</li>
+<li>A code editor such as Visual Studio Code.</li>
+<li>Basic knowledge of JavaScript and HTTP requests.</li>
+<li>An accessible website or API to use as a testing target.</li>
+</ul>
+<h3 id="installing-grafana-k6">Installing Grafana k6</h3>
+<p>Follow the official installation instructions:</p>
+<p><a href="https://grafana.com/docs/k6/latest/set-up/install-k6/">Grafana k6 Installation Guide</a></p>
+<p>For Windows users, k6 can be installed using Windows Package Manager:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="powershell"><code><span class="line"><span style="color:#E1E4E8">winget install k6 </span><span style="color:#F97583">--</span><span style="color:#E1E4E8">source winget</span></span></code></pre>
+<p>After installation, verify that k6 is available:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="powershell"><code><span class="line"><span style="color:#E1E4E8">k6 version</span></span></code></pre>
+<p>If the installation is successful, the terminal displays the installed k6 version.</p>
+<h3 id="clone-the-repository">Clone the Repository</h3>
+<p>Download the project from GitHub:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">git</span><span style="color:#9ECBFF"> clone</span><span style="color:#9ECBFF"> https://github.com/wawan95/grafana-k6-http-performance-testing.git</span></span></code></pre>
+<p>Navigate to the project directory:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#79B8FF">cd</span><span style="color:#9ECBFF"> grafana-k6-http-performance-testing</span></span></code></pre>
+<h2 id="5-understanding-the-k6-test-scripts">5. Understanding the k6 Test Scripts</h2>
+<p>The project contains three JavaScript test scripts. Each script serves a different testing purpose.</p>
+<h3 id="a-single-page-performance-test">A. Single-Page Performance Test</h3>
+<p>The <code>single-page-test.js</code> script focuses on testing one article page.</p>
+<p>The test configuration uses:</p>
+<ul>
+<li>1 Virtual User.</li>
+<li>20 seconds of test duration.</li>
+<li>HTTP GET requests.</li>
+<li>Response time measurement.</li>
+<li>Basic response validation.</li>
+</ul>
+<p>A simplified example of an HTTP request and validation in k6 looks like this:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> http </span><span style="color:#F97583">from</span><span style="color:#9ECBFF"> 'k6/http'</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> { check, sleep } </span><span style="color:#F97583">from</span><span style="color:#9ECBFF"> 'k6'</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">export</span><span style="color:#F97583"> default</span><span style="color:#F97583"> function</span><span style="color:#E1E4E8"> () {</span></span>
+<span class="line"><span style="color:#F97583">  const</span><span style="color:#79B8FF"> response</span><span style="color:#F97583"> =</span><span style="color:#E1E4E8"> http.</span><span style="color:#B392F0">get</span><span style="color:#E1E4E8">(</span></span>
+<span class="line"><span style="color:#9ECBFF">    'https://sugengkurniawan.web.id/blog/python-excel-to-pdf-automation/'</span></span>
+<span class="line"><span style="color:#E1E4E8">  );</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#B392F0">  check</span><span style="color:#E1E4E8">(response, {</span></span>
+<span class="line"><span style="color:#9ECBFF">    'status is 200'</span><span style="color:#E1E4E8">: (</span><span style="color:#FFAB70">r</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">=&gt;</span><span style="color:#E1E4E8"> r.status </span><span style="color:#F97583">===</span><span style="color:#79B8FF"> 200</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">    'response has body'</span><span style="color:#E1E4E8">: (</span><span style="color:#FFAB70">r</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">=&gt;</span><span style="color:#E1E4E8"> r.body </span><span style="color:#F97583">&amp;&amp;</span><span style="color:#E1E4E8"> r.body.</span><span style="color:#79B8FF">length</span><span style="color:#F97583"> &gt;</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#E1E4E8">  });</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#B392F0">  sleep</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">2</span><span style="color:#E1E4E8">);</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>The script sends an HTTP GET request to the target URL.</p>
+<p>The <code>check()</code> function validates two conditions:</p>
+<ul>
+<li>The HTTP response status is 200.</li>
+<li>The response body is not empty.</li>
+</ul>
+<p>The <code>sleep(2)</code> function adds a two-second pause between iterations.</p>
+<h3 id="b-multi-page-performance-test">B. Multi-Page Performance Test</h3>
+<p>The <code>multi-page-test.js</code> script evaluates three different website pages in one test execution.</p>
+<p>It uses k6’s <code>group()</code> function to organize requests into separate testing groups.</p>
+<p>This makes it easier to identify which page is being tested and compare the results.</p>
+<p>The script also uses custom Trend metrics to collect response-time measurements for individual pages.</p>
+<p>Separate metrics can be used for:</p>
+<ul>
+<li>Homepage response time.</li>
+<li>Blog page response time.</li>
+<li>Article page response time.</li>
+</ul>
+<p>The staged configuration allows the test to increase the virtual user count gradually from 1 to 3 before ramping down.</p>
+<h3 id="c-load-test">C. Load Test</h3>
+<p>The <code>load-test.js</code> script focuses on the homepage.</p>
+<p>It uses the same staged approach:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#B392F0">stages</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">  { duration: </span><span style="color:#9ECBFF">'10s'</span><span style="color:#E1E4E8">, target: </span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#E1E4E8">  { duration: </span><span style="color:#9ECBFF">'10s'</span><span style="color:#E1E4E8">, target: </span><span style="color:#79B8FF">3</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#E1E4E8">  { duration: </span><span style="color:#9ECBFF">'10s'</span><span style="color:#E1E4E8">, target: </span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#E1E4E8">],</span></span></code></pre>
+<p>The script measures HTTP request performance while the number of virtual users changes.</p>
+<p>It also validates the response status and response body.</p>
+<p>The purpose is to observe basic response behavior under a small simulated load.</p>
+<h2 id="6-running-the-performance-tests">6. Running the Performance Tests</h2>
+<p>After preparing the environment and reviewing the scripts, we can execute the tests from the project directory.</p>
+<h3 id="run-the-single-page-test">Run the Single-Page Test</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">k6</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> scripts/single-page-test.js</span></span></code></pre>
+<h3 id="run-the-multi-page-test">Run the Multi-Page Test</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">k6</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> scripts/multi-page-test.js</span></span></code></pre>
+<h3 id="run-the-load-test">Run the Load Test</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">k6</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> scripts/load-test.js</span></span></code></pre>
+<p>After execution, k6 displays a summary in the terminal.</p>
+<p>The summary includes several important metrics, such as:</p>
+<ul>
+<li>Number of HTTP requests.</li>
+<li>Request duration.</li>
+<li>Number of checks passed and failed.</li>
+<li>Number of iterations.</li>
+<li>Virtual user information.</li>
+</ul>
+<h3 id="test-execution-result">Test Execution Result</h3>
+<p>The following screenshot shows an example of the k6 test execution output from this project.</p>
+<p><img alt="Grafana k6 Test Execution Result" loading="lazy" decoding="async" width="1367" height="440" src="/blog/_astro/grafana-k6-test-execution.BOKDWg-z_z8dV.webp"></p>
+<p>The terminal output provides an initial overview of the test execution and helps identify whether the requests and validation checks completed successfully.</p>
+<h2 id="7-understanding-test-results-and-metrics">7. Understanding Test Results and Metrics</h2>
+<p>After executing the tests, it is important to understand the metrics collected by k6.</p>
+<p>Here are some of the key metrics used in this project.</p>
+<h3 id="http-requests">HTTP Requests</h3>
+<p><code>http_reqs</code> represents the total number of HTTP requests generated during the test.</p>
+<p>A higher request count generally means that more requests were sent to the target application.</p>
+<h3 id="http-request-duration">HTTP Request Duration</h3>
+<p><code>http_req_duration</code> measures the time required to complete an HTTP request.</p>
+<p>It includes several timing components, such as:</p>
+<ul>
+<li>Sending the request.</li>
+<li>Waiting for the response.</li>
+<li>Receiving the response.</li>
+</ul>
+<p>This metric is useful for understanding how quickly the target application responds to HTTP requests.</p>
+<h3 id="average-response-time">Average Response Time</h3>
+<p>Average response time represents the arithmetic mean of the measured request durations.</p>
+<p>It provides a general overview of response performance, although it may not fully represent slower individual requests.</p>
+<h3 id="p95-latency">P95 Latency</h3>
+<p>P95, or the 95th percentile, represents the response-time value below which approximately 95% of the measured requests completed.</p>
+<p>For example, a P95 value of 500 ms means approximately 95% of the measured requests completed within 500 ms.</p>
+<p>P95 is useful because it provides additional insight into slower requests that may not be visible from the average response time alone.</p>
+<h3 id="checks">Checks</h3>
+<p>The <code>checks</code> metric shows the results of validation conditions defined in the test scripts.</p>
+<p>For example:</p>
+<ul>
+<li>HTTP status is 200.</li>
+<li>Response body is not empty.</li>
+</ul>
+<p>A successful check indicates that the corresponding condition was satisfied.</p>
+<p><strong>Important:</strong> A passing check does not automatically mean that an application meets a performance target. Performance thresholds must be defined separately when required.</p>
+<h2 id="8-creating-an-html-performance-dashboard">8. Creating an HTML Performance Dashboard</h2>
+<p>The default k6 terminal summary is useful for reviewing test execution, but it may not be the most convenient format for presenting results.</p>
+<p>To make the results easier to understand, this project includes a custom HTML performance dashboard.</p>
+<p>The dashboard reads the JSON summary files generated by the test scripts and presents the results in a visual format.</p>
+<p>It includes:</p>
+<ul>
+<li>Total HTTP requests.</li>
+<li>Failed requests.</li>
+<li>Average response time.</li>
+<li>P95 response time.</li>
+<li>Response-time comparisons across tested pages.</li>
+<li>Charts and detailed performance information.</li>
+</ul>
+<p>The dashboard uses HTML, CSS, and JavaScript to display the collected data.</p>
+<h3 id="viewing-the-dashboard-locally">Viewing the Dashboard Locally</h3>
+<p>Because the dashboard reads JSON files using JavaScript <code>fetch()</code>, it should be opened through a local HTTP server rather than directly using the <code>file://</code> protocol.</p>
+<p>For example, using Python:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">python</span><span style="color:#79B8FF"> -m</span><span style="color:#9ECBFF"> http.server</span><span style="color:#79B8FF"> 8000</span></span></code></pre>
+<p>Then open the following address in your browser:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>http://localhost:8000/report.html</span></span></code></pre>
+<p>Make sure the local server is started from the project directory so the dashboard can access the report files.</p>
+<h3 id="performance-test-report">Performance Test Report</h3>
+<p>The following screenshot shows the HTML dashboard generated by the project.</p>
+<p><img alt="Grafana k6 Performance Test Report" loading="lazy" decoding="async" width="912" height="870" src="/blog/_astro/performance-test-report.9LzWlQo5_1l8MQh.webp"></p>
+<p>The dashboard provides a consolidated view of the test results, making it easier to compare the response performance of the tested pages.</p>
+<h2 id="9-reviewing-the-test-results">9. Reviewing the Test Results</h2>
+<p>Based on the recorded test summaries in this project, the results are as follows:</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total HTTP Requests</td>
+<td style="text-align: right">29</td>
+</tr>
+<tr>
+<td>Failed Requests</td>
+<td style="text-align: right">0</td>
+</tr>
+<tr>
+<td>Average Response Time</td>
+<td style="text-align: right">142.08 ms</td>
+</tr>
+<tr>
+<td>Checks Passed</td>
+<td style="text-align: right">58</td>
+</tr>
+<tr>
+<td>Checks Failed</td>
+<td style="text-align: right">0</td>
+</tr>
+</tbody>
+</table>
+<h3 id="response-time-by-page">Response Time by Page</h3>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th style="text-align: right">Requests</th>
+<th style="text-align: right">Average Response Time</th>
+<th style="text-align: right">P95</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homepage</td>
+<td style="text-align: right">9</td>
+<td style="text-align: right">211.28 ms</td>
+<td style="text-align: right">386.34 ms</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td style="text-align: right">10</td>
+<td style="text-align: right">185.93 ms</td>
+<td style="text-align: right">521.69 ms</td>
+</tr>
+<tr>
+<td>Article</td>
+<td style="text-align: right">10</td>
+<td style="text-align: right">35.94 ms</td>
+<td style="text-align: right">41.94 ms</td>
+</tr>
+</tbody>
+</table>
+<p>The recorded results show that all 29 HTTP requests completed without reported request failures, and all 58 validation checks passed.</p>
+<p>The article page recorded the lowest average response time among the three tested pages.</p>
+<p>The blog page recorded the highest P95 value, indicating that its slower requests took longer than those of the other tested pages.</p>
+<p>The overall average response time of 142.08 ms is calculated across the recorded requests. The dashboard’s overall P95 display represents the highest page-level P95 value, rather than a statistically combined percentile across all requests.</p>
+<p>These results describe the behavior observed during this particular test execution. They should not be treated as a guarantee of future performance or as evidence of high-load capacity.</p>
+<h2 id="10-exporting-the-performance-report-to-pdf">10. Exporting the Performance Report to PDF</h2>
+<p>In addition to the HTML dashboard, the project provides a PDF export feature.</p>
+<p>This makes it easier to save and share the performance test results as a document.</p>
+<p>The dashboard includes functionality to export the report using JavaScript libraries:</p>
+<ul>
+<li><strong>html2canvas:</strong> Captures the dashboard content as an image.</li>
+<li><strong>jsPDF:</strong> Generates a PDF document from the captured content.</li>
+</ul>
+<p>The PDF report can be useful for:</p>
+<ul>
+<li>Technical documentation.</li>
+<li>Personal project portfolios.</li>
+<li>Performance test evidence.</li>
+<li>Sharing test results with other team members.</li>
+</ul>
+<p>The exported PDF provides a more portable version of the dashboard that can be reviewed without opening the local development environment.</p>
+<h2 id="11-conclusion">11. Conclusion</h2>
+<p>Grafana k6 provides a practical way to perform basic HTTP performance testing using JavaScript.</p>
+<p>Through this project, we explored how to create test scripts, simulate virtual users, validate HTTP responses, collect performance metrics, and present test results using a custom HTML dashboard.</p>
+<p>The project also demonstrates how performance test results can be stored as JSON files and exported into PDF reports for documentation and presentation purposes.</p>
+<p>Although this project focuses on a relatively small testing scenario, it provides a useful foundation for understanding performance testing concepts and working with k6.</p>
+<p>Possible future improvements include:</p>
+<ol>
+<li>Increasing virtual users and test duration for more comprehensive load scenarios.</li>
+<li>Adding performance thresholds to define measurable acceptance criteria.</li>
+<li>Integrating k6 with Grafana for real-time monitoring and visualization.</li>
+<li>Testing additional pages and API endpoints.</li>
+<li>Integrating performance tests into a CI/CD pipeline.</li>
+<li>Monitoring server-side metrics such as CPU and memory usage through suitable monitoring tools.</li>
+</ol>
+<p><strong>Explore the source code:</strong></p>
+<p>
+  <strong>Explore the source code:</strong>
+</p>
+<p>
+  <a
+    href="https://github.com/wawan95/grafana-k6-http-performance-testing"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    GitHub Repository: grafana-k6-http-performance-testing
+  </a>
+</p>
+<hr>
+<p><em>This project is part of my personal learning and QA automation portfolio. I will continue exploring performance testing, automation, and software quality engineering through practical projects and technical implementations.</em></p>
+</div></article></main><footer class="site-footer" data-astro-cid-4ee7rn3o><p data-astro-cid-4ee7rn3o>© 2026 Sugeng Kurniawan. All rights reserved.</p></footer></div></body></html>
