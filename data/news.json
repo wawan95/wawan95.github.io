@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-05T20:37:34.232Z",
+  "updatedAt": "2026-12-06T02:23:55.330Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Bus pemain diadang suporter, sepak mula MU vs Coventry ditunda",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901423/bus-pemain-diadang-suporter-sepak-mula-mu-vs-coventry-ditunda",
-      "publishedAt": "2026-12-05T15:52:22.000Z",
-      "category": "Teknologi",
-      "trendScore": 82,
-      "coverageCount": 2
-    },
-    {
-      "title": "Hasil Liga Inggris: Chelsea Hajar Liverpool 3-0, Barcola Kartu Merah",
+      "title": "Jet Tempur F-16 AS Jatuh di Selat Hormuz, Diduga Akibat Salah Tembak",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261205211908-178-1435419/hasil-liga-inggris-chelsea-hajar-liverpool-3-0-barcola-kartu-merah",
-      "publishedAt": "2026-12-05T14:28:24.000Z",
+      "url": "https://www.cnnindonesia.com/internasional/20261206074908-134-1435455/jet-tempur-f-16-as-jatuh-di-selat-hormuz-diduga-akibat-salah-tembak",
+      "publishedAt": "2026-12-06T01:20:20.000Z",
       "category": "Olahraga",
-      "trendScore": 80,
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Pelari Elite Dunia Siap Hadapi Panas Jakarta di Pertamina Eco RunFest",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261205170442-625-1435368/pelari-elite-dunia-siap-hadapi-panas-jakarta-di-pertamina-eco-runfest",
-      "publishedAt": "2026-12-05T10:14:17.000Z",
-      "category": "Internasional",
+      "title": "Menekraf: Paviliun Indonesia di ATF 2026 jadi pintu ekspansi ke Asia",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901707/menekraf-paviliun-indonesia-di-atf-2026-jadi-pintu-ekspansi-ke-asia",
+      "publishedAt": "2026-12-06T02:22:35.000Z",
+      "category": "Nasional",
       "trendScore": 75,
-      "coverageCount": 2
+      "coverageCount": 1
     },
     {
-      "title": "Ini 8 Bau yang Tidak Disukai Tikus, Usir Hama Tanpa Effort",
+      "title": "VIDEO: Gratis Isi Ulang Air Minum di Ruang Publik",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261204100609-284-1434856/ini-8-bau-yang-tidak-disukai-tikus-usir-hama-tanpa-effort",
-      "publishedAt": "2026-12-05T20:00:27.000Z",
+      "url": "https://www.cnnindonesia.com/tv/20261204213257-400-1435212/video-gratis-isi-ulang-air-minum-di-ruang-publik",
+      "publishedAt": "2026-12-06T02:02:37.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Apa Itu Saham HSC yang Didepak BEI dari Perhitungan IHSG?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261128165823-82-1432725/apa-itu-saham-hsc-yang-didepak-bei-dari-perhitungan-ihsg",
+      "publishedAt": "2026-12-06T02:01:57.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pemkot Pontianak tanamkan nilai antikorupsi lewat integrity fun games",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5901679/pemkot-pontianak-tanamkan-nilai-antikorupsi-lewat-integrity-fun-games",
+      "publishedAt": "2026-12-06T01:50:46.000Z",
       "category": "Teknologi",
       "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Rheza Danica raih podium, AHRT jaga peluang juara ARRC 2026",
+      "title": "Korban kebakaran tewas di Jakut terjebak usai selamatkan kucing",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901491/rheza-danica-raih-podium-ahrt-jaga-peluang-juara-arrc-2026",
-      "publishedAt": "2026-12-05T18:03:46.000Z",
+      "url": "https://www.antaranews.com/berita/5901675/korban-kebakaran-tewas-di-jakut-terjebak-usai-selamatkan-kucing",
+      "publishedAt": "2026-12-06T01:50:28.000Z",
       "category": "Teknologi",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Lavrov: Rusia tidak mengakui statistik Barat untuk korban di Ukraina",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901487/lavrov-rusia-tidak-mengakui-statistik-barat-untuk-korban-di-ukraina",
-      "publishedAt": "2026-12-05T18:01:14.000Z",
-      "category": "Teknologi",
-      "trendScore": 72,
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
