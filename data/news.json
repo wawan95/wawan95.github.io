@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-06T02:23:55.330Z",
+  "updatedAt": "2026-12-06T12:05:22.023Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Jet Tempur F-16 AS Jatuh di Selat Hormuz, Diduga Akibat Salah Tembak",
+      "title": "Ribuan Pelari Eco RunFest 2026 Pakai Eco Jersey dari Sampah Plastik",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261206074908-134-1435455/jet-tempur-f-16-as-jatuh-di-selat-hormuz-diduga-akibat-salah-tembak",
-      "publishedAt": "2026-12-06T01:20:20.000Z",
-      "category": "Olahraga",
-      "trendScore": 86,
+      "url": "https://www.cnnindonesia.com/ekonomi/20261206181411-625-1435626/ribuan-pelari-eco-runfest-2026-pakai-eco-jersey-dari-sampah-plastik",
+      "publishedAt": "2026-12-06T11:19:21.000Z",
+      "category": "Teknologi",
+      "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Menekraf: Paviliun Indonesia di ATF 2026 jadi pintu ekspansi ke Asia",
+      "title": "Roots of Energy: Memulihkan gambut, membuka peluang ekonomi",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901707/menekraf-paviliun-indonesia-di-atf-2026-jadi-pintu-ekspansi-ke-asia",
-      "publishedAt": "2026-12-06T02:22:35.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "VIDEO: Gratis Isi Ulang Air Minum di Ruang Publik",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261204213257-400-1435212/video-gratis-isi-ulang-air-minum-di-ruang-publik",
-      "publishedAt": "2026-12-06T02:02:37.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Apa Itu Saham HSC yang Didepak BEI dari Perhitungan IHSG?",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261128165823-82-1432725/apa-itu-saham-hsc-yang-didepak-bei-dari-perhitungan-ihsg",
-      "publishedAt": "2026-12-06T02:01:57.000Z",
+      "url": "https://www.antaranews.com/berita/5902519/roots-of-energy-memulihkan-gambut-membuka-peluang-ekonomi",
+      "publishedAt": "2026-12-06T12:04:08.000Z",
       "category": "Ekonomi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Pemkot Pontianak tanamkan nilai antikorupsi lewat integrity fun games",
+      "title": "BBM dari jerami RON 98 karya Indonesia meluncur ke Timor Leste",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901679/pemkot-pontianak-tanamkan-nilai-antikorupsi-lewat-integrity-fun-games",
-      "publishedAt": "2026-12-06T01:50:46.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5902507/bbm-dari-jerami-ron-98-karya-indonesia-meluncur-ke-timor-leste",
+      "publishedAt": "2026-12-06T11:51:54.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Korban kebakaran tewas di Jakut terjebak usai selamatkan kucing",
+      "title": "Presiden perkuat peran lembaga yudikatif dalam pemberantasan korupsi",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5901675/korban-kebakaran-tewas-di-jakut-terjebak-usai-selamatkan-kucing",
-      "publishedAt": "2026-12-06T01:50:28.000Z",
+      "url": "https://www.antaranews.com/video/5902479/presiden-perkuat-peran-lembaga-yudikatif-dalam-pemberantasan-korupsi",
+      "publishedAt": "2026-12-06T11:43:23.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Kementerian ESDM salurkan 120 pompa air BBG di Purbalingga",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5902499/kementerian-esdm-salurkan-120-pompa-air-bbg-di-purbalingga",
+      "publishedAt": "2026-12-06T11:42:57.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "VIDEO: Ruang Digital Tak Terkendali, Hoaks Picu Konflik?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/tv/20261206171534-407-1435606/video-ruang-digital-tak-terkendali-hoaks-picu-konflik",
+      "publishedAt": "2026-12-06T12:00:35.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
