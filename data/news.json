@@ -1,61 +1,61 @@
 {
-  "updatedAt": "2026-12-07T02:37:56.740Z",
+  "updatedAt": "2026-12-07T13:41:28.218Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Harga emas Antam Senin ini naik Rp10.000 ke Rp2,550 juta per gram",
+      "title": "Menkeu bakal selaraskan laporan keuangan Danantara dan pemerintah",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5903075/harga-emas-antam-senin-ini-naik-rp10000-ke-rp2550-juta-per-gram",
-      "publishedAt": "2026-12-07T02:21:42.000Z",
+      "url": "https://www.antaranews.com/berita/5905019/menkeu-bakal-selaraskan-laporan-keuangan-danantara-dan-pemerintah",
+      "publishedAt": "2026-12-07T13:34:22.000Z",
+      "category": "Nasional",
+      "trendScore": 100,
+      "coverageCount": 3
+    },
+    {
+      "title": "Kemen PU perbaiki SPAM pascabanjir susulan di Bener Meriah, Aceh",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5905043/kemen-pu-perbaiki-spam-pascabanjir-susulan-di-bener-meriah-aceh",
+      "publishedAt": "2026-12-07T13:38:44.000Z",
       "category": "Teknologi",
       "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Awal Pekan Mau Cuan? Simak 5 Saham Pilihan Hari Ini",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20261207083800-17-791557/awal-pekan-mau-cuan-simak-5-saham-pilihan-hari-ini",
-      "publishedAt": "2026-12-07T01:50:33.000Z",
-      "category": "Ekonomi",
+      "title": "Polri tangkap 14 tersangka terkait kericuhan di Malang dan Papua",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5904879/polri-tangkap-14-tersangka-terkait-kericuhan-di-malang-dan-papua",
+      "publishedAt": "2026-12-07T13:37:06.000Z",
+      "category": "Teknologi",
       "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "BMKG prakirakan sebagian besar wilayah Indonesia hujan ringan hari ini",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5902987/bmkg-prakirakan-sebagian-besar-wilayah-indonesia-hujan-ringan-hari-ini",
-      "publishedAt": "2026-12-07T00:35:42.000Z",
-      "category": "Nasional",
-      "trendScore": 85,
-      "coverageCount": 2
-    },
-    {
-      "title": "ICT: BUMN telekomunikasi berpeluang kuasai bisnis data center",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5903095/ict-bumn-telekomunikasi-berpeluang-kuasai-bisnis-data-center",
-      "publishedAt": "2026-12-07T02:35:37.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Netanyahu dan sekutunya kecam rencana pemerintahan Eisenkot",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5903071/netanyahu-dan-sekutunya-kecam-rencana-pemerintahan-eisenkot",
-      "publishedAt": "2026-12-07T02:17:06.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "AS Pertimbangkan Batasi Riset Kriptografi Berbasis AI, Ini Alasannya",
+      "title": "Harga Tahu Mulai Naik di Pasar Jakarta Selatan",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/teknologi/20261207090518-192-1435713/as-pertimbangkan-batasi-riset-kriptografi-berbasis-ai-ini-alasannya",
-      "publishedAt": "2026-12-07T02:35:18.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261207201749-92-1436041/harga-tahu-mulai-naik-di-pasar-jakarta-selatan",
+      "publishedAt": "2026-12-07T13:29:19.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Kualifikasi Piala Eropa 2028: Italia di Grup Enteng, Garansi Lolos?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261207141513-142-1435871/kualifikasi-piala-eropa-2028-italia-di-grup-enteng-garansi-lolos",
+      "publishedAt": "2026-12-07T10:16:20.000Z",
+      "category": "Internasional",
+      "trendScore": 83,
+      "coverageCount": 2
+    },
+    {
+      "title": "Rupiah Ditutup Menguat ke Rp18.398 per Dolar AS Senin Sore",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261207155741-78-1435930/rupiah-ditutup-menguat-ke-rp18398-per-dolar-as-senin-sore",
+      "publishedAt": "2026-12-07T09:17:32.000Z",
+      "category": "Ekonomi",
+      "trendScore": 82,
+      "coverageCount": 2
     }
   ]
 }
