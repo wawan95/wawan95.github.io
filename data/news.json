@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-06T20:39:32.404Z",
+  "updatedAt": "2026-12-07T02:37:56.740Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Persebaya pecat Bernardo Tavares usai kalah dari Persib Bandung 1-3",
+      "title": "Harga emas Antam Senin ini naik Rp10.000 ke Rp2,550 juta per gram",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5902743/persebaya-pecat-bernardo-tavares-usai-kalah-dari-persib-bandung-1-3",
-      "publishedAt": "2026-12-06T15:13:38.000Z",
+      "url": "https://www.antaranews.com/berita/5903075/harga-emas-antam-senin-ini-naik-rp10000-ke-rp2550-juta-per-gram",
+      "publishedAt": "2026-12-07T02:21:42.000Z",
       "category": "Teknologi",
-      "trendScore": 81,
+      "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Penampakan Pasar Singosari di Malang Ambruk, 2 Orang Meninggal Dunia",
+      "title": "Awal Pekan Mau Cuan? Simak 5 Saham Pilihan Hari Ini",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261206195719-7-791504/penampakan-pasar-singosari-di-malang-ambruk-2-orang-meninggal-dunia",
-      "publishedAt": "2026-12-06T13:11:57.000Z",
+      "url": "https://www.cnbcindonesia.com/market/20261207083800-17-791557/awal-pekan-mau-cuan-simak-5-saham-pilihan-hari-ini",
+      "publishedAt": "2026-12-07T01:50:33.000Z",
       "category": "Ekonomi",
-      "trendScore": 78,
+      "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Ribuan Pelari Eco RunFest 2026 Pakai Eco Jersey dari Sampah Plastik",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261206181411-625-1435626/ribuan-pelari-eco-runfest-2026-pakai-eco-jersey-dari-sampah-plastik",
-      "publishedAt": "2026-12-06T11:19:21.000Z",
-      "category": "Teknologi",
-      "trendScore": 76,
-      "coverageCount": 2
-    },
-    {
-      "title": "Bos CIA Beber Syarat yang Bisa Bikin Putin Mau Berdamai dengan Ukraina",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261206155708-134-1435582/bos-cia-beber-syarat-yang-bisa-bikin-putin-mau-berdamai-dengan-ukraina",
-      "publishedAt": "2026-12-06T20:00:54.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "AS Resmi Buka Jembatan Penyeberangan Satwa Liar Terbesar di Dunia",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261206143542-269-1435559/as-resmi-buka-jembatan-penyeberangan-satwa-liar-terbesar-di-dunia",
-      "publishedAt": "2026-12-06T19:00:22.000Z",
-      "category": "Internasional",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "NasDem tegaskan dukung wapres baru dari kalangan partai",
+      "title": "BMKG prakirakan sebagian besar wilayah Indonesia hujan ringan hari ini",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5902879/nasdem-tegaskan-dukung-wapres-baru-dari-kalangan-partai",
-      "publishedAt": "2026-12-06T18:37:36.000Z",
+      "url": "https://www.antaranews.com/berita/5902987/bmkg-prakirakan-sebagian-besar-wilayah-indonesia-hujan-ringan-hari-ini",
+      "publishedAt": "2026-12-07T00:35:42.000Z",
+      "category": "Nasional",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "ICT: BUMN telekomunikasi berpeluang kuasai bisnis data center",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5903095/ict-bumn-telekomunikasi-berpeluang-kuasai-bisnis-data-center",
+      "publishedAt": "2026-12-07T02:35:37.000Z",
       "category": "Teknologi",
-      "trendScore": 72,
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Netanyahu dan sekutunya kecam rencana pemerintahan Eisenkot",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5903071/netanyahu-dan-sekutunya-kecam-rencana-pemerintahan-eisenkot",
+      "publishedAt": "2026-12-07T02:17:06.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "AS Pertimbangkan Batasi Riset Kriptografi Berbasis AI, Ini Alasannya",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/teknologi/20261207090518-192-1435713/as-pertimbangkan-batasi-riset-kriptografi-berbasis-ai-ini-alasannya",
+      "publishedAt": "2026-12-07T02:35:18.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
