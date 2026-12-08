@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-08T04:28:05.774Z",
+  "updatedAt": "2026-12-08T18:40:31.391Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "DPR lantik anggota pengganti Rahmat Gobel hingga Sarmuji",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5905863/dpr-lantik-anggota-pengganti-rahmat-gobel-hingga-sarmuji",
-      "publishedAt": "2026-12-08T04:10:06.000Z",
-      "category": "Nasional",
+      "title": "KPK Respons Pembelaan Yaqut soal Arahan Jokowi Terkait Kuota Haji",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261208215021-12-1436537/kpk-respons-pembelaan-yaqut-soal-arahan-jokowi-terkait-kuota-haji",
+      "publishedAt": "2026-12-08T18:00:21.000Z",
+      "category": "Teknologi",
       "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Pemprov Papeg dorong aktivitas ekonomi aktif pada Senin 7 Desember",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5905891/pemprov-papeg-dorong-aktivitas-ekonomi-aktif-pada-senin-7-desember",
-      "publishedAt": "2026-12-08T04:23:40.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "BPJS Ketenagakerjaan dan Telkom Indonesia Perkuat Sinergi Digital, Wujudkan Pelindungan Pekerja yang Menyeluruh",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5905883/bpjs-ketenagakerjaan-dan-telkom-indonesia-perkuat-sinergi-digital-wujudkan-pelindungan-pekerja-yang-menyeluruh",
-      "publishedAt": "2026-12-08T04:20:33.000Z",
+      "title": "Danantara Mau Dirikan Asuransi Jiwa Syariah Indonesia, Modal Rp500 M",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261208154109-17-792104/danantara-mau-dirikan-asuransi-jiwa-syariah-indonesia-modal-rp500-m",
+      "publishedAt": "2026-12-08T11:30:49.000Z",
       "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
+      "trendScore": 79,
+      "coverageCount": 2
     },
     {
-      "title": "Bapanas: GPM digelar 15.211 kali di seluruh Indonesia hingga November",
+      "title": "Yusril targetkan inpres korban HAM berat diteken Presiden pada 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5905879/bapanas-gpm-digelar-15211-kali-di-seluruh-indonesia-hingga-november",
-      "publishedAt": "2026-12-08T04:19:27.000Z",
+      "url": "https://www.antaranews.com/berita/5908443/yusril-targetkan-inpres-korban-ham-berat-diteken-presiden-pada-2027",
+      "publishedAt": "2026-12-08T17:53:08.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Anggota DPR minta aparat usut sumber penyebar hoaks picu Papua rusuh",
+      "title": "Pelatih MLBB Putri nilai sport science perkuat persiapan di WEC 2026",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5905875/anggota-dpr-minta-aparat-usut-sumber-penyebar-hoaks-picu-papua-rusuh",
-      "publishedAt": "2026-12-08T04:17:49.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pohon Natal Terbesar di Dunia Bakal Menyala Sampai 10 Januari 2027",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261208090935-269-1436139/pohon-natal-terbesar-di-dunia-bakal-menyala-sampai-10-januari-2027",
-      "publishedAt": "2026-12-08T04:15:10.000Z",
+      "url": "https://www.antaranews.com/berita/5908431/pelatih-mlbb-putri-nilai-sport-science-perkuat-persiapan-di-wec-2026",
+      "publishedAt": "2026-12-08T17:46:10.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pemprov Kalteng raih predikat informatif dari Komisi Informasi Pusat",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5908419/pemprov-kalteng-raih-predikat-informatif-dari-komisi-informasi-pusat",
+      "publishedAt": "2026-12-08T17:30:32.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Emil Minta Rayo Vallecano Jaga Keseimbangan usai Kembali Menang",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261208194758-142-1436499/emil-minta-rayo-vallecano-jaga-keseimbangan-usai-kembali-menang",
+      "publishedAt": "2026-12-08T17:45:10.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
