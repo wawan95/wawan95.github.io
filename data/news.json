@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-08T18:40:31.391Z",
+  "updatedAt": "2026-12-09T05:53:15.528Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "KPK Respons Pembelaan Yaqut soal Arahan Jokowi Terkait Kuota Haji",
+      "title": "Presiden Prabowo resmikan pabrik baterai EV di Karawang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5908995/presiden-prabowo-resmikan-pabrik-baterai-ev-di-karawang",
+      "publishedAt": "2026-12-09T05:41:15.000Z",
+      "category": "Nasional",
+      "trendScore": 100,
+      "coverageCount": 3
+    },
+    {
+      "title": "Dua orang dilaporkan tewas akibat penembakan di klinik gigi di Jepang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5908835/dua-orang-dilaporkan-tewas-akibat-penembakan-di-klinik-gigi-di-jepang",
+      "publishedAt": "2026-12-09T04:00:59.000Z",
+      "category": "Internasional",
+      "trendScore": 98,
+      "coverageCount": 3
+    },
+    {
+      "title": "RUU Pidana Mati Selangkah Lagi Jadi UU, Akan Dibawa ke Paripurna DPR",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261208215021-12-1436537/kpk-respons-pembelaan-yaqut-soal-arahan-jokowi-terkait-kuota-haji",
-      "publishedAt": "2026-12-08T18:00:21.000Z",
-      "category": "Teknologi",
+      "url": "https://www.cnnindonesia.com/nasional/20261209114642-32-1436673/ruu-pidana-mati-selangkah-lagi-jadi-uu-akan-dibawa-ke-paripurna-dpr",
+      "publishedAt": "2026-12-09T05:13:50.000Z",
+      "category": "Nasional",
       "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Danantara Mau Dirikan Asuransi Jiwa Syariah Indonesia, Modal Rp500 M",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20261208154109-17-792104/danantara-mau-dirikan-asuransi-jiwa-syariah-indonesia-modal-rp500-m",
-      "publishedAt": "2026-12-08T11:30:49.000Z",
-      "category": "Nasional",
-      "trendScore": 79,
+      "title": "OJK limpahkan tiga tersangka manipulasi saham ARTI ke Kejari Jaksel",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5908879/ojk-limpahkan-tiga-tersangka-manipulasi-saham-arti-ke-kejari-jaksel",
+      "publishedAt": "2026-12-09T04:45:55.000Z",
+      "category": "Ekonomi",
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Yusril targetkan inpres korban HAM berat diteken Presiden pada 2027",
+      "title": "KM Tagai Emas alami kebocoran di Kepulauan Aru, minta bantuan evakuasi",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5908443/yusril-targetkan-inpres-korban-ham-berat-diteken-presiden-pada-2027",
-      "publishedAt": "2026-12-08T17:53:08.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5909007/km-tagai-emas-alami-kebocoran-di-kepulauan-aru-minta-bantuan-evakuasi",
+      "publishedAt": "2026-12-09T05:48:52.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Pelatih MLBB Putri nilai sport science perkuat persiapan di WEC 2026",
+      "title": "Pangan RI kokoh hadapi gejolak global, petani kian sejahtera",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5908431/pelatih-mlbb-putri-nilai-sport-science-perkuat-persiapan-di-wec-2026",
-      "publishedAt": "2026-12-08T17:46:10.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pemprov Kalteng raih predikat informatif dari Komisi Informasi Pusat",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5908419/pemprov-kalteng-raih-predikat-informatif-dari-komisi-informasi-pusat",
-      "publishedAt": "2026-12-08T17:30:32.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Emil Minta Rayo Vallecano Jaga Keseimbangan usai Kembali Menang",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261208194758-142-1436499/emil-minta-rayo-vallecano-jaga-keseimbangan-usai-kembali-menang",
-      "publishedAt": "2026-12-08T17:45:10.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5908991/pangan-ri-kokoh-hadapi-gejolak-global-petani-kian-sejahtera",
+      "publishedAt": "2026-12-09T05:39:20.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
