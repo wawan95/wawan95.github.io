@@ -405,7 +405,9 @@
     border: 1px solid rgba(128, 128, 128, 0.2);
     border-radius: 12px;
     background: rgba(128, 128, 128, 0.035);
-    transition: all 0.3s ease;
+     transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 .skill-card:hover {
@@ -482,7 +484,9 @@
     background: rgba(128, 128, 128, 0.06);
     font-size: 12px;
     font-weight: 500;
-    transition: all 0.2s ease;
+     transition: color 0.2s ease,
+                border-color 0.2s ease,
+                background-color 0.2s ease;
 }
 
 .skill-tags span:hover {
@@ -558,4 +562,20 @@
 .site-nav a:hover,
 .site-nav a.active {
     color: #38bdf8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-title,
+    .hero-title span,
+    .hero-subtitle,
+    .hero-description,
+    .animated-text::after {
+        animation: none !important;
+    }
+
+    .interest-item,
+    .skill-card,
+    .skill-tags span {
+        transition: all 0.3s ease;
+    }
 }
