@@ -604,6 +604,9 @@
 .skill-card span {
     color: #595959;
 }
+.skill-card .skill-level {
+    color: #595959;
+}
 
 /* Trending News section */
 .trending-news-description,
