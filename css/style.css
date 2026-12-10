@@ -199,7 +199,7 @@ button:focus,
 
 .section-title h2 {
     margin-bottom: 5px;
-    color: #bebece
+    color: #555
 }
 
 .header {
@@ -398,7 +398,7 @@ button:focus,
 }
 
 .content-item small {
-    color: #888
+    color: #595959
 }
 
 .feedback-form {
@@ -410,7 +410,7 @@ button:focus,
     padding: 0 20px;
     font-size: 13px;
     line-height: 50px;
-    color: #969595;
+    color: #444;
     border: 1px solid #ccc;
     border-radius: 0;
     box-shadow: none;
