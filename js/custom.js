@@ -214,7 +214,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
                     return scoreB - scoreA;
                 })
-                .slice(0, 6);
+                .slice(0, 9);
 
             if (articles.length === 0) {
                 container.innerHTML = `
