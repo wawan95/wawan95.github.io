@@ -579,3 +579,49 @@
         transition: all 0.3s ease;
     }
 }
+
+.copytext a {
+    color: #005fcc;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.copytext a:hover,
+.copytext a:focus {
+    color: #003f87;
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   ACCESSIBILITY - COLOR CONTRAST
+===================================== */
+
+/* Skills section */
+.skills-wrapper .skills-subtitle,
+.skill-card p,
+.skill-card small,
+.skill-card span {
+    color: #595959;
+}
+
+/* Trending News section */
+.trending-news-description,
+.trending-news-category,
+.trending-news-meta,
+.trending-news-footer,
+.trending-news-loading,
+.trending-news-error {
+    color: #555555;
+}
+
+/* Footer */
+.copytext {
+    color: #595959;
+}
+
+.copytext a {
+    color: #0056a6;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
