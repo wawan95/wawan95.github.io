@@ -1,60 +1,60 @@
 {
-  "updatedAt": "2026-12-09T21:14:42.128Z",
+  "updatedAt": "2026-12-10T09:45:36.762Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "FOTO: Penampakan Kingdom Tower Riyadh usai Dihantam Rudal Houthi",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261209173102-122-1436874/foto-penampakan-kingdom-tower-riyadh-usai-dihantam-rudal-houthi",
-      "publishedAt": "2026-12-09T15:30:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 80,
-      "coverageCount": 2
-    },
-    {
-      "title": "Kado HUT ke-69, Pertamina Raih Penghargaan Badan Publik Informatif",
+      "title": "Kepala Bakom Tegaskan Presiden Prabowo Netral dalam Pemilihan Cawapres",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261209191230-4-792653/kado-hut-ke-69-pertamina-raih-penghargaan-badan-publik-informatif",
-      "publishedAt": "2026-12-09T12:15:33.000Z",
-      "category": "Teknologi",
-      "trendScore": 76,
+      "url": "https://www.cnbcindonesia.com/news/20261210153945-4-792978/kepala-bakom-tegaskan-presiden-prabowo-netral-dalam-pemilihan-cawapres",
+      "publishedAt": "2026-12-10T08:44:21.000Z",
+      "category": "Nasional",
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "TKP Penembakan di Klinik Gigi Jepang yang Tewaskan 2 Orang",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261209161059-117-1436842/tkp-penembakan-di-klinik-gigi-jepang-yang-tewaskan-2-orang",
-      "publishedAt": "2026-12-09T21:00:00.000Z",
-      "category": "Internasional",
+      "title": "Aksi peringatan Hari HAM Internasional dimulai di Silang Selatan Monas",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5912455/aksi-peringatan-hari-ham-internasional-dimulai-di-silang-selatan-monas",
+      "publishedAt": "2026-12-10T09:41:57.000Z",
+      "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Rampung 17 Bulan, Prabowo Resmikan Pabrik Baterai CATIB di Karawang",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261209175200-90-1436902/rampung-17-bulan-prabowo-resmikan-pabrik-baterai-catib-di-karawang",
-      "publishedAt": "2026-12-09T11:25:00.000Z",
+      "title": "Kunjungan peserta JKN di wilayah BPJS Payakumbuh capai 2,34 juta kali",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5912447/kunjungan-peserta-jkn-di-wilayah-bpjs-payakumbuh-capai-234-juta-kali",
+      "publishedAt": "2026-12-10T09:38:36.000Z",
       "category": "Teknologi",
       "trendScore": 75,
-      "coverageCount": 2
+      "coverageCount": 1
     },
     {
-      "title": "RI Kebut 5 Kerja Sama Dagang, Bidik Pasar Eropa-AS",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261208174428-532-1436454/ri-kebut-5-kerja-sama-dagang-bidik-pasar-eropa-as",
-      "publishedAt": "2026-12-09T20:45:07.000Z",
+      "title": "OJK akan kembalikan Rp28,8 miliar hasil \"goreng saham\" ke investor",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5912427/ojk-akan-kembalikan-rp288-miliar-hasil-goreng-saham-ke-investor",
+      "publishedAt": "2026-12-10T09:37:17.000Z",
       "category": "Ekonomi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "15 Jalur Hiking Populer Favorit Para Pendaki Dunia",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261208170845-269-1436425/15-jalur-hiking-populer-favorit-para-pendaki-dunia",
-      "publishedAt": "2026-12-09T19:00:44.000Z",
-      "category": "Internasional",
-      "trendScore": 72,
+      "title": "Mitsubishi Pajero raih peringkat tertinggi dalam uji keselamatan ANCAP",
+      "source": "ANTARA",
+      "url": "https://otomotif.antaranews.com/berita/5912411/mitsubishi-pajero-raih-peringkat-tertinggi-dalam-uji-keselamatan-ancap",
+      "publishedAt": "2026-12-10T09:31:44.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pabrik baterai Karawang perkuat masa depan kendaraan listrik",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/infografik/5912367/pabrik-baterai-karawang-perkuat-masa-depan-kendaraan-listrik",
+      "publishedAt": "2026-12-10T09:30:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
