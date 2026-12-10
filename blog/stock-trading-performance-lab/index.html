@@ -1,0 +1,711 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-4ee7rn3o><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="A practical engineering case study exploring how to build a stock trading API using FastAPI and PostgreSQL, then evaluate its performance using Apache JMeter."><link rel="canonical" href="https://sugengkurniawan.web.id/blog/stock-trading-performance-lab/"><link rel="icon" type="image/svg+xml" href="/blog/favicon.svg"><link rel="alternate icon" type="image/x-icon" href="/blog/favicon.ico"><meta property="og:type" content="website"><meta property="og:site_name" content="Sugeng Kurniawan"><meta property="og:title" content="Building a Stock Trading API Performance Testing Lab with FastAPI, PostgreSQL, and Apache JMeter | Sugeng Kurniawan"><meta property="og:description" content="A practical engineering case study exploring how to build a stock trading API using FastAPI and PostgreSQL, then evaluate its performance using Apache JMeter."><meta property="og:url" content="https://sugengkurniawan.web.id/blog/stock-trading-performance-lab/"><meta property="og:image" content="https://sugengkurniawan.web.id/blog/_astro/fastapi-jmeter-architecture.DtNKbByb.png"><meta name="twitter:image" content="https://sugengkurniawan.web.id/blog/_astro/fastapi-jmeter-architecture.DtNKbByb.png"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Building a Stock Trading API Performance Testing Lab with FastAPI, PostgreSQL, and Apache JMeter | Sugeng Kurniawan"><meta name="twitter:description" content="A practical engineering case study exploring how to build a stock trading API using FastAPI and PostgreSQL, then evaluate its performance using Apache JMeter."><title>Building a Stock Trading API Performance Testing Lab with FastAPI, PostgreSQL, and Apache JMeter | Sugeng Kurniawan</title><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Building a Stock Trading API Performance Testing Lab with FastAPI, PostgreSQL, and Apache JMeter","description":"A practical engineering case study exploring how to build a stock trading API using FastAPI and PostgreSQL, then evaluate its performance using Apache JMeter.","image":"https://sugengkurniawan.web.id/blog/_astro/fastapi-jmeter-architecture.DtNKbByb.png","datePublished":"2026-12-10T00:00:00.000Z","author":{"@type":"Person","name":"Sugeng Kurniawan","url":"https://sugengkurniawan.web.id/"},"publisher":{"@type":"Person","name":"Sugeng Kurniawan"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://sugengkurniawan.web.id/blog/stock-trading-performance-lab/"}}</script><link href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{color:#3d3d50;background:#fff;margin:0;font-family:Hind,sans-serif;font-size:15px;font-weight:300;line-height:1.8}a{color:#2a54f5;text-decoration:none;transition:all .3s}.site-wrapper[data-astro-cid-4ee7rn3o]{flex-direction:column;width:100%;max-width:1100px;min-height:100vh;margin:0 auto;padding:0 40px;display:flex}.site-header[data-astro-cid-4ee7rn3o]{border-bottom:1px solid #eee;justify-content:space-between;align-items:center;min-height:80px;display:flex}.site-brand[data-astro-cid-4ee7rn3o]{color:#2b2b3d;font-size:20px;font-weight:700}.site-nav[data-astro-cid-4ee7rn3o]{gap:28px;display:flex}.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o]{color:#3d3d50;font-weight:500}.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o]:hover,.site-nav[data-astro-cid-4ee7rn3o] a[data-astro-cid-4ee7rn3o].active{color:#2a54f5}main[data-astro-cid-4ee7rn3o]{flex:1}.site-footer[data-astro-cid-4ee7rn3o]{color:#888;text-align:center;border-top:1px solid #eee;margin-top:50px;padding:25px 0;font-size:13px}.site-footer[data-astro-cid-4ee7rn3o] p[data-astro-cid-4ee7rn3o]{margin:0}@media (width<=600px){.site-wrapper[data-astro-cid-4ee7rn3o]{padding:0 20px}.site-header[data-astro-cid-4ee7rn3o]{flex-wrap:wrap;gap:10px;min-height:70px;padding:15px 0}.site-brand[data-astro-cid-4ee7rn3o]{font-size:18px}.site-nav[data-astro-cid-4ee7rn3o]{gap:18px}}
+.article-detail[data-astro-cid-z7xolria]{max-width:760px;margin:0 auto;padding:55px 0}.back-link[data-astro-cid-z7xolria]{margin-bottom:35px;font-weight:500;display:inline-block}.category[data-astro-cid-z7xolria]{color:#2a54f5;letter-spacing:1.5px;text-transform:uppercase;font-size:12px;font-weight:600}.article-header[data-astro-cid-z7xolria] h1[data-astro-cid-z7xolria]{color:#2b2b3d;letter-spacing:-.8px;margin:16px 0;font-size:42px;font-weight:700;line-height:1.25}.article-description[data-astro-cid-z7xolria]{color:#777;margin-top:20px;font-size:18px;line-height:1.7}.article-meta[data-astro-cid-z7xolria]{color:#999;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px;font-size:12px;display:flex}.article-content[data-astro-cid-z7xolria]{color:#3d3d50;max-width:740px;margin-top:45px;font-size:16px;line-height:1.85}.article-content[data-astro-cid-z7xolria] h1,.article-content[data-astro-cid-z7xolria] h2,.article-content[data-astro-cid-z7xolria] h3{color:#2b2b3d;margin:35px 0 15px;font-weight:700}.article-content[data-astro-cid-z7xolria] p{margin-bottom:22px;line-height:1.85}.article-content[data-astro-cid-z7xolria] ul{margin-bottom:20px;padding-left:25px}@media (width<=600px){.article-detail[data-astro-cid-z7xolria]{padding:40px 0}.article-header[data-astro-cid-z7xolria] h1[data-astro-cid-z7xolria]{font-size:30px}}.article-content[data-astro-cid-z7xolria] h2{margin-top:48px;margin-bottom:18px;font-size:27px;line-height:1.4}.article-content[data-astro-cid-z7xolria] h3{margin-top:32px;margin-bottom:14px;font-size:21px;line-height:1.5}.article-content[data-astro-cid-z7xolria] a{color:#2a54f5;text-underline-offset:3px;text-decoration:underline}.article-content[data-astro-cid-z7xolria] strong{color:#2b2b3d;font-weight:600}.article-content[data-astro-cid-z7xolria] blockquote{color:#666;background:#f7f8fc;border-left:4px solid #2a54f5;border-radius:0 8px 8px 0;margin:30px 0;padding:18px 24px;font-style:italic}.article-content[data-astro-cid-z7xolria] :not(pre)>code{color:#7657d5;background:#f3f4f6;border-radius:5px;padding:3px 7px;font-family:monospace;font-size:.9em}.article-content[data-astro-cid-z7xolria] pre{color:#f5f5f5;tab-size:2;background:#242438;border:1px solid #38384d;border-radius:10px;margin:25px 0;padding:22px;font-size:14px;line-height:1.7;overflow-x:auto}.article-content[data-astro-cid-z7xolria] pre code{color:inherit;background:0 0;padding:0}.article-content[data-astro-cid-z7xolria] img{border-radius:10px;max-width:100%;height:auto;margin:30px auto;display:block}.article-content[data-astro-cid-z7xolria] ol,.article-content[data-astro-cid-z7xolria] ul{margin-bottom:24px;padding-left:28px}.article-content[data-astro-cid-z7xolria] li{margin-bottom:10px;padding-left:5px}.article-cover[data-astro-cid-z7xolria]{object-fit:cover;border-radius:12px;width:100%;max-height:420px;margin:24px 0 32px;display:block}@media (width<=768px){.article-cover[data-astro-cid-z7xolria]{object-fit:contain;height:auto;max-height:none}}.article-content[data-astro-cid-z7xolria] table{border-collapse:collapse;border-spacing:0;background:#fff;border:1px solid #dce1eb;border-radius:8px;width:100%;margin:28px 0;font-size:14px;line-height:1.6;overflow:hidden}.article-content[data-astro-cid-z7xolria] th{color:#2b2b3d;text-align:left;background:#eaf0ff;border:1px solid #dce1eb;padding:13px 16px;font-weight:700}.article-content[data-astro-cid-z7xolria] td{color:#3d3d50;border:1px solid #e2e5ec;padding:12px 16px}.article-content[data-astro-cid-z7xolria] tbody tr:nth-child(2n){background:#f7f8fc}.article-content[data-astro-cid-z7xolria] tbody tr:hover{background:#eef2ff}@media (width<=600px){.article-content[data-astro-cid-z7xolria] table{white-space:nowrap;display:block;overflow-x:auto}}
+</style></head><body data-astro-cid-4ee7rn3o><div class="site-wrapper" data-astro-cid-4ee7rn3o><header class="site-header" data-astro-cid-4ee7rn3o><a href="/blog/" class="site-brand" data-astro-cid-4ee7rn3o>Sugeng Kurniawan</a><nav class="site-nav" aria-label="Main navigation" data-astro-cid-4ee7rn3o><a href="https://sugengkurniawan.web.id/" data-astro-cid-4ee7rn3o>Home</a><a href="/blog/" class="active" data-astro-cid-4ee7rn3o>Blog</a></nav></header><main data-astro-cid-4ee7rn3o><article class="article-detail" data-astro-cid-z7xolria><a href="/blog/" class="back-link" data-astro-cid-z7xolria>← Back to Blog</a><header class="article-header" data-astro-cid-z7xolria><span class="category" data-astro-cid-z7xolria>Performance Testing</span><h1 data-astro-cid-z7xolria>Building a Stock Trading API Performance Testing Lab with FastAPI, PostgreSQL, and Apache JMeter</h1><img src="/blog/_astro/fastapi-jmeter-architecture.DtNKbByb_2nsJ8Q.webp" alt="Building a Stock Trading API Performance Testing Lab with FastAPI, PostgreSQL, and Apache JMeter" data-astro-cid-z7xolria="true" loading="lazy" decoding="async" width="1672" height="941" class="article-cover"><p class="article-description" data-astro-cid-z7xolria>A practical engineering case study exploring how to build a stock trading API using FastAPI and PostgreSQL, then evaluate its performance using Apache JMeter.</p><div class="article-meta" data-astro-cid-z7xolria><time datetime="2026-12-10T00:00:00.000Z" data-astro-cid-z7xolria>December 10, 2026</time><span data-astro-cid-z7xolria>·</span><span data-astro-cid-z7xolria>19 min read</span><span data-astro-cid-z7xolria>·</span><span data-astro-cid-z7xolria>FastAPI, Python, PostgreSQL, Apache JMeter, API Testing, Performance Engineering</span></div></header><div class="article-content" data-astro-cid-z7xolria><h2 id="system-architecture">System Architecture</h2>
+<p>The application uses a simple architecture consisting of three main components: Apache JMeter, FastAPI, and PostgreSQL.</p>
+<p>Each component has a specific responsibility in the performance testing process.</p>
+<h3 id="architecture-diagram">Architecture Diagram</h3>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>+----------------------+</span></span>
+<span class="line"><span>|     Apache JMeter    |</span></span>
+<span class="line"><span>|                      |</span></span>
+<span class="line"><span>| Simulates HTTP Users |</span></span>
+<span class="line"><span>+----------+-----------+</span></span>
+<span class="line"><span>           |</span></span>
+<span class="line"><span>           | HTTP Request</span></span>
+<span class="line"><span>           v</span></span>
+<span class="line"><span>+----------------------+</span></span>
+<span class="line"><span>|       FastAPI        |</span></span>
+<span class="line"><span>|                      |</span></span>
+<span class="line"><span>|  REST API Endpoints  |</span></span>
+<span class="line"><span>|  Request Processing  |</span></span>
+<span class="line"><span>+----------+-----------+</span></span>
+<span class="line"><span>           |</span></span>
+<span class="line"><span>           | Database Query</span></span>
+<span class="line"><span>           v</span></span>
+<span class="line"><span>+----------------------+</span></span>
+<span class="line"><span>|     PostgreSQL       |</span></span>
+<span class="line"><span>|                      |</span></span>
+<span class="line"><span>|     Stock Data       |</span></span>
+<span class="line"><span>+----------------------+</span></span></code></pre>
+<h3 id="how-does-it-work">How Does It Work?</h3>
+<p>The application works through the following steps:</p>
+<p><strong>1. Apache JMeter</strong></p>
+<p>Apache JMeter simulates multiple virtual users accessing the Stock Trading API.</p>
+<p>It sends HTTP requests to the FastAPI application to measure performance under different workloads.</p>
+<p><strong>2. FastAPI</strong></p>
+<p>FastAPI receives incoming HTTP requests and processes them through the available REST API endpoints.</p>
+<p>It handles request validation, application logic, and database interactions.</p>
+<p><strong>3. PostgreSQL</strong></p>
+<p>PostgreSQL stores the stock information used by the application.</p>
+<p>When a user requests stock information, FastAPI retrieves the relevant data from PostgreSQL and returns it as an HTTP response.</p>
+<h3 id="request-flow">Request Flow</h3>
+<p>The basic request flow is:</p>
+<ol>
+<li>JMeter sends an HTTP request to FastAPI.</li>
+<li>FastAPI receives and processes the request.</li>
+<li>FastAPI queries PostgreSQL for stock information.</li>
+<li>PostgreSQL returns the requested data.</li>
+<li>FastAPI sends an HTTP response back to JMeter.</li>
+<li>JMeter records the response time and other performance metrics.</li>
+</ol>
+<h3 id="important-implementation-note">Important Implementation Note</h3>
+<p>This project uses PostgreSQL for stock information, while portfolio holdings and order records are simulated in application memory.</p>
+<p>The architecture is designed for learning backend development and API performance testing. It is not intended to represent a production-ready stock trading platform.</p>
+<h2 id="project-overview">Project Overview</h2>
+<p>The Stock Trading Performance Lab is a sample backend application designed to demonstrate API development and performance testing.</p>
+<p>The application uses FastAPI to provide REST API endpoints and PostgreSQL to store stock market information.</p>
+<p>Apache JMeter is used to simulate multiple users sending requests to the API. This helps evaluate how the application performs under concurrent workloads.</p>
+<h3 id="project-objectives">Project Objectives</h3>
+<p>The main objectives of this project are:</p>
+<ul>
+<li>Build a REST API using Python and FastAPI.</li>
+<li>Integrate PostgreSQL as the database.</li>
+<li>Understand how backend applications process HTTP requests.</li>
+<li>Simulate concurrent users using Apache JMeter.</li>
+<li>Measure API performance using response time, throughput, and error rate.</li>
+<li>Analyze performance test results to identify potential bottlenecks.</li>
+</ul>
+<h3 id="technology-stack">Technology Stack</h3>
+<p>The following technologies are used in this project:</p>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Python</td>
+<td>Backend programming language</td>
+</tr>
+<tr>
+<td>FastAPI</td>
+<td>Building REST API endpoints</td>
+</tr>
+<tr>
+<td>PostgreSQL</td>
+<td>Storing stock information</td>
+</tr>
+<tr>
+<td>Psycopg</td>
+<td>Connecting Python with PostgreSQL</td>
+</tr>
+<tr>
+<td>Apache JMeter</td>
+<td>Simulating users and measuring API performance</td>
+</tr>
+<tr>
+<td>HTML</td>
+<td>Presenting performance test reports</td>
+</tr>
+</tbody>
+</table>
+<h3 id="why-performance-testing">Why Performance Testing?</h3>
+<p>An API may work correctly when accessed by a single user, but its performance can change when many users access it simultaneously.</p>
+<p>For example, a stock trading application may receive multiple requests to retrieve stock information at the same time.</p>
+<p>Performance testing helps us understand:</p>
+<ul>
+<li>How fast the API responds.</li>
+<li>How many requests the application can handle.</li>
+<li>Whether the application returns errors under load.</li>
+<li>How response times change when concurrent users increase.</li>
+</ul>
+<p>By using Apache JMeter, we can simulate these conditions and collect performance metrics for further analysis.</p>
+<h3 id="source-code">Source Code</h3>
+<p>The complete source code is available on GitHub:</p>
+<p><a href="https://github.com/wawan95/stock-trading-performance-lab">Stock Trading Performance Lab</a></p>
+<h2 id="api-implementation">API Implementation</h2>
+<p>The Stock Trading API provides several REST API endpoints to manage stock information, retrieve portfolio data, and simulate stock orders.</p>
+<p>The backend is built using FastAPI, a Python framework for building REST APIs.</p>
+<p>Each endpoint has a specific purpose and uses HTTP methods to handle client requests.</p>
+<h3 id="1-available-api-endpoints">1. Available API Endpoints</h3>
+<p>The application provides the following endpoints:</p>
+<table>
+<thead>
+<tr>
+<th>HTTP Method</th>
+<th>Endpoint</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td><code>/</code></td>
+<td>Check the API welcome message</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/health</code></td>
+<td>Check API health status</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/stocks</code></td>
+<td>Retrieve all available stocks</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/stocks/{symbol}</code></td>
+<td>Retrieve stock information by symbol</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/portfolio/{user_id}</code></td>
+<td>Retrieve simulated user portfolio</td>
+</tr>
+<tr>
+<td>GET</td>
+<td><code>/api/orders</code></td>
+<td>Retrieve simulated orders</td>
+</tr>
+<tr>
+<td>POST</td>
+<td><code>/api/orders</code></td>
+<td>Submit a simulated stock order</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-understanding-http-methods">2. Understanding HTTP Methods</h3>
+<p>The project uses two HTTP methods:</p>
+<p><strong>GET</strong></p>
+<p>GET is used to retrieve information from the API.</p>
+<p>For example, when we request:</p>
+<p><code>GET /api/stocks</code></p>
+<p>The API retrieves available stock information from PostgreSQL and returns the data in JSON format.</p>
+<p><strong>POST</strong></p>
+<p>POST is used to submit new information to the API.</p>
+<p>For example:</p>
+<p><code>POST /api/orders</code></p>
+<p>The API receives an order request, validates the input, retrieves the stock price, and creates a simulated order.</p>
+<h3 id="3-stock-information-endpoint">3. Stock Information Endpoint</h3>
+<p><strong>Endpoint:</strong></p>
+<p><code>GET /api/stocks</code></p>
+<p>This endpoint retrieves all available stock information from PostgreSQL.</p>
+<p>Example request:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="http"><code><span class="line"><span style="color:#F97583">GET</span><span style="color:#E1E4E8"> http://127.0.0.1:8000/api/stocks</span></span></code></pre>
+<p>Example response:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "total"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">2</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "data"</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "symbol"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"BBCA"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">      "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Bank Central Asia"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">      "price"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">9000.0</span></span>
+<span class="line"><span style="color:#E1E4E8">    },</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "symbol"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"BBRI"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">      "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Bank Rakyat Indonesia"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">      "price"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">3700.0</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#E1E4E8">  ]</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>The response contains the total number of stocks and a list of stock information.</p>
+<p>Note: The response above is an illustrative example. Actual stock records and prices depend on the PostgreSQL database.</p>
+<h3 id="4-retrieve-stock-by-symbol">4. Retrieve Stock by Symbol</h3>
+<p><strong>Endpoint:</strong></p>
+<p><code>GET /api/stocks/{symbol}</code></p>
+<p>This endpoint retrieves a specific stock using its stock symbol.</p>
+<p>Example request:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="http"><code><span class="line"><span style="color:#F97583">GET</span><span style="color:#E1E4E8"> http://127.0.0.1:8000/api/stocks/BBCA</span></span></code></pre>
+<p>If the stock exists, the API returns its symbol, company name, and price.</p>
+<p>If the stock does not exist, the API returns:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "detail"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Stock not found"</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>HTTP status code: <code>404 Not Found</code>.</p>
+<h3 id="5-portfolio-endpoint">5. Portfolio Endpoint</h3>
+<p><strong>Endpoint:</strong></p>
+<p><code>GET /api/portfolio/{user_id}</code></p>
+<p>This endpoint retrieves simulated portfolio information for a specific user.</p>
+<p>The response includes:</p>
+<ul>
+<li>User ID.</li>
+<li>Cash balance.</li>
+<li>Stock holdings.</li>
+<li>Total asset value.</li>
+</ul>
+<p>The application retrieves current stock prices from PostgreSQL and uses them to calculate the portfolio’s total asset value.</p>
+<p>Portfolio information itself is stored in application memory rather than PostgreSQL.</p>
+<h3 id="6-stock-order-endpoint">6. Stock Order Endpoint</h3>
+<p>The application provides two endpoints for retrieving and submitting simulated orders.</p>
+<p><strong>Retrieve orders:</strong></p>
+<p><code>GET /api/orders</code></p>
+<p>This endpoint returns the list of orders currently stored in application memory.</p>
+<p><strong>Submit a new order:</strong></p>
+<p><code>POST /api/orders</code></p>
+<p>Example request body:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "symbol"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"BBCA"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "side"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"BUY"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "quantity"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">100</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>The API validates the request using Pydantic.</p>
+<p>The validation rules include:</p>
+<ul>
+<li><code>symbol</code>: Stock symbol.</li>
+<li><code>side</code>: Must be either <code>BUY</code> or <code>SELL</code>.</li>
+<li><code>quantity</code>: Must be greater than 0 and no more than 10,000.</li>
+</ul>
+<p>After validation, the application checks whether the stock exists in PostgreSQL.</p>
+<p>If the stock exists, the API creates a simulated order containing:</p>
+<ul>
+<li>Order ID.</li>
+<li>Stock symbol.</li>
+<li>Transaction side.</li>
+<li>Quantity.</li>
+<li>Stock price.</li>
+<li>Order status.</li>
+<li>Creation timestamp.</li>
+</ul>
+<p>A successful order submission returns HTTP status code <code>201 Created</code>.</p>
+<p>Important: This endpoint only creates a simulated order. It does not execute a real stock transaction or persist the order in PostgreSQL.</p>
+<h3 id="7-http-status-codes">7. HTTP Status Codes</h3>
+<p>The API uses the following HTTP status codes:</p>
+<table>
+<thead>
+<tr>
+<th>Status Code</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200</td>
+<td>OK</td>
+<td>Successful GET request</td>
+</tr>
+<tr>
+<td>201</td>
+<td>Created</td>
+<td>Successfully submitted an order</td>
+</tr>
+<tr>
+<td>404</td>
+<td>Not Found</td>
+<td>Stock or user does not exist</td>
+</tr>
+<tr>
+<td>422</td>
+<td>Unprocessable Entity</td>
+<td>Invalid request data</td>
+</tr>
+</tbody>
+</table>
+<p>FastAPI automatically handles request validation errors using HTTP status code <code>422</code>.</p>
+<h3 id="8-testing-api-endpoints-with-swagger-ui">8. Testing API Endpoints with Swagger UI</h3>
+<p>FastAPI provides an interactive API documentation interface through Swagger UI.</p>
+<p>To access it, start the application and open:</p>
+<p><code>http://127.0.0.1:8000/docs</code></p>
+<p>Swagger UI allows developers and testers to:</p>
+<ul>
+<li>View available API endpoints.</li>
+<li>Understand request parameters.</li>
+<li>Submit API requests.</li>
+<li>Inspect JSON responses.</li>
+<li>Verify HTTP status codes.</li>
+</ul>
+<p>This interface is useful during development because we can validate the API before running performance tests with Apache JMeter.</p>
+<h2 id="postgresql-database-integration">PostgreSQL Database Integration</h2>
+<p>PostgreSQL is used as the primary database for storing stock information in this project.</p>
+<p>The FastAPI application communicates with PostgreSQL through Psycopg, a PostgreSQL database adapter for Python.</p>
+<p>This integration allows the API to retrieve stock information directly from the database instead of using hardcoded values.</p>
+<h3 id="1-database-configuration">1. Database Configuration</h3>
+<p>Before connecting the application to PostgreSQL, we need to configure the database credentials.</p>
+<p>This project uses environment variables to store database configuration.</p>
+<p>The configuration is defined in the <code>.env</code> file:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>DB_HOST=localhost</span></span>
+<span class="line"><span>DB_PORT=5432</span></span>
+<span class="line"><span>DB_NAME=stock_trading_lab</span></span>
+<span class="line"><span>DB_USER=postgres</span></span>
+<span class="line"><span>DB_PASSWORD=your_password_here</span></span></code></pre>
+<p>Here is what each variable means:</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DB_HOST</td>
+<td>PostgreSQL server address</td>
+</tr>
+<tr>
+<td>DB_PORT</td>
+<td>PostgreSQL connection port</td>
+</tr>
+<tr>
+<td>DB_NAME</td>
+<td>Database name</td>
+</tr>
+<tr>
+<td>DB_USER</td>
+<td>Database username</td>
+</tr>
+<tr>
+<td>DB_PASSWORD</td>
+<td>Database password</td>
+</tr>
+</tbody>
+</table>
+<p>Using environment variables helps separate application configuration from source code.</p>
+<p>For security reasons, the actual <code>.env</code> file should not be committed to GitHub.</p>
+<h3 id="2-database-structure">2. Database Structure</h3>
+<p>The database schema is defined in:</p>
+<p><code>database/schema.sql</code></p>
+<p>This SQL script is used to create and populate the stock table.</p>
+<p>The application uses this table to retrieve stock information through its API endpoints.</p>
+<p>To initialize the database, follow these steps:</p>
+<ol>
+<li>Open PostgreSQL using pgAdmin or psql.</li>
+<li>Create a database named <code>stock_trading_lab</code>.</li>
+<li>Open the <code>database/schema.sql</code> file.</li>
+<li>Execute the SQL script.</li>
+<li>Verify that the stock table has been created and populated.</li>
+</ol>
+<h3 id="3-connecting-fastapi-to-postgresql">3. Connecting FastAPI to PostgreSQL</h3>
+<p>The database connection logic is maintained separately from the main API implementation.</p>
+<p>The project uses Psycopg to establish communication between Python and PostgreSQL.</p>
+<p>Separating database operations from API endpoints makes the application easier to maintain and organize.</p>
+<p>The general database interaction flow is:</p>
+<ol>
+<li>FastAPI receives an incoming request.</li>
+<li>The application executes the required database operation.</li>
+<li>Psycopg communicates with PostgreSQL.</li>
+<li>PostgreSQL processes the SQL query.</li>
+<li>The query result is returned to the application.</li>
+<li>FastAPI converts the result into an HTTP response.</li>
+</ol>
+<h3 id="4-testing-the-database-connection">4. Testing the Database Connection</h3>
+<p>Before starting the performance test, we need to make sure that PostgreSQL is accessible.</p>
+<p>This project provides a database connection test script:</p>
+<p><code>test_db.py</code></p>
+<p>Run the following command:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">python</span><span style="color:#9ECBFF"> test_db.py</span></span></code></pre>
+<p>A successful connection should display a message similar to:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>PostgreSQL connection successful!</span></span></code></pre>
+<p>This verification helps ensure that the database is available before running the API application.</p>
+<h3 id="5-database-integration-in-performance-testing">5. Database Integration in Performance Testing</h3>
+<p>Database integration is an important part of API performance testing.</p>
+<p>When JMeter sends a request to retrieve stock information, FastAPI communicates with PostgreSQL to execute the required query.</p>
+<p>The overall process is:</p>
+<ol>
+<li>JMeter sends an HTTP request.</li>
+<li>FastAPI receives the request.</li>
+<li>The application queries PostgreSQL.</li>
+<li>PostgreSQL returns the requested stock information.</li>
+<li>FastAPI sends the response back to JMeter.</li>
+<li>JMeter records the response time.</li>
+</ol>
+<p>This means that the measured API response time includes the time spent processing the request and interacting with the database.</p>
+<h3 id="6-important-database-design-considerations">6. Important Database Design Considerations</h3>
+<p>Database performance can affect overall API performance.</p>
+<p>Some factors that may influence database response time include:</p>
+<ul>
+<li>SQL query efficiency.</li>
+<li>Database indexing.</li>
+<li>Connection management.</li>
+<li>Number of concurrent database requests.</li>
+<li>Database server resources.</li>
+</ul>
+<p>These factors should be considered when analyzing API performance results.</p>
+<p>In this project, PostgreSQL is used to provide stock information for the sample trading API. Portfolio holdings and order records are simulated in application memory rather than stored in PostgreSQL.</p>
+<h2 id="apache-jmeter-configuration">Apache JMeter Configuration</h2>
+<p>Apache JMeter is used to simulate multiple users accessing the Stock Trading API simultaneously.</p>
+<p>In this project, JMeter sends HTTP requests to the FastAPI application to evaluate how the API responds under a simulated workload.</p>
+<h3 id="1-test-plan-configuration">1. Test Plan Configuration</h3>
+<p>The test plan is configured using a JMeter <code>.jmx</code> file.</p>
+<p>The main configuration is:</p>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test Plan</td>
+<td>Stock API - Load Test</td>
+</tr>
+<tr>
+<td>Number of Threads</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Ramp-up Period</td>
+<td>5 seconds</td>
+</tr>
+<tr>
+<td>Loop Count</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Total Requests</td>
+<td>300</td>
+</tr>
+<tr>
+<td>HTTP Method</td>
+<td>GET</td>
+</tr>
+<tr>
+<td>Target Endpoint</td>
+<td><code>/api/stocks/BBCA</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="2-understanding-virtual-users">2. Understanding Virtual Users</h3>
+<p>In JMeter, a thread represents a virtual user.</p>
+<p>For this test, we configure 30 threads, meaning JMeter simulates up to 30 concurrent users executing the test.</p>
+<p>Each virtual user sends 10 HTTP requests to the API.</p>
+<p>The total number of requests can be calculated as follows:</p>
+<p>Total Requests = Number of Threads × Loop Count</p>
+<p>Total Requests = 30 × 10 = 300</p>
+<p>Therefore, the test plan generates 300 request samples.</p>
+<h3 id="3-understanding-ramp-up-period">3. Understanding Ramp-up Period</h3>
+<p>The ramp-up period determines how long JMeter takes to start all virtual users.</p>
+<p>In this project, the ramp-up period is configured to 5 seconds.</p>
+<p>This means JMeter gradually starts 30 virtual users over approximately 5 seconds instead of starting all users at exactly the same time.</p>
+<p>Ramp-up is useful for simulating a gradual increase in application traffic.</p>
+<h3 id="4-http-request-configuration">4. HTTP Request Configuration</h3>
+<p>The test plan contains one HTTP Request sampler.</p>
+<p>The request configuration is:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Protocol</td>
+<td>HTTP</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>127.0.0.1</td>
+</tr>
+<tr>
+<td>Port</td>
+<td>8000</td>
+</tr>
+<tr>
+<td>Method</td>
+<td>GET</td>
+</tr>
+<tr>
+<td>Path</td>
+<td><code>/api/stocks/BBCA</code></td>
+</tr>
+</tbody>
+</table>
+<p>The endpoint retrieves stock information for BBCA from the Stock Trading API.</p>
+<p>The request uses HTTP GET because the objective is to retrieve existing stock information without modifying database records.</p>
+<h3 id="5-response-assertion">5. Response Assertion</h3>
+<p>A Response Assertion is added to validate the HTTP response code.</p>
+<p>The expected response code is:</p>
+<p><code>200 OK</code></p>
+<p>This assertion helps verify that the API successfully handles the request.</p>
+<p>If the response code does not match the expected value, JMeter marks the sample as unsuccessful.</p>
+<p>This is important because performance testing should evaluate both response time and request correctness.</p>
+<p>A fast response is not considered successful if the API returns an unexpected error.</p>
+<h3 id="6-jmeter-result-listeners">6. JMeter Result Listeners</h3>
+<p>The test plan includes two result listeners:</p>
+<p><strong>Aggregate Report</strong></p>
+<p>Aggregate Report provides a summary of performance metrics, including:</p>
+<ul>
+<li>Average response time.</li>
+<li>Minimum response time.</li>
+<li>Maximum response time.</li>
+<li>Throughput.</li>
+<li>Error percentage.</li>
+<li>Response time percentiles.</li>
+</ul>
+<p>These metrics help evaluate the overall API performance.</p>
+<p><strong>View Results Tree</strong></p>
+<p>View Results Tree provides detailed information about individual HTTP requests and responses.</p>
+<p>It is useful for debugging and checking whether the API returns the expected response.</p>
+<p>However, View Results Tree should generally be disabled during larger performance tests because storing detailed request and response information can consume additional system resources.</p>
+<h3 id="7-running-the-performance-test">7. Running the Performance Test</h3>
+<p>To execute the test plan, open Apache JMeter and load the following file:</p>
+<p><code>jmeter/stock-api-postgresql-test.jmx</code></p>
+<p>Before running the test, make sure that:</p>
+<ol>
+<li>PostgreSQL is running.</li>
+<li>The FastAPI application is running.</li>
+<li>The stock information is available in the database.</li>
+<li>The API can successfully respond to a GET request.</li>
+</ol>
+<p>Once everything is ready, start the test plan.</p>
+<p>JMeter will simulate 30 virtual users and generate up to 300 HTTP request samples.</p>
+<p>The results can then be analyzed using the Aggregate Report and other reporting tools.</p>
+<h3 id="8-test-configuration-summary">8. Test Configuration Summary</h3>
+<p>This test focuses on retrieving stock information through a single GET endpoint.</p>
+<p>It provides a basic load testing scenario for understanding how the Stock Trading API performs under concurrent requests.</p>
+<p>The test configuration is designed for a controlled local development environment and should not be interpreted as a production capacity benchmark.</p>
+<h3 id="database-connection-implementation">Database Connection Implementation</h3>
+<p>The application uses a dedicated Python function called <code>get_db_connection()</code> to establish a connection to PostgreSQL.</p>
+<p>The function uses Psycopg to connect to the database based on environment variables.</p>
+<p>This approach keeps database credentials outside the application source code.</p>
+<p>The current implementation creates a new database connection whenever the function is called.</p>
+<p>It does not show a connection pool implementation. Connection pooling could be explored as a future optimization when evaluating database performance under higher workloads.</p>
+<h2 id="performance-test-scenarios">Performance Test Scenarios</h2>
+<p>The performance test was designed to evaluate how the Stock Trading API responds when multiple virtual users send requests concurrently.</p>
+<p>For the initial experiment, Apache JMeter was configured with 30 virtual users accessing the stock detail endpoint.</p>
+<h3 id="load-test-configuration">Load Test Configuration</h3>
+<p>The test used the following configuration:</p>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Virtual Users (Threads)</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Ramp-up Period</td>
+<td>5 seconds</td>
+</tr>
+<tr>
+<td>Loop Count</td>
+<td>10</td>
+</tr>
+<tr>
+<td>HTTP Method</td>
+<td>GET</td>
+</tr>
+<tr>
+<td>Endpoint</td>
+<td><code>/api/stocks/BBCA</code></td>
+</tr>
+<tr>
+<td>Expected HTTP Status</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Total Expected Requests</td>
+<td>300</td>
+</tr>
+</tbody>
+</table>
+<h3 id="understanding-the-test-configuration">Understanding the Test Configuration</h3>
+<p><strong>1. Virtual Users: 30</strong></p>
+<p>The test simulates 30 virtual users sending requests to the API.</p>
+<p>Each virtual user represents a simulated client interacting with the application.</p>
+<p><strong>2. Ramp-up Period: 5 Seconds</strong></p>
+<p>JMeter gradually starts the 30 virtual users over approximately 5 seconds.</p>
+<p>This helps simulate users accessing the application within a short period rather than starting all users at exactly the same moment.</p>
+<p><strong>3. Loop Count: 10</strong></p>
+<p>Each virtual user repeats the HTTP request 10 times.</p>
+<p>With 30 virtual users and 10 iterations, the expected total number of requests is:</p>
+<p><code>30 users × 10 iterations = 300 requests</code></p>
+<p><strong>4. HTTP Request: GET /api/stocks/BBCA</strong></p>
+<p>The test focuses on retrieving stock information for the BBCA stock symbol.</p>
+<p>This endpoint is useful for evaluating the API’s response time when retrieving stock data from the PostgreSQL database.</p>
+<p><strong>5. Response Assertion: HTTP 200</strong></p>
+<p>A Response Assertion checks whether the API returns HTTP status code 200.</p>
+<p>If the response code does not match the expected value, JMeter marks the sample as unsuccessful.</p>
+<h3 id="test-scope-and-limitations">Test Scope and Limitations</h3>
+<p>This experiment focuses on a single GET endpoint. It does not represent a complete stock trading transaction because it does not include user authentication, order submission, or payment processing.</p>
+<p>The test also runs against a local API server using <code>127.0.0.1:8000</code>. Therefore, the results represent performance under the local testing environment, not the production capacity of a real stock trading platform.</p>
+<p>This initial experiment provides a baseline for understanding API response time, request throughput, and error rate under a controlled load.</p>
+<h2 id="9-performance-test-results-and-analysis">9. Performance Test Results and Analysis</h2>
+<p>After configuring the JMeter test plan, I executed the performance test against the Stock Trading API.</p>
+<p>The test used 30 virtual users with a 5-second ramp-up period. Each virtual user executed the test 10 times, resulting in 300 total requests.</p>
+<h3 id="91-test-results">9.1 Test Results</h3>
+<p>The following metrics summarize the reported test results:</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th style="text-align: right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Virtual Users</td>
+<td style="text-align: right">30</td>
+</tr>
+<tr>
+<td>Total Requests</td>
+<td style="text-align: right">300</td>
+</tr>
+<tr>
+<td>Average Response Time</td>
+<td style="text-align: right">66.34 ms</td>
+</tr>
+<tr>
+<td>95th Percentile (P95)</td>
+<td style="text-align: right">157 ms</td>
+</tr>
+<tr>
+<td>Throughput</td>
+<td style="text-align: right">57.01 requests/second</td>
+</tr>
+<tr>
+<td>Error Rate</td>
+<td style="text-align: right">0%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="92-jmeter-dashboard-overview">9.2 JMeter Dashboard Overview</h3>
+<p>Apache JMeter generates an HTML Dashboard Report to provide a visual overview of the performance test results.</p>
+<p>The dashboard includes APDEX, request summary, statistical information, and error details.</p>
+<p><img alt="Apache JMeter Dashboard Overview" loading="lazy" decoding="async" width="1620" height="852" src="/blog/_astro/jmeter-dashboard-overview.D2CHGJOi_Z1mvuhT.webp"></p>
+<p><em>Apache JMeter HTML Dashboard Overview showing the performance test summary and statistics.</em></p>
+<p>This dashboard provides a convenient way to review the overall test results and identify potential performance issues.</p>
+<h3 id="93-understanding-the-results">9.3 Understanding the Results</h3>
+<p><strong>Average Response Time: 66.34 ms</strong></p>
+<p>The average response time represents the average time taken by the API to respond to requests.</p>
+<p>In this test, the API responded in approximately 66 milliseconds on average.</p>
+<p><strong>95th Percentile (P95): 157 ms</strong></p>
+<p>The P95 value means that 95% of requests completed within 157 milliseconds or less.</p>
+<p>This metric is useful because it helps identify slower responses that might not be visible when looking only at the average response time.</p>
+<p><strong>Throughput: 57.01 requests/second</strong></p>
+<p>Throughput measures how many requests the API processed per second during the test.</p>
+<p>The reported throughput was approximately 57 requests per second.</p>
+<p><strong>Error Rate: 0%</strong></p>
+<p>The error rate represents the percentage of requests that failed during the test.</p>
+<p>A 0% error rate indicates that no failed requests were recorded in this test.</p>
+<h3 id="94-performance-analysis">9.4 Performance Analysis</h3>
+<p>Based on these results, the API demonstrated a relatively fast response time under the tested workload.</p>
+<p>The average response time was 66.34 ms, while the P95 response time was 157 ms. The test also reported a 0% error rate.</p>
+<p>However, these results should be interpreted within the scope of the test configuration.</p>
+<p>The test focused on a single GET endpoint:</p>
+<p><code>GET /api/stocks/BBCA</code></p>
+<p>It does not represent the performance of the entire stock trading application or a production environment.</p>
+<p>Further testing with different virtual user levels, longer test durations, and multiple API endpoints would provide a more comprehensive understanding of system performance.</p>
+<p>It is also important to monitor server resources and database performance to identify potential bottlenecks under higher workloads.</p>
+<h2 id="10-conclusion">10. Conclusion</h2>
+<p>This project demonstrates how to build a simple Stock Trading API using FastAPI and PostgreSQL, then evaluate its performance using Apache JMeter.</p>
+<p>Throughout this project, I explored several important areas of backend development and performance engineering, including:</p>
+<ul>
+<li>Building RESTful API endpoints using FastAPI.</li>
+<li>Connecting a Python application to PostgreSQL using Psycopg.</li>
+<li>Managing database configuration through environment variables.</li>
+<li>Creating performance test scenarios using Apache JMeter.</li>
+<li>Measuring key performance metrics such as response time, throughput, and error rate.</li>
+<li>Analyzing API performance under a simulated concurrent workload.</li>
+</ul>
+<p>The performance test results showed an average response time of 66.34 ms, a P95 response time of 157 ms, a throughput of approximately 57.01 requests per second, and a 0% error rate under the tested configuration of 30 virtual users.</p>
+<p>Although the results provide an initial performance baseline, there are several opportunities to improve the project further:</p>
+<ul>
+<li>Implement database connection pooling.</li>
+<li>Add more API endpoints to the JMeter test plan.</li>
+<li>Test different concurrency levels.</li>
+<li>Perform stress testing and endurance testing.</li>
+<li>Integrate monitoring tools such as Grafana and Prometheus.</li>
+<li>Analyze application and database bottlenecks under higher workloads.</li>
+</ul>
+<p>Overall, this project helped me understand the relationship between backend API development, database integration, and performance testing.</p>
+<p>It also provided practical experience in using Apache JMeter to evaluate API performance and interpret performance testing metrics.</p>
+<p><strong>Project Repository:</strong> <a href="https://github.com/wawan95/stock-trading-performance-lab">Stock Trading API Performance Testing Lab</a></p>
+</div></article></main><footer class="site-footer" data-astro-cid-4ee7rn3o><p data-astro-cid-4ee7rn3o>© 2026 Sugeng Kurniawan. All rights reserved.</p></footer></div></body></html>
