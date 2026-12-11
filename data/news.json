@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-11T05:57:50.842Z",
+  "updatedAt": "2026-12-11T18:32:49.424Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Pidato Lengkap Amran Sulaiman di Paripurna MPR Pemilihan Wapres",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261211113017-32-1437602/pidato-lengkap-amran-sulaiman-di-paripurna-mpr-pemilihan-wapres",
-      "publishedAt": "2026-12-11T05:25:13.000Z",
-      "category": "Teknologi",
-      "trendScore": 99,
-      "coverageCount": 3
-    },
-    {
-      "title": "Prabowo Gelar Sidang Kabinet Sore Ini, Usai Pelantikan Wapres",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261211115921-4-793256/prabowo-gelar-sidang-kabinet-sore-ini-usai-pelantikan-wapres",
-      "publishedAt": "2026-12-11T05:25:23.000Z",
-      "category": "Teknologi",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "VIDEO: Visi dan Misi Cawapres Nomor Urut 1, Andi Amran Sulaiman",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261211114902-400-1437610/video-visi-dan-misi-cawapres-nomor-urut-1-andi-amran-sulaiman",
-      "publishedAt": "2026-12-11T04:59:11.000Z",
-      "category": "Teknologi",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Sugiono Dapat Standing Applause Usai Paparkan Visi Misi di MPR",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261211105017-32-1437568/sugiono-dapat-standing-applause-usai-paparkan-visi-misi-di-mpr",
-      "publishedAt": "2026-12-11T03:55:07.000Z",
-      "category": "Teknologi",
-      "trendScore": 85,
-      "coverageCount": 2
-    },
-    {
-      "title": "Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB",
+      "title": "Kediaman Wapres Andi Amran mulai dilakukan pengamanan",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5914275/sidang-paripurna-mpr-diskor-dan-dimulai-lagi-pukul-1400-wib",
-      "publishedAt": "2026-12-11T04:11:28.000Z",
+      "url": "https://www.antaranews.com/video/5916359/kediaman-wapres-andi-amran-mulai-dilakukan-pengamanan",
+      "publishedAt": "2026-12-11T16:19:48.000Z",
       "category": "Teknologi",
       "trendScore": 85,
       "coverageCount": 2
     },
     {
-      "title": "Sugiono: Saya Siap Membantu Presiden untuk Capai Transformasi Bangsa",
+      "title": "VIDEO: Andi Amran Sulaiman Ucapkan Sumpah Jabatan sebagai Wapres RI",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261211102228-32-1437553/sugiono-saya-siap-membantu-presiden-untuk-capai-transformasi-bangsa",
-      "publishedAt": "2026-12-11T03:39:40.000Z",
+      "url": "https://www.cnnindonesia.com/tv/20261211205609-400-1437934/video-andi-amran-sulaiman-ucapkan-sumpah-jabatan-sebagai-wapres-ri",
+      "publishedAt": "2026-12-11T14:17:04.000Z",
+      "category": "Teknologi",
+      "trendScore": 82,
+      "coverageCount": 2
+    },
+    {
+      "title": "Video: Gas Pol Amran Sulaiman Kawal Program Prioritas Prabowo",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261211191810-8-793487/video-gas-pol-amran-sulaiman-kawal-program-prioritas-prabowo",
+      "publishedAt": "2026-12-11T13:04:05.000Z",
+      "category": "Teknologi",
+      "trendScore": 81,
+      "coverageCount": 2
+    },
+    {
+      "title": "Wamentan soal Kursi Mentan usai Amran Jadi Wapres: Belum Ada Arahan",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261211195603-92-1437884/wamentan-soal-kursi-mentan-usai-amran-jadi-wapres-belum-ada-arahan",
+      "publishedAt": "2026-12-11T13:10:04.000Z",
+      "category": "Teknologi",
+      "trendScore": 81,
+      "coverageCount": 2
+    },
+    {
+      "title": "Prabowo Puji Sugiono: Saudara adalah Contoh Demokrasi Indonesia",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261211194820-4-793502/prabowo-puji-sugiono-saudara-adalah-contoh-demokrasi-indonesia",
+      "publishedAt": "2026-12-11T12:57:47.000Z",
       "category": "Nasional",
-      "trendScore": 85,
+      "trendScore": 81,
       "coverageCount": 2
     },
     {
-      "title": "Rupiah Dibuka Melemah ke Rp18.400 Jelang Pemilihan Wapres",
+      "title": "Prabowo: Pasar Sering Dirusak oleh Kartel dan Oligopoli",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261211091404-78-1437521/rupiah-dibuka-melemah-ke-rp18400-jelang-pemilihan-wapres",
-      "publishedAt": "2026-12-11T02:19:09.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261211193345-532-1437863/prabowo-pasar-sering-dirusak-oleh-kartel-dan-oligopoli",
+      "publishedAt": "2026-12-11T12:37:06.000Z",
       "category": "Ekonomi",
-      "trendScore": 83,
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
-      "title": "Video: Sugiono Tiba di Gedung MPR Berdasi Biru, Amran Pakai Dasi Merah",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261211091105-8-793158/video-sugiono-tiba-di-gedung-mpr-berdasi-biru-amran-pakai-dasi-merah",
-      "publishedAt": "2026-12-11T02:21:21.000Z",
-      "category": "Teknologi",
-      "trendScore": 83,
-      "coverageCount": 2
-    },
-    {
-      "title": "Inggris, India sepakati perdagangan dan investasi Rp13 triliun",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5914463/inggris-india-sepakati-perdagangan-dan-investasi-rp13-triliun",
-      "publishedAt": "2026-12-11T05:53:52.000Z",
-      "category": "Ekonomi",
+      "title": "Banjir Aceh Berulang, Pemerintah Cari Solusi Permanen dari Hulu",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261211202326-20-1437900/banjir-aceh-berulang-pemerintah-cari-solusi-permanen-dari-hulu",
+      "publishedAt": "2026-12-11T18:30:21.000Z",
+      "category": "Nasional",
       "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Marc Marquez Diundang Raja Felipe VI usai Juara MotoGP 2026",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261211135415-156-1437677/marc-marquez-diundang-raja-felipe-vi-usai-juara-motogp-2026",
+      "publishedAt": "2026-12-11T18:15:33.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Gubernur: pembangunan tebing Sungai Aek Haidupan rampung akhir tahun",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5916431/gubernur-pembangunan-tebing-sungai-aek-haidupan-rampung-akhir-tahun",
+      "publishedAt": "2026-12-11T18:00:05.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
