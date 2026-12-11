@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-10T18:12:40.153Z",
+  "updatedAt": "2026-12-11T05:57:50.842Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Kepala Bakom Dukung Jakarta Jadi Smart City Terbaik Dunia",
+      "title": "Pidato Lengkap Amran Sulaiman di Paripurna MPR Pemilihan Wapres",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261211113017-32-1437602/pidato-lengkap-amran-sulaiman-di-paripurna-mpr-pemilihan-wapres",
+      "publishedAt": "2026-12-11T05:25:13.000Z",
+      "category": "Teknologi",
+      "trendScore": 99,
+      "coverageCount": 3
+    },
+    {
+      "title": "Prabowo Gelar Sidang Kabinet Sore Ini, Usai Pelantikan Wapres",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261210185938-4-793066/kepala-bakom-dukung-jakarta-jadi-smart-city-terbaik-dunia",
-      "publishedAt": "2026-12-10T12:04:04.000Z",
+      "url": "https://www.cnbcindonesia.com/news/20261211115921-4-793256/prabowo-gelar-sidang-kabinet-sore-ini-usai-pelantikan-wapres",
+      "publishedAt": "2026-12-11T05:25:23.000Z",
       "category": "Teknologi",
-      "trendScore": 80,
+      "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "OJK Bakal Rilis 'White Paper' Ungkap Problem Struktural Pasar Modal RI",
+      "title": "VIDEO: Visi dan Misi Cawapres Nomor Urut 1, Andi Amran Sulaiman",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261210171836-92-1437336/ojk-bakal-rilis-white-paper-ungkap-problem-struktural-pasar-modal-ri",
-      "publishedAt": "2026-12-10T11:15:45.000Z",
-      "category": "Ekonomi",
-      "trendScore": 79,
+      "url": "https://www.cnnindonesia.com/tv/20261211114902-400-1437610/video-visi-dan-misi-cawapres-nomor-urut-1-andi-amran-sulaiman",
+      "publishedAt": "2026-12-11T04:59:11.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Kemenkum Gandeng 17 Kementerian-Lembaga Dongkrak Peringkat Inovasi RI",
+      "title": "Sugiono Dapat Standing Applause Usai Paparkan Visi Misi di MPR",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261210204431-20-1437407/kemenkum-gandeng-17-kementerian-lembaga-dongkrak-peringkat-inovasi-ri",
-      "publishedAt": "2026-12-10T18:00:11.000Z",
+      "url": "https://www.cnnindonesia.com/nasional/20261211105017-32-1437568/sugiono-dapat-standing-applause-usai-paparkan-visi-misi-di-mpr",
+      "publishedAt": "2026-12-11T03:55:07.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5914275/sidang-paripurna-mpr-diskor-dan-dimulai-lagi-pukul-1400-wib",
+      "publishedAt": "2026-12-11T04:11:28.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Sugiono: Saya Siap Membantu Presiden untuk Capai Transformasi Bangsa",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261211102228-32-1437553/sugiono-saya-siap-membantu-presiden-untuk-capai-transformasi-bangsa",
+      "publishedAt": "2026-12-11T03:39:40.000Z",
       "category": "Nasional",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Rupiah Dibuka Melemah ke Rp18.400 Jelang Pemilihan Wapres",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261211091404-78-1437521/rupiah-dibuka-melemah-ke-rp18400-jelang-pemilihan-wapres",
+      "publishedAt": "2026-12-11T02:19:09.000Z",
+      "category": "Ekonomi",
+      "trendScore": 83,
+      "coverageCount": 2
+    },
+    {
+      "title": "Video: Sugiono Tiba di Gedung MPR Berdasi Biru, Amran Pakai Dasi Merah",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261211091105-8-793158/video-sugiono-tiba-di-gedung-mpr-berdasi-biru-amran-pakai-dasi-merah",
+      "publishedAt": "2026-12-11T02:21:21.000Z",
+      "category": "Teknologi",
+      "trendScore": 83,
+      "coverageCount": 2
+    },
+    {
+      "title": "Inggris, India sepakati perdagangan dan investasi Rp13 triliun",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5914463/inggris-india-sepakati-perdagangan-dan-investasi-rp13-triliun",
+      "publishedAt": "2026-12-11T05:53:52.000Z",
+      "category": "Ekonomi",
       "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pemerintah tunggu pengembalian ribuan fosil dan artefak dari Belanda",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5913699/pemerintah-tunggu-pengembalian-ribuan-fosil-dan-artefak-dari-belanda",
-      "publishedAt": "2026-12-10T17:43:32.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kementerian Kebudayaan RI jalin kerja sama perfilman dengan Belarus",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5913679/kementerian-kebudayaan-ri-jalin-kerja-sama-perfilman-dengan-belarus",
-      "publishedAt": "2026-12-10T17:15:55.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Puluhan tahun rusak, jalan di Muara Tais pulih lewat program Inpres",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5913667/puluhan-tahun-rusak-jalan-di-muara-tais-pulih-lewat-program-inpres",
-      "publishedAt": "2026-12-10T17:01:02.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Jakarta Bhayangkara Tekuk Klub Polandia jelang Kejuaraan Dunia Voli",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261210161901-178-1437292/jakarta-bhayangkara-tekuk-klub-polandia-jelang-kejuaraan-dunia-voli",
-      "publishedAt": "2026-12-10T17:45:25.000Z",
-      "category": "Internasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Cegah Banjir Berulang, Pemerintah Perkuat Pengelolaan DAS di Aceh",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261210193942-20-1437382/cegah-banjir-berulang-pemerintah-perkuat-pengelolaan-das-di-aceh",
-      "publishedAt": "2026-12-10T17:20:18.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kisah I Wayan Kertayasa, mengubah biji durian jadi peluang bisnis",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5913663/kisah-i-wayan-kertayasa-mengubah-biji-durian-jadi-peluang-bisnis",
-      "publishedAt": "2026-12-10T16:43:59.000Z",
-      "category": "Ekonomi",
-      "trendScore": 73,
       "coverageCount": 1
     }
   ]
