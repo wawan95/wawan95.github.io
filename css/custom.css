@@ -2,7 +2,10 @@
 /* Hero animation */
 
 .hero-title {
-     animation: slideFromLeft 1.2s ease-out both;
+     /* animation: slideFromLeft 1.2s ease-out both; */
+     animation: none;
+     opacity: 1;
+     transform: none;
 }
 @keyframes slideFromLeft {
     from {
