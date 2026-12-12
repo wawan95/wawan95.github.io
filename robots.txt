@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sugengkurniawan.web.id/sitemap.xml
+Sitemap: https://sugengkurniawan.web.id/blog/sitemap-index.xml
