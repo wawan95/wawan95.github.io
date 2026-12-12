@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-11T18:32:49.424Z",
+  "updatedAt": "2026-12-12T10:36:33.667Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Kediaman Wapres Andi Amran mulai dilakukan pengamanan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5916359/kediaman-wapres-andi-amran-mulai-dilakukan-pengamanan",
-      "publishedAt": "2026-12-11T16:19:48.000Z",
-      "category": "Teknologi",
-      "trendScore": 85,
+      "title": "VIDEO: Presiden Prabowo Kenalkan Amran Sebagai Wapres di Rapat Kabinet",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/tv/20261212154955-400-1438081/video-presiden-prabowo-kenalkan-amran-sebagai-wapres-di-rapat-kabinet",
+      "publishedAt": "2026-12-12T09:10:29.000Z",
+      "category": "Nasional",
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "VIDEO: Andi Amran Sulaiman Ucapkan Sumpah Jabatan sebagai Wapres RI",
+      "title": "Ketua MA 2020-2024 M. Syarifuddin Meninggal Dunia, Berikut Profilnya",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261212160538-4-793603/ketua-ma-2020-2024-m-syarifuddin-meninggal-dunia-berikut-profilnya",
+      "publishedAt": "2026-12-12T09:25:14.000Z",
+      "category": "Internasional",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Amran Ziarah ke Makam Orang Tua di Bone usai Jadi Wapres RI",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261211205609-400-1437934/video-andi-amran-sulaiman-ucapkan-sumpah-jabatan-sebagai-wapres-ri",
-      "publishedAt": "2026-12-11T14:17:04.000Z",
+      "url": "https://www.cnnindonesia.com/nasional/20261212131141-20-1438037/amran-ziarah-ke-makam-orang-tua-di-bone-usai-jadi-wapres-ri",
+      "publishedAt": "2026-12-12T06:15:38.000Z",
       "category": "Teknologi",
       "trendScore": 82,
       "coverageCount": 2
     },
     {
-      "title": "Video: Gas Pol Amran Sulaiman Kawal Program Prioritas Prabowo",
+      "title": "Ekonomi Tak Bisa Sepenuhnya Diserahkan ke Pasar, Negara Jaga Keadilan",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261211191810-8-793487/video-gas-pol-amran-sulaiman-kawal-program-prioritas-prabowo",
-      "publishedAt": "2026-12-11T13:04:05.000Z",
-      "category": "Teknologi",
-      "trendScore": 81,
-      "coverageCount": 2
-    },
-    {
-      "title": "Wamentan soal Kursi Mentan usai Amran Jadi Wapres: Belum Ada Arahan",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261211195603-92-1437884/wamentan-soal-kursi-mentan-usai-amran-jadi-wapres-belum-ada-arahan",
-      "publishedAt": "2026-12-11T13:10:04.000Z",
-      "category": "Teknologi",
-      "trendScore": 81,
-      "coverageCount": 2
-    },
-    {
-      "title": "Prabowo Puji Sugiono: Saudara adalah Contoh Demokrasi Indonesia",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261211194820-4-793502/prabowo-puji-sugiono-saudara-adalah-contoh-demokrasi-indonesia",
-      "publishedAt": "2026-12-11T12:57:47.000Z",
-      "category": "Nasional",
-      "trendScore": 81,
-      "coverageCount": 2
-    },
-    {
-      "title": "Prabowo: Pasar Sering Dirusak oleh Kartel dan Oligopoli",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261211193345-532-1437863/prabowo-pasar-sering-dirusak-oleh-kartel-dan-oligopoli",
-      "publishedAt": "2026-12-11T12:37:06.000Z",
+      "url": "https://www.cnbcindonesia.com/news/20261212121158-4-793579/ekonomi-tak-bisa-sepenuhnya-diserahkan-ke-pasar-negara-jaga-keadilan",
+      "publishedAt": "2026-12-12T05:29:34.000Z",
       "category": "Ekonomi",
-      "trendScore": 80,
+      "trendScore": 81,
       "coverageCount": 2
     },
     {
-      "title": "Banjir Aceh Berulang, Pemerintah Cari Solusi Permanen dari Hulu",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261211202326-20-1437900/banjir-aceh-berulang-pemerintah-cari-solusi-permanen-dari-hulu",
-      "publishedAt": "2026-12-11T18:30:21.000Z",
+      "title": "Lindu Aji Championship XIX bidik lahirkan petarung MMA kelas dunia",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5917319/lindu-aji-championship-xix-bidik-lahirkan-petarung-mma-kelas-dunia",
+      "publishedAt": "2026-12-12T10:29:37.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "OpenAI dirikan anak usaha di China kelola operasional perangkat keras",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5917311/openai-dirikan-anak-usaha-di-china-kelola-operasional-perangkat-keras",
+      "publishedAt": "2026-12-12T10:25:20.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Rencana ke Wamena, Amran pakai pendekatan holistik gerakkan ekonomi",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5917303/rencana-ke-wamena-amran-pakai-pendekatan-holistik-gerakkan-ekonomi",
+      "publishedAt": "2026-12-12T10:17:29.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Ukraina dukung gencatan senjata dengan Rusia selama libur musim dingin",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5917299/ukraina-dukung-gencatan-senjata-dengan-rusia-selama-libur-musim-dingin",
+      "publishedAt": "2026-12-12T10:17:28.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Menteri PPPA: Keluarga benteng utama cegah kekerasan anak",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5917283/menteri-pppa-keluarga-benteng-utama-cegah-kekerasan-anak",
+      "publishedAt": "2026-12-12T10:17:25.000Z",
       "category": "Nasional",
       "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Marc Marquez Diundang Raja Felipe VI usai Juara MotoGP 2026",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261211135415-156-1437677/marc-marquez-diundang-raja-felipe-vi-usai-juara-motogp-2026",
-      "publishedAt": "2026-12-11T18:15:33.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Gubernur: pembangunan tebing Sungai Aek Haidupan rampung akhir tahun",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5916431/gubernur-pembangunan-tebing-sungai-aek-haidupan-rampung-akhir-tahun",
-      "publishedAt": "2026-12-11T18:00:05.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
       "coverageCount": 1
     }
   ]
