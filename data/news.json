@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-13T04:41:00.691Z",
+  "updatedAt": "2026-12-13T21:56:14.491Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "FOTO: Barcelona Pesta Gol Lagi di Liga Spanyol",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261211160942-144-1437760/foto-barcelona-pesta-gol-lagi-di-liga-spanyol",
-      "publishedAt": "2026-12-13T03:59:28.000Z",
-      "category": "Olahraga",
-      "trendScore": 87,
+      "title": "Pemerintah mundur akibat anggaran buntu, Belgia hadapi ketidakpastian",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5918703/pemerintah-mundur-akibat-anggaran-buntu-belgia-hadapi-ketidakpastian",
+      "publishedAt": "2026-12-13T15:15:09.000Z",
+      "category": "Nasional",
+      "trendScore": 79,
       "coverageCount": 2
     },
     {
-      "title": "Ditugaskan Prabowo, Wapres Amran Kunjungi Papua Hari Ini",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261213105138-20-1438235/ditugaskan-prabowo-wapres-amran-kunjungi-papua-hari-ini",
-      "publishedAt": "2026-12-13T03:55:00.000Z",
-      "category": "Umum",
-      "trendScore": 84,
-      "coverageCount": 3
-    },
-    {
-      "title": "Netanyahu janji lawan pemerintahan baru Israel",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5918011/netanyahu-janji-lawan-pemerintahan-baru-israel",
-      "publishedAt": "2026-12-13T04:33:42.000Z",
+      "title": "Presiden Prabowo Tiba di Miami untuk KTT G20, Bidik Peluang Kerja Sama",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261213225807-4-793768/presiden-prabowo-tiba-di-miami-untuk-ktt-g20-bidik-peluang-kerja-sama",
+      "publishedAt": "2026-12-13T12:05:00.000Z",
       "category": "Nasional",
       "trendScore": 75,
-      "coverageCount": 1
+      "coverageCount": 2
     },
     {
-      "title": "Polisi Israel bubarkan demonstran pendukung Netanyahu di Tel Aviv",
+      "title": "Timnas Italia juara Piala Dunia U17 2026 setelah kalahkan Spanyol 3-1",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5917995/polisi-israel-bubarkan-demonstran-pendukung-netanyahu-di-tel-aviv",
-      "publishedAt": "2026-12-13T04:26:07.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Harga tiket konser L'Arc-en-Ciel Jakarta 2027, mulai Rp1,75 juta",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5917983/harga-tiket-konser-larc-en-ciel-jakarta-2027-mulai-rp175-juta",
-      "publishedAt": "2026-12-13T04:21:48.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261213101651-625-1438230/dua-pilihan-wisata-keluarga-ada-diskon-20-allo-bank",
-      "publishedAt": "2026-12-13T04:31:01.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Gods Don't Give Gifts, Film Full AI Perdana di Bioskop AS Panen Kritik",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/hiburan/20261213100509-220-1438219/gods-dont-give-gifts-film-full-ai-perdana-di-bioskop-as-panen-kritik",
-      "publishedAt": "2026-12-13T04:30:44.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "FOTO: Ledakan Pabrik Serbia Lukai 1.700 Orang, 25 di Antaranya WNI",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261213094819-136-1438210/foto-ledakan-pabrik-serbia-lukai-1700-orang-25-di-antaranya-wni",
-      "publishedAt": "2026-12-13T04:20:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kisah Yin Yuzhen, pelopor pengendalian desertifikasi di China",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5917979/kisah-yin-yuzhen-pelopor-pengendalian-desertifikasi-di-china",
-      "publishedAt": "2026-12-13T04:17:00.000Z",
+      "url": "https://www.antaranews.com/berita/5918875/timnas-italia-juara-piala-dunia-u17-2026-setelah-kalahkan-spanyol-3-1",
+      "publishedAt": "2026-12-13T21:11:15.000Z",
       "category": "Internasional",
       "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Indonesia, Turki kutuk keras berulangnya serangan udara Israel ke Gaza",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5918871/indonesia-turki-kutuk-keras-berulangnya-serangan-udara-israel-ke-gaza",
+      "publishedAt": "2026-12-13T21:10:59.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Lautaro Martinez dua gol, Inter Milan main imbang 2-2 lawan Torino",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5918867/lautaro-martinez-dua-gol-inter-milan-main-imbang-2-2-lawan-torino",
+      "publishedAt": "2026-12-13T21:05:34.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Hasil Liga Inggris: Crystal Palace Tumpas Manchester United 2-1",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261214042229-142-1438392/hasil-liga-inggris-crystal-palace-tumpas-manchester-united-2-1",
+      "publishedAt": "2026-12-13T21:30:35.000Z",
+      "category": "Olahraga",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Reaksi Penonton Awal Werwulf: Mual hingga Butuh Air Suci",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/hiburan/20261211130314-220-1437650/reaksi-penonton-awal-werwulf-mual-hingga-butuh-air-suci",
+      "publishedAt": "2026-12-13T20:15:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Como Disebut Mulai Negosiasi Demi Bajak Zirkzee dari MU",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261213155819-142-1438321/como-disebut-mulai-negosiasi-demi-bajak-zirkzee-dari-mu",
+      "publishedAt": "2026-12-13T19:00:12.000Z",
+      "category": "Teknologi",
+      "trendScore": 71,
+      "coverageCount": 1
+    },
+    {
+      "title": "Wenger Puji Vietnam di Piala Dunia U-17, Berharap Asia Makin Bercahaya",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261213162245-142-1438323/wenger-puji-vietnam-di-piala-dunia-u-17-berharap-asia-makin-bercahaya",
+      "publishedAt": "2026-12-13T18:00:04.000Z",
+      "category": "Internasional",
+      "trendScore": 70,
       "coverageCount": 1
     }
   ]
