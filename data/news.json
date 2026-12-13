@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-12T10:36:33.667Z",
+  "updatedAt": "2026-12-13T04:41:00.691Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "VIDEO: Presiden Prabowo Kenalkan Amran Sebagai Wapres di Rapat Kabinet",
+      "title": "FOTO: Barcelona Pesta Gol Lagi di Liga Spanyol",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261212154955-400-1438081/video-presiden-prabowo-kenalkan-amran-sebagai-wapres-di-rapat-kabinet",
-      "publishedAt": "2026-12-12T09:10:29.000Z",
+      "url": "https://www.cnnindonesia.com/olahraga/20261211160942-144-1437760/foto-barcelona-pesta-gol-lagi-di-liga-spanyol",
+      "publishedAt": "2026-12-13T03:59:28.000Z",
+      "category": "Olahraga",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Ditugaskan Prabowo, Wapres Amran Kunjungi Papua Hari Ini",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261213105138-20-1438235/ditugaskan-prabowo-wapres-amran-kunjungi-papua-hari-ini",
+      "publishedAt": "2026-12-13T03:55:00.000Z",
+      "category": "Umum",
+      "trendScore": 84,
+      "coverageCount": 3
+    },
+    {
+      "title": "Netanyahu janji lawan pemerintahan baru Israel",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5918011/netanyahu-janji-lawan-pemerintahan-baru-israel",
+      "publishedAt": "2026-12-13T04:33:42.000Z",
       "category": "Nasional",
-      "trendScore": 86,
-      "coverageCount": 2
+      "trendScore": 75,
+      "coverageCount": 1
     },
     {
-      "title": "Ketua MA 2020-2024 M. Syarifuddin Meninggal Dunia, Berikut Profilnya",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261212160538-4-793603/ketua-ma-2020-2024-m-syarifuddin-meninggal-dunia-berikut-profilnya",
-      "publishedAt": "2026-12-12T09:25:14.000Z",
-      "category": "Internasional",
-      "trendScore": 86,
-      "coverageCount": 2
+      "title": "Polisi Israel bubarkan demonstran pendukung Netanyahu di Tel Aviv",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5917995/polisi-israel-bubarkan-demonstran-pendukung-netanyahu-di-tel-aviv",
+      "publishedAt": "2026-12-13T04:26:07.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
     },
     {
-      "title": "Amran Ziarah ke Makam Orang Tua di Bone usai Jadi Wapres RI",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261212131141-20-1438037/amran-ziarah-ke-makam-orang-tua-di-bone-usai-jadi-wapres-ri",
-      "publishedAt": "2026-12-12T06:15:38.000Z",
+      "title": "Harga tiket konser L'Arc-en-Ciel Jakarta 2027, mulai Rp1,75 juta",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5917983/harga-tiket-konser-larc-en-ciel-jakarta-2027-mulai-rp175-juta",
+      "publishedAt": "2026-12-13T04:21:48.000Z",
       "category": "Teknologi",
-      "trendScore": 82,
-      "coverageCount": 2
+      "trendScore": 75,
+      "coverageCount": 1
     },
     {
-      "title": "Ekonomi Tak Bisa Sepenuhnya Diserahkan ke Pasar, Negara Jaga Keadilan",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261212121158-4-793579/ekonomi-tak-bisa-sepenuhnya-diserahkan-ke-pasar-negara-jaga-keadilan",
-      "publishedAt": "2026-12-12T05:29:34.000Z",
+      "title": "Dua Pilihan Wisata Keluarga, Ada Diskon 20% Allo Bank",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261213101651-625-1438230/dua-pilihan-wisata-keluarga-ada-diskon-20-allo-bank",
+      "publishedAt": "2026-12-13T04:31:01.000Z",
       "category": "Ekonomi",
-      "trendScore": 81,
-      "coverageCount": 2
+      "trendScore": 75,
+      "coverageCount": 1
     },
     {
-      "title": "Lindu Aji Championship XIX bidik lahirkan petarung MMA kelas dunia",
+      "title": "Gods Don't Give Gifts, Film Full AI Perdana di Bioskop AS Panen Kritik",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/hiburan/20261213100509-220-1438219/gods-dont-give-gifts-film-full-ai-perdana-di-bioskop-as-panen-kritik",
+      "publishedAt": "2026-12-13T04:30:44.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "FOTO: Ledakan Pabrik Serbia Lukai 1.700 Orang, 25 di Antaranya WNI",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261213094819-136-1438210/foto-ledakan-pabrik-serbia-lukai-1700-orang-25-di-antaranya-wni",
+      "publishedAt": "2026-12-13T04:20:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Kisah Yin Yuzhen, pelopor pengendalian desertifikasi di China",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5917319/lindu-aji-championship-xix-bidik-lahirkan-petarung-mma-kelas-dunia",
-      "publishedAt": "2026-12-12T10:29:37.000Z",
+      "url": "https://www.antaranews.com/berita/5917979/kisah-yin-yuzhen-pelopor-pengendalian-desertifikasi-di-china",
+      "publishedAt": "2026-12-13T04:17:00.000Z",
       "category": "Internasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "OpenAI dirikan anak usaha di China kelola operasional perangkat keras",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5917311/openai-dirikan-anak-usaha-di-china-kelola-operasional-perangkat-keras",
-      "publishedAt": "2026-12-12T10:25:20.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Rencana ke Wamena, Amran pakai pendekatan holistik gerakkan ekonomi",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5917303/rencana-ke-wamena-amran-pakai-pendekatan-holistik-gerakkan-ekonomi",
-      "publishedAt": "2026-12-12T10:17:29.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Ukraina dukung gencatan senjata dengan Rusia selama libur musim dingin",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5917299/ukraina-dukung-gencatan-senjata-dengan-rusia-selama-libur-musim-dingin",
-      "publishedAt": "2026-12-12T10:17:28.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Menteri PPPA: Keluarga benteng utama cegah kekerasan anak",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5917283/menteri-pppa-keluarga-benteng-utama-cegah-kekerasan-anak",
-      "publishedAt": "2026-12-12T10:17:25.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
