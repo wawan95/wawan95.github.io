@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const phrases = [
         "Software Engineer",
-        "Exploring AI Engineering",
+        "Exploring AI",
         "Lifelong Learner"
     ];
 
