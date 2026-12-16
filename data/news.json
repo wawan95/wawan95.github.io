@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-16T03:47:50.226Z",
+  "updatedAt": "2026-12-16T15:29:00.273Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Rupiah Bangkit ke Rp18.397 per Dolar AS Pagi Ini",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261216091426-78-1439412/rupiah-bangkit-ke-rp18397-per-dolar-as-pagi-ini",
-      "publishedAt": "2026-12-16T02:21:26.000Z",
+      "title": "Kemlu: 46 WNI jadi tentara bayaran Rusia, 2 dipulangkan usai kabur",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5924735/kemlu-46-wni-jadi-tentara-bayaran-rusia-2-dipulangkan-usai-kabur",
+      "publishedAt": "2026-12-16T15:25:17.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Wamendagri minta generasi muda kuasai AI tanpa kehilangan jati diri",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5924714/wamendagri-minta-generasi-muda-kuasai-ai-tanpa-kehilangan-jati-diri",
+      "publishedAt": "2026-12-16T14:59:04.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pupuk Kaltim perkuat digitalisasi arsip untuk mitigasi risiko bisnis",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5924711/pupuk-kaltim-perkuat-digitalisasi-arsip-untuk-mitigasi-risiko-bisnis",
+      "publishedAt": "2026-12-16T14:58:49.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Bank BSN bidik rasio dana murah kisaran 63-64 persen pada 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5924699/bank-bsn-bidik-rasio-dana-murah-kisaran-63-64-persen-pada-2027",
+      "publishedAt": "2026-12-16T14:41:21.000Z",
       "category": "Ekonomi",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Kemensos Raih Opini Kualitas Tertinggi dari Ombudsman",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5923322/kemensos-raih-opini-kualitas-tertinggi-dari-ombudsman",
-      "publishedAt": "2026-12-16T03:42:34.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Indonesia perkenalkan wayang kulit dan gamelan ke AS",
+      "title": "Menteri Kebudayaan bahas peluang kerja sama dengan museum di Chicago",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5923316/indonesia-perkenalkan-wayang-kulit-dan-gamelan-ke-as",
-      "publishedAt": "2026-12-16T03:41:06.000Z",
+      "url": "https://www.antaranews.com/berita/5924693/menteri-kebudayaan-bahas-peluang-kerja-sama-dengan-museum-di-chicago",
+      "publishedAt": "2026-12-16T14:40:11.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Enam negara teken deklarasi koridor transit Asia-Eropa \"Trump Route\"",
+      "title": "KAI batalkan empat perjalanan KA Pangrango akibat longsor",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5923292/enam-negara-teken-deklarasi-koridor-transit-asia-eropa-trump-route",
-      "publishedAt": "2026-12-16T03:31:31.000Z",
-      "category": "Internasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Di G20, X Jinping temui Presiden Brazil, Prancis serta PM Inggris",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5923289/di-g20-x-jinping-temui-presiden-brazil-prancis-serta-pm-inggris",
-      "publishedAt": "2026-12-16T03:30:46.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Rupiah menguat seiring antisipasi investor jika BI tak naikkan bunga",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5923286/rupiah-menguat-seiring-antisipasi-investor-jika-bi-tak-naikkan-bunga",
-      "publishedAt": "2026-12-16T03:29:08.000Z",
+      "url": "https://www.antaranews.com/berita/5924684/kai-batalkan-empat-perjalanan-ka-pangrango-akibat-longsor",
+      "publishedAt": "2026-12-16T14:31:26.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Singapura peringatkan risiko tertinggal dalam adopsi AI",
+      "title": "Jasamarga beri diskon tarif tol urai kepadatan libur Natal-Tahun Baru",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5923283/singapura-peringatkan-risiko-tertinggal-dalam-adopsi-ai",
-      "publishedAt": "2026-12-16T03:29:07.000Z",
+      "url": "https://www.antaranews.com/berita/5924681/jasamarga-beri-diskon-tarif-tol-urai-kepadatan-libur-natal-tahun-baru",
+      "publishedAt": "2026-12-16T14:28:45.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Xi Jinping serukan penguatan kerja sama energi global di KTT G20 ke-21",
+      "title": "MLBB putri Indonesia fokus pelajari patch terbaru untuk final WEC 2026",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5923280/xi-jinping-serukan-penguatan-kerja-sama-energi-global-di-ktt-g20-ke-21",
-      "publishedAt": "2026-12-16T03:26:54.000Z",
-      "category": "Internasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Asrama Polisi di Bandung terendam banjir dampak tanggul irigasi jebol",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/foto/5923277/asrama-polisi-di-bandung-terendam-banjir-dampak-tanggul-irigasi-jebol",
-      "publishedAt": "2026-12-16T03:24:00.000Z",
+      "url": "https://www.antaranews.com/berita/5924678/mlbb-putri-indonesia-fokus-pelajari-patch-terbaru-untuk-final-wec-2026",
+      "publishedAt": "2026-12-16T14:27:50.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Wapres Amran targetkan pemulihan Wamena pascakerusuhan selesai 6 bulan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5924660/wapres-amran-targetkan-pemulihan-wamena-pascakerusuhan-selesai-6-bulan",
+      "publishedAt": "2026-12-16T14:27:16.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
