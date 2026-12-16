@@ -1,86 +1,86 @@
 {
-  "updatedAt": "2026-12-15T07:46:23.738Z",
+  "updatedAt": "2026-12-16T03:47:50.226Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Breaking! Utang Luar Negeri RI Naik US$1 M Jadi US$461,3 M di Oktober",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261215103054-4-794245/breaking-utang-luar-negeri-ri-naik-us-1-m-jadi-us-4613-m-di-oktober",
-      "publishedAt": "2026-12-15T03:40:55.000Z",
-      "category": "Teknologi",
-      "trendScore": 82,
+      "title": "Rupiah Bangkit ke Rp18.397 per Dolar AS Pagi Ini",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261216091426-78-1439412/rupiah-bangkit-ke-rp18397-per-dolar-as-pagi-ini",
+      "publishedAt": "2026-12-16T02:21:26.000Z",
+      "category": "Ekonomi",
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Tolak rompi antipeluru, Wapres nilai keselamatan rakyat lebih utama",
+      "title": "Kemensos Raih Opini Kualitas Tertinggi dari Ombudsman",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5921747/tolak-rompi-antipeluru-wapres-nilai-keselamatan-rakyat-lebih-utama",
-      "publishedAt": "2026-12-15T07:44:28.000Z",
+      "url": "https://www.antaranews.com/berita/5923322/kemensos-raih-opini-kualitas-tertinggi-dari-ombudsman",
+      "publishedAt": "2026-12-16T03:42:34.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "KWI dorong Natal Nasional 2026 prioritaskan bantuan korban di Papua",
+      "title": "Indonesia perkenalkan wayang kulit dan gamelan ke AS",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5921741/kwi-dorong-natal-nasional-2026-prioritaskan-bantuan-korban-di-papua",
-      "publishedAt": "2026-12-15T07:39:28.000Z",
+      "url": "https://www.antaranews.com/berita/5923316/indonesia-perkenalkan-wayang-kulit-dan-gamelan-ke-as",
+      "publishedAt": "2026-12-16T03:41:06.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Rekor MURI untuk Polri usai ungkap kasus judol dengan pelaku terbanyak",
+      "title": "Enam negara teken deklarasi koridor transit Asia-Eropa \"Trump Route\"",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5921729/rekor-muri-untuk-polri-usai-ungkap-kasus-judol-dengan-pelaku-terbanyak",
-      "publishedAt": "2026-12-15T07:34:53.000Z",
-      "category": "Teknologi",
+      "url": "https://www.antaranews.com/berita/5923292/enam-negara-teken-deklarasi-koridor-transit-asia-eropa-trump-route",
+      "publishedAt": "2026-12-16T03:31:31.000Z",
+      "category": "Internasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Danamon nilai truk berat jadi penopang pasar otomotif 2027",
+      "title": "Di G20, X Jinping temui Presiden Brazil, Prancis serta PM Inggris",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5921720/danamon-nilai-truk-berat-jadi-penopang-pasar-otomotif-2027",
-      "publishedAt": "2026-12-15T07:30:50.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Amran minta maaf ke jajaran Kementan saat jadi Menteri Pertanian",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5921702/amran-minta-maaf-ke-jajaran-kementan-saat-jadi-menteri-pertanian",
-      "publishedAt": "2026-12-15T07:29:06.000Z",
+      "url": "https://www.antaranews.com/berita/5923289/di-g20-x-jinping-temui-presiden-brazil-prancis-serta-pm-inggris",
+      "publishedAt": "2026-12-16T03:30:46.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Prabowo pamerkan capaian perekonomian RI di depan pimpinan negara G20",
+      "title": "Rupiah menguat seiring antisipasi investor jika BI tak naikkan bunga",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5921675/prabowo-pamerkan-capaian-perekonomian-ri-di-depan-pimpinan-negara-g20",
-      "publishedAt": "2026-12-15T07:24:56.000Z",
+      "url": "https://www.antaranews.com/berita/5923286/rupiah-menguat-seiring-antisipasi-investor-jika-bi-tak-naikkan-bunga",
+      "publishedAt": "2026-12-16T03:29:08.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Pemerintah Kecam Kekerasan ke Petugas Perlindungan Gajah di Jambi",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261215082443-12-1438911/pemerintah-kecam-kekerasan-ke-petugas-perlindungan-gajah-di-jambi",
-      "publishedAt": "2026-12-15T07:45:55.000Z",
+      "title": "Singapura peringatkan risiko tertinggal dalam adopsi AI",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5923283/singapura-peringatkan-risiko-tertinggal-dalam-adopsi-ai",
+      "publishedAt": "2026-12-16T03:29:07.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Xi Jinping serukan penguatan kerja sama energi global di KTT G20 ke-21",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5923280/xi-jinping-serukan-penguatan-kerja-sama-energi-global-di-ktt-g20-ke-21",
+      "publishedAt": "2026-12-16T03:26:54.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Asrama Polisi di Bandung terendam banjir dampak tanggul irigasi jebol",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/foto/5923277/asrama-polisi-di-bandung-terendam-banjir-dampak-tanggul-irigasi-jebol",
+      "publishedAt": "2026-12-16T03:24:00.000Z",
       "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "VIDEO: Realisasi Anggaran MBG Capai Rp194,3 T hingga November 2026",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261215134730-402-1439079/video-realisasi-anggaran-mbg-capai-rp1943-t-hingga-november-2026",
-      "publishedAt": "2026-12-15T07:45:43.000Z",
-      "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     }
