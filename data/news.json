@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-16T23:07:29.704Z",
+  "updatedAt": "2026-12-17T06:06:14.751Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Pabrik tekstil Duniatex di Ungaran kebakaran Rabu malam",
+      "title": "BNI siapkan uang tunai Rp19,88 triliun untuk libur Nataru",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5924825/pabrik-tekstil-duniatex-di-ungaran-kebakaran-rabu-malam",
-      "publishedAt": "2026-12-16T17:13:48.000Z",
-      "category": "Internasional",
-      "trendScore": 80,
+      "url": "https://www.antaranews.com/berita/5925203/bni-siapkan-uang-tunai-rp1988-triliun-untuk-libur-nataru",
+      "publishedAt": "2026-12-17T05:22:56.000Z",
+      "category": "Teknologi",
+      "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Digitalisasi hadir di ruang kelas",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/infografik/5924867/digitalisasi-hadir-di-ruang-kelas",
-      "publishedAt": "2026-12-16T23:00:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Dua gol Muñoz antar Liverpool ke semifinal Piala Liga Inggris",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5924870/dua-gol-muoz-antar-liverpool-ke-semifinal-piala-liga-inggris",
-      "publishedAt": "2026-12-16T22:43:43.000Z",
-      "category": "Olahraga",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "2 Muslimah Dilantik Parlemen Israel sampai Trump Tak Suka Pemimpin G20",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261217055704-134-1439799/2-muslimah-dilantik-parlemen-israel-sampai-trump-tak-suka-pemimpin-g20",
-      "publishedAt": "2026-12-16T23:00:38.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Libur Nataru Bisa Keliling Jakarta Naik Transportasi Umum Cuma Rp1",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261216200348-269-1439733/libur-nataru-bisa-keliling-jakarta-naik-transportasi-umum-cuma-rp1",
-      "publishedAt": "2026-12-16T23:00:12.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Klasemen Kejuaraan Dunia Klub Voli usai Bhayangkara Kalah di Laga ke-2",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261217053705-178-1439798/klasemen-kejuaraan-dunia-klub-voli-usai-bhayangkara-kalah-di-laga-ke-2",
-      "publishedAt": "2026-12-16T22:55:35.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "10 Kementerian-Lembaga Anggaran Terbesar 2027: BGN, Kemhan dan Polri",
+      "title": "Tok! Senat AS Sepakati RUU Larang Mobil China Masuk hingga 2042",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261216174956-4-794868/10-kementerian-lembaga-anggaran-terbesar-2027-bgn-kemhan-polri",
-      "publishedAt": "2026-12-16T23:00:57.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "10 Negara Penghasil Singkong Terbesar di Dunia, Ada Indonesia?",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261216143158-92-1439572/10-negara-penghasil-singkong-terbesar-di-dunia-ada-indonesia",
-      "publishedAt": "2026-12-16T22:15:25.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pemanasan Global Makin Ngeri, Bisa Makan Korban Baru: Kesuburan Pria",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261216215934-4-794914/pemanasan-global-makin-ngeri-bisa-makan-korban-baru-kesuburan-pria",
-      "publishedAt": "2026-12-16T22:30:20.000Z",
+      "url": "https://www.cnbcindonesia.com/news/20261217124914-4-795077/tok-senat-as-sepakati-ruu-larang-mobil-china-masuk-hingga-2042",
+      "publishedAt": "2026-12-17T06:00:00.000Z",
       "category": "Internasional",
-      "trendScore": 74,
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "DPR setujui RUU Pemerintahan Aceh disahkan jadi undang-undang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5925158/dpr-setujui-ruu-pemerintahan-aceh-disahkan-jadi-undang-undang",
+      "publishedAt": "2026-12-17T04:45:43.000Z",
+      "category": "Nasional",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Promo KPR Spesial HUT BRI ke-131: Suku Bunga mulai 1,31% dan 'Reward'",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261217114243-625-1439956/promo-kpr-spesial-hut-bri-ke-131-suku-bunga-mulai-131-dan-reward",
+      "publishedAt": "2026-12-17T05:11:13.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Daya saing dan keterjangkauan harga jadi tantangan pariwisata 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5925278/daya-saing-dan-keterjangkauan-harga-jadi-tantangan-pariwisata-2027",
+      "publishedAt": "2026-12-17T06:04:59.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Ukraina, Rusia saling bebaskan 502 tawanan perang di pertukaran kedua",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5925275/ukraina-rusia-saling-bebaskan-502-tawanan-perang-di-pertukaran-kedua",
+      "publishedAt": "2026-12-17T06:03:53.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "PANDI percepat digitalisasi Aksara Nusantara, didukung Kemenko PMK",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5925254/pandi-percepat-digitalisasi-aksara-nusantara-didukung-kemenko-pmk",
+      "publishedAt": "2026-12-17T05:57:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "DPR sebut tak ada kekuasaan di atas hukum saat singgung penyadapan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5925245/dpr-sebut-tak-ada-kekuasaan-di-atas-hukum-saat-singgung-penyadapan",
+      "publishedAt": "2026-12-17T05:51:29.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "KPK dalami unit usaha Bakrieland Development terkait sawah dilindungi",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5925242/kpk-dalami-unit-usaha-bakrieland-development-terkait-sawah-dilindungi",
+      "publishedAt": "2026-12-17T05:50:38.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
