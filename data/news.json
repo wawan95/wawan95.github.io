@@ -1,85 +1,85 @@
 {
-  "updatedAt": "2026-12-17T06:06:14.751Z",
+  "updatedAt": "2026-12-17T13:27:20.883Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "BNI siapkan uang tunai Rp19,88 triliun untuk libur Nataru",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5925203/bni-siapkan-uang-tunai-rp1988-triliun-untuk-libur-nataru",
-      "publishedAt": "2026-12-17T05:22:56.000Z",
-      "category": "Teknologi",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Tok! Senat AS Sepakati RUU Larang Mobil China Masuk hingga 2042",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261217124914-4-795077/tok-senat-as-sepakati-ruu-larang-mobil-china-masuk-hingga-2042",
-      "publishedAt": "2026-12-17T06:00:00.000Z",
-      "category": "Internasional",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "DPR setujui RUU Pemerintahan Aceh disahkan jadi undang-undang",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5925158/dpr-setujui-ruu-pemerintahan-aceh-disahkan-jadi-undang-undang",
-      "publishedAt": "2026-12-17T04:45:43.000Z",
-      "category": "Nasional",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Promo KPR Spesial HUT BRI ke-131: Suku Bunga mulai 1,31% dan 'Reward'",
+      "title": "RUU Pemerintahan Aceh Disetujui, Tito Pastikan Dana Otsus Berlanjut",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261217114243-625-1439956/promo-kpr-spesial-hut-bri-ke-131-suku-bunga-mulai-131-dan-reward",
-      "publishedAt": "2026-12-17T05:11:13.000Z",
+      "url": "https://www.cnnindonesia.com/nasional/20261217193833-25-1440193/ruu-pemerintahan-aceh-disetujui-tito-pastikan-dana-otsus-berlanjut",
+      "publishedAt": "2026-12-17T13:12:15.000Z",
+      "category": "Nasional",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "MSCI Naikkan Peringkat ESG Bank Mandiri ke AAA, Tertinggi di Indonesia",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261217192235-625-1440188/msci-naikkan-peringkat-esg-bank-mandiri-ke-aaa-tertinggi-di-indonesia",
+      "publishedAt": "2026-12-17T12:47:16.000Z",
+      "category": "Nasional",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pertamina Bakal Pasok 397 Ribu Barel Minyak dari Aljazair Akhir 2026",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261217192113-85-1440186/pertamina-bakal-pasok-397-ribu-barel-minyak-dari-aljazair-akhir-2026",
+      "publishedAt": "2026-12-17T12:41:49.000Z",
+      "category": "Teknologi",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "MKMK tolak laporan etik Hakim MK terkait sengketa Ijazah Gibran",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5926136/mkmk-tolak-laporan-etik-hakim-mk-terkait-sengketa-ijazah-gibran",
+      "publishedAt": "2026-12-17T12:28:55.000Z",
       "category": "Teknologi",
       "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Daya saing dan keterjangkauan harga jadi tantangan pariwisata 2027",
+      "title": "Ketua Komisi II sebut anggota DPR berpeluang jadi 662 orang",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5925278/daya-saing-dan-keterjangkauan-harga-jadi-tantangan-pariwisata-2027",
-      "publishedAt": "2026-12-17T06:04:59.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Ukraina, Rusia saling bebaskan 502 tawanan perang di pertukaran kedua",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5925275/ukraina-rusia-saling-bebaskan-502-tawanan-perang-di-pertukaran-kedua",
-      "publishedAt": "2026-12-17T06:03:53.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "PANDI percepat digitalisasi Aksara Nusantara, didukung Kemenko PMK",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5925254/pandi-percepat-digitalisasi-aksara-nusantara-didukung-kemenko-pmk",
-      "publishedAt": "2026-12-17T05:57:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "DPR sebut tak ada kekuasaan di atas hukum saat singgung penyadapan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5925245/dpr-sebut-tak-ada-kekuasaan-di-atas-hukum-saat-singgung-penyadapan",
-      "publishedAt": "2026-12-17T05:51:29.000Z",
+      "url": "https://www.antaranews.com/video/5926067/ketua-komisi-ii-sebut-anggota-dpr-berpeluang-jadi-662-orang",
+      "publishedAt": "2026-12-17T12:22:01.000Z",
       "category": "Nasional",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Mentrans sebut progres penyelesaian SHM transmigran capai 67 persen",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5926244/mentrans-sebut-progres-penyelesaian-shm-transmigran-capai-67-persen",
+      "publishedAt": "2026-12-17T13:22:19.000Z",
+      "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "KPK dalami unit usaha Bakrieland Development terkait sawah dilindungi",
+      "title": "Suvenir IESF WEC 2026 diburu atlet dan ofisial",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5925242/kpk-dalami-unit-usaha-bakrieland-development-terkait-sawah-dilindungi",
-      "publishedAt": "2026-12-17T05:50:38.000Z",
+      "url": "https://www.antaranews.com/berita/5926241/suvenir-iesf-wec-2026-diburu-atlet-dan-ofisial",
+      "publishedAt": "2026-12-17T13:22:15.000Z",
+      "category": "Olahraga",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pakar usul keberhasilan perampasan aset diukur nilai bersih dipulihkan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5926226/pakar-usul-keberhasilan-perampasan-aset-diukur-nilai-bersih-dipulihkan",
+      "publishedAt": "2026-12-17T13:11:06.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Perumda Air Minum Bantul tambah 1.085 sambungan rumah pada 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5926220/perumda-air-minum-bantul-tambah-1085-sambungan-rumah-pada-2027",
+      "publishedAt": "2026-12-17T13:08:55.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
