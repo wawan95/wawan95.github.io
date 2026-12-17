@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-17T13:27:20.883Z",
+  "updatedAt": "2026-12-17T19:07:18.466Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
+    {
+      "title": "Diwarnai Mati Lampu, JDT Paksa Persib Imbang Tanpa Gol di Babak I",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261217194657-142-1440196/diwarnai-mati-lampu-jdt-paksa-persib-imbang-tanpa-gol-di-babak-i",
+      "publishedAt": "2026-12-17T13:33:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 81,
+      "coverageCount": 2
+    },
     {
       "title": "RUU Pemerintahan Aceh Disetujui, Tito Pastikan Dana Otsus Berlanjut",
       "source": "CNN Indonesia",
       "url": "https://www.cnnindonesia.com/nasional/20261217193833-25-1440193/ruu-pemerintahan-aceh-disetujui-tito-pastikan-dana-otsus-berlanjut",
       "publishedAt": "2026-12-17T13:12:15.000Z",
       "category": "Nasional",
-      "trendScore": 87,
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
@@ -18,7 +27,7 @@
       "url": "https://www.cnnindonesia.com/ekonomi/20261217192235-625-1440188/msci-naikkan-peringkat-esg-bank-mandiri-ke-aaa-tertinggi-di-indonesia",
       "publishedAt": "2026-12-17T12:47:16.000Z",
       "category": "Nasional",
-      "trendScore": 87,
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
@@ -27,61 +36,52 @@
       "url": "https://www.cnnindonesia.com/ekonomi/20261217192113-85-1440186/pertamina-bakal-pasok-397-ribu-barel-minyak-dari-aljazair-akhir-2026",
       "publishedAt": "2026-12-17T12:41:49.000Z",
       "category": "Teknologi",
-      "trendScore": 87,
+      "trendScore": 79,
       "coverageCount": 2
     },
     {
-      "title": "MKMK tolak laporan etik Hakim MK terkait sengketa Ijazah Gibran",
+      "title": "Pemerintah percepat penanganan irigasi pascagempa di Flores",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5926136/mkmk-tolak-laporan-etik-hakim-mk-terkait-sengketa-ijazah-gibran",
-      "publishedAt": "2026-12-17T12:28:55.000Z",
-      "category": "Teknologi",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Ketua Komisi II sebut anggota DPR berpeluang jadi 662 orang",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5926067/ketua-komisi-ii-sebut-anggota-dpr-berpeluang-jadi-662-orang",
-      "publishedAt": "2026-12-17T12:22:01.000Z",
+      "url": "https://www.antaranews.com/video/5926526/pemerintah-percepat-penanganan-irigasi-pascagempa-di-flores",
+      "publishedAt": "2026-12-17T18:26:56.000Z",
       "category": "Nasional",
-      "trendScore": 86,
-      "coverageCount": 2
-    },
-    {
-      "title": "Mentrans sebut progres penyelesaian SHM transmigran capai 67 persen",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5926244/mentrans-sebut-progres-penyelesaian-shm-transmigran-capai-67-persen",
-      "publishedAt": "2026-12-17T13:22:19.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Suvenir IESF WEC 2026 diburu atlet dan ofisial",
+      "title": "Dubes UAE optimis kerja sama ekonomi dengan RI meningkat",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5926241/suvenir-iesf-wec-2026-diburu-atlet-dan-ofisial",
-      "publishedAt": "2026-12-17T13:22:15.000Z",
-      "category": "Olahraga",
-      "trendScore": 75,
+      "url": "https://www.antaranews.com/berita/5926523/dubes-uae-optimis-kerja-sama-ekonomi-dengan-ri-meningkat",
+      "publishedAt": "2026-12-17T18:14:24.000Z",
+      "category": "Ekonomi",
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Pakar usul keberhasilan perampasan aset diukur nilai bersih dipulihkan",
+      "title": "Wamen Bima Arya serap aspirasi Apkasi terkait TKD",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5926226/pakar-usul-keberhasilan-perampasan-aset-diukur-nilai-bersih-dipulihkan",
-      "publishedAt": "2026-12-17T13:11:06.000Z",
+      "url": "https://www.antaranews.com/berita/5926517/wamen-bima-arya-serap-aspirasi-apkasi-terkait-tkd",
+      "publishedAt": "2026-12-17T17:41:48.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "Perumda Air Minum Bantul tambah 1.085 sambungan rumah pada 2027",
+      "title": "Pelatihan global perkuat standardisasi kepelatihan pencak silat",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5926220/perumda-air-minum-bantul-tambah-1085-sambungan-rumah-pada-2027",
-      "publishedAt": "2026-12-17T13:08:55.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
+      "url": "https://www.antaranews.com/berita/5926514/pelatihan-global-perkuat-standardisasi-kepelatihan-pencak-silat",
+      "publishedAt": "2026-12-17T17:33:22.000Z",
+      "category": "Internasional",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pemerintah latih 80 lebih pelatih asing demi pencak silat ke Olimpiade",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5926508/pemerintah-latih-80-lebih-pelatih-asing-demi-pencak-silat-ke-olimpiade",
+      "publishedAt": "2026-12-17T17:33:21.000Z",
+      "category": "Nasional",
+      "trendScore": 73,
       "coverageCount": 1
     }
   ]
