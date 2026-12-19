@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-19T12:30:40.157Z",
+  "updatedAt": "2026-12-19T18:34:18.732Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Transjakarta pastikan bus listrik aman melintas usai terendam genangan",
+      "title": "15 Jurnalis dan Fotografer Raih Penghargaan Lomba Karya Jurnalistik dan Fotografi ESDM 2026",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929085/transjakarta-pastikan-bus-listrik-aman-melintas-usai-terendam-genangan",
-      "publishedAt": "2026-12-19T12:13:12.000Z",
+      "url": "https://www.antaranews.com/berita/5929247/15-jurnalis-dan-fotografer-raih-penghargaan-lomba-karya-jurnalistik-dan-fotografi-esdm-2026",
+      "publishedAt": "2026-12-19T15:05:56.000Z",
       "category": "Teknologi",
-      "trendScore": 87,
+      "trendScore": 83,
       "coverageCount": 2
     },
     {
-      "title": "Jakarta Masuk 3 Besar Kota dengan Sewa Apartemen Termurah di Dunia",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/lifestyle/20261219062232-33-795578/jakarta-masuk-3-besar-kota-dengan-sewa-apartemen-termurah-di-dunia",
-      "publishedAt": "2026-12-19T08:10:00.000Z",
-      "category": "Internasional",
-      "trendScore": 82,
-      "coverageCount": 2
-    },
-    {
-      "title": "AS Mulai Bahas Rencana Operasi Militer di Kuba",
+      "title": "Jepang Minta Warganya Siaga Hadapi Perang, Ada Apa?",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261219122720-134-1440819/as-mulai-bahas-rencana-operasi-militer-di-kuba",
-      "publishedAt": "2026-12-19T05:40:21.000Z",
-      "category": "Teknologi",
-      "trendScore": 79,
-      "coverageCount": 2
-    },
-    {
-      "title": "Transjakarta pastikan tak ada korban akibat pohon timpa bus di Melawai",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929094/transjakarta-pastikan-tak-ada-korban-akibat-pohon-timpa-bus-di-melawai",
-      "publishedAt": "2026-12-19T12:22:10.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
+      "url": "https://www.cnnindonesia.com/internasional/20261219140403-113-1440864/jepang-minta-warganya-siaga-hadapi-perang-ada-apa",
+      "publishedAt": "2026-12-19T18:00:24.000Z",
+      "category": "Internasional",
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Khofifah sebut Kodam V/Brawijaya bantu perbaiki 35 ribu rumah di Jatim",
+      "title": "Perunggu timnas PUBG Mobile Indonesia hasil yang realistis",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929076/khofifah-sebut-kodam-v-brawijaya-bantu-perbaiki-35-ribu-rumah-di-jatim",
-      "publishedAt": "2026-12-19T12:10:10.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "SMBC Indonesia catat laba bersih tumbuh 35 persen pada September 2026",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929073/smbc-indonesia-catat-laba-bersih-tumbuh-35-persen-pada-september-2026",
-      "publishedAt": "2026-12-19T12:09:07.000Z",
+      "url": "https://www.antaranews.com/berita/5929328/perunggu-timnas-pubg-mobile-indonesia-hasil-yang-realistis",
+      "publishedAt": "2026-12-19T17:02:42.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "Pohon di Istana Tumbang, Timpa Pos dan Gerbang Sampai Roboh",
+      "title": "BMKG imbau pengguna jasa penyeberangan waspadai cuaca ekstrem",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5929316/bmkg-imbau-pengguna-jasa-penyeberangan-waspadai-cuaca-ekstrem",
+      "publishedAt": "2026-12-19T16:54:08.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Anggota DPR harap sidang ABH penganiaya siswi digelar terbuka",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5929319/anggota-dpr-harap-sidang-abh-penganiaya-siswi-digelar-terbuka",
+      "publishedAt": "2026-12-19T16:49:08.000Z",
+      "category": "Nasional",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "KAI pastikan telah tangani genangan yang muncul di beberapa stasiun",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5929313/kai-pastikan-telah-tangani-genangan-yang-muncul-di-beberapa-stasiun",
+      "publishedAt": "2026-12-19T16:45:04.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Hasil Liga Inggris: Haaland Brace, Man City Gulung Hull City 2-1",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261219184757-20-1440939/pohon-di-istana-tumbang-timpa-pos-dan-gerbang-sampai-roboh",
-      "publishedAt": "2026-12-19T12:08:38.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
+      "url": "https://www.cnnindonesia.com/olahraga/20261219234036-142-1440979/hasil-liga-inggris-haaland-brace-man-city-gulung-hull-city-2-1",
+      "publishedAt": "2026-12-19T17:00:55.000Z",
+      "category": "Olahraga",
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "Nobu Bank dukung Polri jalankan pengawasan cegah kejahatan digital",
+      "title": "Indonesia berpeluang juarai voli pantai SEA Games 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929067/nobu-bank-dukung-polri-jalankan-pengawasan-cegah-kejahatan-digital",
-      "publishedAt": "2026-12-19T12:05:18.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5929301/indonesia-berpeluang-juarai-voli-pantai-sea-games-2027",
+      "publishedAt": "2026-12-19T16:22:00.000Z",
+      "category": "Nasional",
+      "trendScore": 72,
       "coverageCount": 1
     },
     {
-      "title": "Yordania juara dunia eFootball IESF WEC 2026",
+      "title": "Calon bandara terbesar Vietnam diusulkan mulai beroperasi Oktober 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929046/yordania-juara-dunia-efootball-iesf-wec-2026",
-      "publishedAt": "2026-12-19T11:49:15.000Z",
-      "category": "Internasional",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5929295/calon-bandara-terbesar-vietnam-diusulkan-mulai-beroperasi-oktober-2027",
+      "publishedAt": "2026-12-19T16:19:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
