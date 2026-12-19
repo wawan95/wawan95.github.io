@@ -1,86 +1,86 @@
 {
-  "updatedAt": "2026-12-18T23:45:18.807Z",
+  "updatedAt": "2026-12-19T05:27:39.402Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Gempa Kekuatan M7,2 Guncang Hokkaido, Tsunami Sempat Ancam Jepang Lagi",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261219051143-4-795572/gempa-kekuatan-m72-guncang-hokkaido-tsunami-sempat-ancam-jepang-lagi",
-      "publishedAt": "2026-12-18T23:00:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 87,
+      "title": "Momen Prabowo Tiba di Indonesia usai Hadiri KTT G20 Miami",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261219103608-24-1440784/momen-prabowo-tiba-di-indonesia-usai-hadiri-ktt-g20-miami",
+      "publishedAt": "2026-12-19T04:10:32.000Z",
+      "category": "Nasional",
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Bahlil Pastikan Harga BBM Subsidi Tak Naik Sampai 31 Desember 2026",
+      "title": "AS Blacklist 47 Perusahaan, Megaspeed Indonesia Masuk Daftar",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218205331-85-1440696/bahlil-pastikan-harga-bbm-subsidi-tak-naik-sampai-31-desember-2026",
-      "publishedAt": "2026-12-18T14:23:32.000Z",
-      "category": "Teknologi",
-      "trendScore": 76,
+      "url": "https://www.cnnindonesia.com/internasional/20261219084316-134-1440737/as-blacklist-47-perusahaan-megaspeed-indonesia-masuk-daftar",
+      "publishedAt": "2026-12-19T03:25:05.000Z",
+      "category": "Nasional",
+      "trendScore": 85,
       "coverageCount": 2
     },
     {
-      "title": "Bahlil Beri Sinyal Positif soal Divestasi Saham Freeport ke Pemerintah",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261218195530-85-1440669/bahlil-beri-sinyal-positif-soal-divestasi-saham-freeport-ke-pemerintah",
-      "publishedAt": "2026-12-18T23:44:02.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Bareskrim: Grup WA Garda Melati di Kasus Makar Berisi 6 Anggota Polisi",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261218220443-12-1440711/bareskrim-grup-wa-garda-melati-di-kasus-makar-berisi-6-anggota-polisi",
-      "publishedAt": "2026-12-18T23:30:50.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Daftar Wilayah Indonesia Berpotensi Hujan Hari Ini",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/teknologi/20261218190614-641-1440652/bmkg-ungkap-17-daerah-berstatus-siaga-hujan-lebat-hari-ini",
-      "publishedAt": "2026-12-18T23:25:00.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Nathan tampil penuh, Willem II kian terbenam usai kalah dari Telstar",
+      "title": "Siswa Sekolah Rakyat Muncar Terseret Arus Sungai, Mensos Bentuk Tim Investigasi Dipimpin Wamensos",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5928383/nathan-tampil-penuh-willem-ii-kian-terbenam-usai-kalah-dari-telstar",
-      "publishedAt": "2026-12-18T23:04:00.000Z",
+      "url": "https://www.antaranews.com/berita/5928605/siswa-sekolah-rakyat-muncar-terseret-arus-sungai-mensos-bentuk-tim-investigasi-dipimpin-wamensos",
+      "publishedAt": "2026-12-19T05:24:22.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Temuan 30 spesies fauna baru di Indonesia",
+      "title": "Ekonom: Swasta harus jadi motor pertumbuhan ekonomi RI 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/infografik/5928374/temuan-30-spesies-fauna-baru-di-indonesia",
-      "publishedAt": "2026-12-18T23:00:00.000Z",
+      "url": "https://www.antaranews.com/berita/5928602/ekonom-swasta-harus-jadi-motor-pertumbuhan-ekonomi-ri-2027",
+      "publishedAt": "2026-12-19T05:20:58.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "KPPI menyelidiki perpanjangan kedua pengamanan impor karpet",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5928599/kppi-menyelidiki-perpanjangan-kedua-pengamanan-impor-karpet",
+      "publishedAt": "2026-12-19T05:19:36.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "PLN membidik investasi 188 miliar dolar AS kembangkan EBT-transmisi",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5928590/pln-membidik-investasi-188-miliar-dolar-as-kembangkan-ebt-transmisi",
+      "publishedAt": "2026-12-19T05:15:00.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Berkat diplomasi Indonesia, panjat tebing hingga voli pantai masuk SEA Games 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5928587/berkat-diplomasi-indonesia-panjat-tebing-hingga-voli-pantai-masuk-sea-games-2027",
+      "publishedAt": "2026-12-19T05:06:13.000Z",
       "category": "Nasional",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Kemarin ekonomi, IHSG menguat sampai CNG 3 kg didistribusikan 2027",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5928380/kemarin-ekonomi-ihsg-menguat-sampai-cng-3-kg-didistribusikan-2027",
-      "publishedAt": "2026-12-18T22:49:38.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Top 3 Sports: Malaysia Lewati Indonesia, Irwansyah Tolak Negeri Jiran",
+      "title": "Jakarta Masuk Daftar Kota dengan Kuliner Terbaik di Dunia",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261219054417-178-1440722/top-3-sports-malaysia-lewati-indonesia-irwansyah-tolak-negeri-jiran",
-      "publishedAt": "2026-12-18T23:05:00.000Z",
-      "category": "Nasional",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261215080458-262-1438906/jakarta-masuk-daftar-kota-dengan-kuliner-terbaik-di-dunia",
+      "publishedAt": "2026-12-19T05:25:20.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "AS dukung upaya PM Jepang \"tangkal agresi\"",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5928584/as-dukung-upaya-pm-jepang-tangkal-agresi",
+      "publishedAt": "2026-12-19T05:02:05.000Z",
+      "category": "Internasional",
       "trendScore": 74,
       "coverageCount": 1
     }
