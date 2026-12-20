@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-19T23:10:59.650Z",
+  "updatedAt": "2026-12-20T05:17:14.482Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Klasemen Liga Inggris: Man City Tekan Arsenal Jelang Lawan MU",
+      "title": "Wapres Amran Buka Suara soal Kenaikan Harga Tepung Tapioka",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261220105257-4-795727/wapres-amran-buka-suara-soal-kenaikan-harga-tepung-tapioka",
+      "publishedAt": "2026-12-20T04:00:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Mendagri Tito: Pemulihan Tanah Datar Jadi Rujukan bagi Daerah Lain",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261220055704-142-1440988/klasemen-liga-inggris-man-city-tekan-arsenal-jelang-lawan-mu",
-      "publishedAt": "2026-12-19T23:02:25.000Z",
-      "category": "Olahraga",
+      "url": "https://www.cnnindonesia.com/nasional/20261220095552-25-1441025/mendagri-tito-pemulihan-tanah-datar-jadi-rujukan-bagi-daerah-lain",
+      "publishedAt": "2026-12-20T03:04:41.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Ancaman keamanan siber meningkat, bank di Malaysia batasi transaksi",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5929448/ancaman-keamanan-siber-meningkat-bank-di-malaysia-batasi-transaksi",
+      "publishedAt": "2026-12-20T02:09:05.000Z",
+      "category": "Ekonomi",
+      "trendScore": 84,
+      "coverageCount": 2
+    },
+    {
+      "title": "Prabowo Minta Jajaran Waspadai Cuaca Ekstrem Jelang Libur Nataru",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261220065307-20-1440991/prabowo-minta-jajaran-waspadai-cuaca-ekstrem-jelang-libur-nataru",
+      "publishedAt": "2026-12-20T00:15:30.000Z",
+      "category": "Teknologi",
+      "trendScore": 81,
+      "coverageCount": 2
+    },
+    {
+      "title": "Menteri PU minta BPJT perbaiki kondisi Jalan Tol Pemalang-Pejagan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5929547/menteri-pu-minta-bpjt-perbaiki-kondisi-jalan-tol-pemalang-pejagan",
+      "publishedAt": "2026-12-20T05:09:42.000Z",
+      "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Manusia Tak Bisa Lagi Bersaing dengan AI, Ini Buktinya",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/teknologi/20261217180914-192-1440160/manusia-tak-bisa-lagi-bersaing-dengan-ai-ini-buktinya",
-      "publishedAt": "2026-12-19T23:00:07.000Z",
+      "title": "Laporan: FAA ingin perluas pemanfaatan AI atur lalu lintas udara di AS",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5929538/laporan-faa-ingin-perluas-pemanfaatan-ai-atur-lalu-lintas-udara-di-as",
+      "publishedAt": "2026-12-20T05:08:08.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Hasil Liga Spanyol: Raphinha Mempesona, Barcelona Hajar Sociedad",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261220045345-142-1440985/hasil-liga-spanyol-raphinha-mempesona-barcelona-hajar-sociedad",
-      "publishedAt": "2026-12-19T22:04:46.000Z",
-      "category": "Olahraga",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Hasil Liga Italia: Juventus Hancurkan Roma 3-0",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261220044557-142-1440984/hasil-liga-italia-juventus-hancurkan-roma-3-0",
-      "publishedAt": "2026-12-19T21:48:34.000Z",
-      "category": "Olahraga",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Hasil Liga Inggris: Gakpo Dua Gol, Liverpool Kalahkan Tottenham",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261220041103-142-1440983/hasil-liga-inggris-gakpo-dua-gol-liverpool-kalahkan-tottenham",
-      "publishedAt": "2026-12-19T21:21:57.000Z",
-      "category": "Olahraga",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Politik sepekan, Wapres Amran ke Papua hingga Prabowo kembali dari G20",
+      "title": "Perbaikan kerusakan di Papua Rp1,2 triliun ditarget rampung setahun",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929361/politik-sepekan-wapres-amran-ke-papua-hingga-prabowo-kembali-dari-g20",
-      "publishedAt": "2026-12-19T21:05:29.000Z",
-      "category": "Nasional",
-      "trendScore": 72,
+      "url": "https://www.antaranews.com/berita/5929535/perbaikan-kerusakan-di-papua-rp12-triliun-ditarget-rampung-setahun",
+      "publishedAt": "2026-12-20T05:06:33.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Hukum sepekan, Bandar narkoba MF hingga persidangan Silva",
+      "title": "Wapres Amran ajak seluruh elemen bangsa bersatu majukan Indonesia",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929358/hukum-sepekan-bandar-narkoba-mf-hingga-persidangan-silva",
-      "publishedAt": "2026-12-19T21:03:14.000Z",
+      "url": "https://www.antaranews.com/berita/5929529/wapres-amran-ajak-seluruh-elemen-bangsa-bersatu-majukan-indonesia",
+      "publishedAt": "2026-12-20T04:59:01.000Z",
       "category": "Nasional",
-      "trendScore": 72,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Restoran Jepang Larang Pengunjung dari 4 Negara Ini, Ada Apa?",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261219195018-262-1440948/restoran-jepang-larang-pengunjung-dari-4-negara-ini-ada-apa",
-      "publishedAt": "2026-12-19T20:30:30.000Z",
-      "category": "Internasional",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Hasil hari kelima IESF WEC 2026, Indonesia punya kans tambah dua emas",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929355/hasil-hari-kelima-iesf-wec-2026-indonesia-punya-kans-tambah-dua-emas",
-      "publishedAt": "2026-12-19T19:55:19.000Z",
-      "category": "Nasional",
-      "trendScore": 71,
+      "title": "Mantan Wapres Buka Suara Usai Dimakzulkan dan Tak Bisa Maju Nyapres",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261220114123-4-795729/mantan-wapres-buka-suara-usai-dimakzulkan-dan-tak-bisa-maju-nyapres",
+      "publishedAt": "2026-12-20T05:00:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
