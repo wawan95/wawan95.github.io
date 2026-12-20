@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-20T18:35:30.361Z",
+  "updatedAt": "2026-12-20T23:41:21.507Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Persija perpanjang kontrak Arlyansyah Abdulmanan sampai 2028",
+      "title": "Hasil Liga Spanyol: Real Madrid Hajar Deportivo 3-0, Mbappe 2 Gol",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261221045757-142-1441193/hasil-liga-spanyol-real-madrid-hajar-deportivo-3-0-mbappe-2-gol",
+      "publishedAt": "2026-12-20T22:01:57.000Z",
+      "category": "Olahraga",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Menhub sebut keberangkatan angkutan umum capai 1,2 juta di H-6 Nataru",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930084/persija-perpanjang-kontrak-arlyansyah-abdulmanan-sampai-2028",
-      "publishedAt": "2026-12-20T18:30:59.000Z",
+      "url": "https://www.antaranews.com/berita/5930114/menhub-sebut-keberangkatan-angkutan-umum-capai-12-juta-di-h-6-nataru",
+      "publishedAt": "2026-12-20T23:29:28.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Gol Llorente dan Hancko menangkan Atletico Madrid 2-0 atas Celta Vigo",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930066/gol-llorente-dan-hancko-menangkan-atletico-madrid-2-0-atas-celta-vigo",
-      "publishedAt": "2026-12-20T17:58:59.000Z",
-      "category": "Olahraga",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Bunga bangkai tumbuh dan mekar di permukiman warga Kota Serang",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930063/bunga-bangkai-tumbuh-dan-mekar-di-permukiman-warga-kota-serang",
-      "publishedAt": "2026-12-20T17:53:30.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Panda kembar Huan Lili dan Yuan Dudu kembali ke China",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930051/panda-kembar-huan-lili-dan-yuan-dudu-kembali-ke-china",
-      "publishedAt": "2026-12-20T17:24:58.000Z",
-      "category": "Internasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Daftar 10 Kota Paling Menarik di Dunia 2026, Ada 5 dari Asia",
+      "title": "Daftar Daerah Indonesia Berpotensi Hujan Hari Ini",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261216192123-269-1439707/daftar-10-kota-paling-menarik-di-dunia-2026-ada-5-dari-asia",
-      "publishedAt": "2026-12-20T18:00:32.000Z",
-      "category": "Internasional",
+      "url": "https://www.cnnindonesia.com/teknologi/20261221061456-641-1441199/peringatan-bmkg-17-daerah-berstatus-siaga-hujan-sangat-lebat-hari-ini",
+      "publishedAt": "2026-12-20T23:35:00.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Awan Gelap Ekonomi Iran, Harga Kebutuhan Pokok Meledak-Krisis Energi",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261220210908-7-795788/awan-gelap-ekonomi-iran-harga-kebutuhan-pokok-meledak-krisis-energi",
+      "publishedAt": "2026-12-20T23:30:30.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "FTSE Russell dan SdanP DJI Depak Saham HSC RI, Berlaku Mulai Hari Ini!",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/market/20261220222040-17-795798/ftse-russell-dan-sp-dji-depak-saham-hsc-ri-berlaku-mulai-hari-ini",
+      "publishedAt": "2026-12-20T23:20:34.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Tarian hiu paus penarik wisatawan ke ujung Kutai Timur",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5930102/tarian-hiu-paus-penarik-wisatawan-ke-ujung-kutai-timur",
+      "publishedAt": "2026-12-20T22:33:22.000Z",
+      "category": "Teknologi",
       "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Perahu karam di Bulungan, dua orang meninggal dunia dan empat hilang",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930048/perahu-karam-di-bulungan-dua-orang-meninggal-dunia-dan-empat-hilang",
-      "publishedAt": "2026-12-20T17:22:00.000Z",
-      "category": "Internasional",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "China umumkan sasaran pengembangan industri penerapan teknologi nuklir",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930045/china-umumkan-sasaran-pengembangan-industri-penerapan-teknologi-nuklir",
-      "publishedAt": "2026-12-20T17:21:05.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "ASICS jaring talenta muda sepak bola, bisa unjuk diri di Jepang",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5930036/asics-jaring-talenta-muda-sepak-bola-bisa-unjuk-diri-di-jepang",
-      "publishedAt": "2026-12-20T16:56:37.000Z",
-      "category": "Internasional",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pelatih Arema FC Mundur usai Kalah Telak dari Persib",
+      "title": "RI Kalah Sengketa Gegara Telur Penyu sampai Demo Besar di Israel",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261220234414-142-1441185/pelatih-arema-fc-mundur-usai-kalah-telak-dari-persib",
-      "publishedAt": "2026-12-20T16:52:17.000Z",
+      "url": "https://www.cnnindonesia.com/internasional/20261221055447-106-1441195/ri-kalah-sengketa-gegara-telur-penyu-sampai-demo-besar-di-israel",
+      "publishedAt": "2026-12-20T23:05:50.000Z",
       "category": "Teknologi",
-      "trendScore": 73,
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Lawan PSM, Isenmulang Berambisi Perbaiki Posisi Klasemen Super League",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261221001400-142-1441188/lawan-psm-isenmulang-berambisi-perbaiki-posisi-klasemen-super-league",
+      "publishedAt": "2026-12-20T22:50:12.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Sutradara Buka Suara Usai Avengers: Doomsday Tuai Ulasan Kurang Sedap",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/hiburan/20261220212251-220-1441174/sutradara-buka-suara-usai-avengers-doomsday-tuai-ulasan-kurang-sedap",
+      "publishedAt": "2026-12-20T22:30:08.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
