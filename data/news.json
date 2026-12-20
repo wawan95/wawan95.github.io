@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-20T12:36:54.929Z",
+  "updatedAt": "2026-12-20T18:35:30.361Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "BNN tetapkan dua tersangka baru pada kasus TPPU terkait pesohor AF",
+      "title": "Persija perpanjang kontrak Arlyansyah Abdulmanan sampai 2028",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929811/bnn-tetapkan-dua-tersangka-baru-pada-kasus-tppu-terkait-pesohor-af",
-      "publishedAt": "2026-12-20T11:43:14.000Z",
+      "url": "https://www.antaranews.com/berita/5930084/persija-perpanjang-kontrak-arlyansyah-abdulmanan-sampai-2028",
+      "publishedAt": "2026-12-20T18:30:59.000Z",
       "category": "Teknologi",
-      "trendScore": 86,
-      "coverageCount": 2
+      "trendScore": 75,
+      "coverageCount": 1
     },
     {
-      "title": "Kejagung tetapkan adik Gubernur Kaltim tersangka korupsi alkes",
+      "title": "Gol Llorente dan Hancko menangkan Atletico Madrid 2-0 atas Celta Vigo",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5929745/kejagung-tetapkan-adik-gubernur-kaltim-tersangka-korupsi-alkes",
-      "publishedAt": "2026-12-20T11:40:17.000Z",
-      "category": "Umum",
-      "trendScore": 84,
-      "coverageCount": 3
+      "url": "https://www.antaranews.com/berita/5930066/gol-llorente-dan-hancko-menangkan-atletico-madrid-2-0-atas-celta-vigo",
+      "publishedAt": "2026-12-20T17:58:59.000Z",
+      "category": "Olahraga",
+      "trendScore": 74,
+      "coverageCount": 1
     },
     {
-      "title": "Wapres Amran Buka Suara soal Kenaikan Harga Tepung Tapioka",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261220105257-4-795727/wapres-amran-buka-suara-soal-kenaikan-harga-tepung-tapioka",
-      "publishedAt": "2026-12-20T04:00:00.000Z",
+      "title": "Bunga bangkai tumbuh dan mekar di permukiman warga Kota Serang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5930063/bunga-bangkai-tumbuh-dan-mekar-di-permukiman-warga-kota-serang",
+      "publishedAt": "2026-12-20T17:53:30.000Z",
       "category": "Teknologi",
-      "trendScore": 77,
-      "coverageCount": 2
+      "trendScore": 74,
+      "coverageCount": 1
     },
     {
-      "title": "Mendagri Tito: Pemulihan Tanah Datar Jadi Rujukan bagi Daerah Lain",
+      "title": "Panda kembar Huan Lili dan Yuan Dudu kembali ke China",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5930051/panda-kembar-huan-lili-dan-yuan-dudu-kembali-ke-china",
+      "publishedAt": "2026-12-20T17:24:58.000Z",
+      "category": "Internasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Daftar 10 Kota Paling Menarik di Dunia 2026, Ada 5 dari Asia",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261220095552-25-1441025/mendagri-tito-pemulihan-tanah-datar-jadi-rujukan-bagi-daerah-lain",
-      "publishedAt": "2026-12-20T03:04:41.000Z",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261216192123-269-1439707/daftar-10-kota-paling-menarik-di-dunia-2026-ada-5-dari-asia",
+      "publishedAt": "2026-12-20T18:00:32.000Z",
+      "category": "Internasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Perahu karam di Bulungan, dua orang meninggal dunia dan empat hilang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5930048/perahu-karam-di-bulungan-dua-orang-meninggal-dunia-dan-empat-hilang",
+      "publishedAt": "2026-12-20T17:22:00.000Z",
+      "category": "Internasional",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "China umumkan sasaran pengembangan industri penerapan teknologi nuklir",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5930045/china-umumkan-sasaran-pengembangan-industri-penerapan-teknologi-nuklir",
+      "publishedAt": "2026-12-20T17:21:05.000Z",
       "category": "Teknologi",
-      "trendScore": 76,
-      "coverageCount": 2
-    },
-    {
-      "title": "Mangrove menghijau, harapan ekonomi pesisir kembali tumbuh",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929853/mangrove-menghijau-harapan-ekonomi-pesisir-kembali-tumbuh",
-      "publishedAt": "2026-12-20T12:30:29.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "444 ribu warga di Jakarta sudah didaftarkan perlinsos digital",
+      "title": "ASICS jaring talenta muda sepak bola, bisa unjuk diri di Jepang",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929847/444-ribu-warga-di-jakarta-sudah-didaftarkan-perlinsos-digital",
-      "publishedAt": "2026-12-20T12:26:50.000Z",
+      "url": "https://www.antaranews.com/video/5930036/asics-jaring-talenta-muda-sepak-bola-bisa-unjuk-diri-di-jepang",
+      "publishedAt": "2026-12-20T16:56:37.000Z",
+      "category": "Internasional",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pelatih Arema FC Mundur usai Kalah Telak dari Persib",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261220234414-142-1441185/pelatih-arema-fc-mundur-usai-kalah-telak-dari-persib",
+      "publishedAt": "2026-12-20T16:52:17.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Tekuk Myanmar 3-1, Indonesia sapu bersih gelar juara dunia MLBB",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929841/tekuk-myanmar-3-1-indonesia-sapu-bersih-gelar-juara-dunia-mlbb",
-      "publishedAt": "2026-12-20T12:20:15.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Menteri PU: Jembatan Gedih fungsional selama Natal-Tahun Baru",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929838/menteri-pu-jembatan-gedih-fungsional-selama-natal-tahun-baru",
-      "publishedAt": "2026-12-20T12:20:06.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "\"Green Pramuka Square\" rayakan satu dekade dengan konser Raisa",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929835/green-pramuka-square-rayakan-satu-dekade-dengan-konser-raisa",
-      "publishedAt": "2026-12-20T12:15:47.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     }
   ]
