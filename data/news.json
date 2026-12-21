@@ -1,86 +1,86 @@
 {
-  "updatedAt": "2026-12-19T12:30:40.157Z",
+  "updatedAt": "2026-12-21T15:46:16.151Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Transjakarta pastikan bus listrik aman melintas usai terendam genangan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929085/transjakarta-pastikan-bus-listrik-aman-melintas-usai-terendam-genangan",
-      "publishedAt": "2026-12-19T12:13:12.000Z",
-      "category": "Teknologi",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Jakarta Masuk 3 Besar Kota dengan Sewa Apartemen Termurah di Dunia",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/lifestyle/20261219062232-33-795578/jakarta-masuk-3-besar-kota-dengan-sewa-apartemen-termurah-di-dunia",
-      "publishedAt": "2026-12-19T08:10:00.000Z",
-      "category": "Internasional",
-      "trendScore": 82,
-      "coverageCount": 2
-    },
-    {
-      "title": "AS Mulai Bahas Rencana Operasi Militer di Kuba",
+      "title": "Front Persaudaraan Islam Ungkap Alasan Akhirnya Daftar sebagai Ormas",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261219122720-134-1440819/as-mulai-bahas-rencana-operasi-militer-di-kuba",
-      "publishedAt": "2026-12-19T05:40:21.000Z",
+      "url": "https://www.cnnindonesia.com/nasional/20261221185208-20-1441546/front-persaudaraan-islam-ungkap-alasan-akhirnya-daftar-sebagai-ormas",
+      "publishedAt": "2026-12-21T12:52:30.000Z",
       "category": "Teknologi",
-      "trendScore": 79,
+      "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Transjakarta pastikan tak ada korban akibat pohon timpa bus di Melawai",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929094/transjakarta-pastikan-tak-ada-korban-akibat-pohon-timpa-bus-di-melawai",
-      "publishedAt": "2026-12-19T12:22:10.000Z",
+      "title": "Google, Gmail, dan Gemini Down Senin Sore, Pengguna Komplain di Medsos",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/tech/20261221173829-37-796127/google-gmail-dan-gemini-down-senin-sore-pengguna-komplain-di-medsos",
+      "publishedAt": "2026-12-21T10:41:04.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
+      "trendScore": 81,
+      "coverageCount": 2
     },
     {
-      "title": "Khofifah sebut Kodam V/Brawijaya bantu perbaiki 35 ribu rumah di Jatim",
+      "title": "Sidang eks Jampidsus: 3 polisi mengaku tak tahu kepemilikan emas 74 kg",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929076/khofifah-sebut-kodam-v-brawijaya-bantu-perbaiki-35-ribu-rumah-di-jatim",
-      "publishedAt": "2026-12-19T12:10:10.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "SMBC Indonesia catat laba bersih tumbuh 35 persen pada September 2026",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929073/smbc-indonesia-catat-laba-bersih-tumbuh-35-persen-pada-september-2026",
-      "publishedAt": "2026-12-19T12:09:07.000Z",
+      "url": "https://www.antaranews.com/berita/5931803/sidang-eks-jampidsus-3-polisi-mengaku-tak-tahu-kepemilikan-emas-74-kg",
+      "publishedAt": "2026-12-21T15:42:01.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Pohon di Istana Tumbang, Timpa Pos dan Gerbang Sampai Roboh",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261219184757-20-1440939/pohon-di-istana-tumbang-timpa-pos-dan-gerbang-sampai-roboh",
-      "publishedAt": "2026-12-19T12:08:38.000Z",
+      "title": "DKPP berhentikan Ketua dan Anggota KPU RI terkait pencalonan Gibran",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5931782/dkpp-berhentikan-ketua-dan-anggota-kpu-ri-terkait-pencalonan-gibran",
+      "publishedAt": "2026-12-21T15:36:47.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Nobu Bank dukung Polri jalankan pengawasan cegah kejahatan digital",
+      "title": "Petambak udang Jatim minta hentikan impor udang lewat aksi demo",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929067/nobu-bank-dukung-polri-jalankan-pengawasan-cegah-kejahatan-digital",
-      "publishedAt": "2026-12-19T12:05:18.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5931794/petambak-udang-jatim-minta-hentikan-impor-udang-lewat-aksi-demo",
+      "publishedAt": "2026-12-21T15:34:32.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Yordania juara dunia eFootball IESF WEC 2026",
+      "title": "Utusan Dewan Perdamaian dorong peluang pelucutan senjata di Gaza",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5929046/yordania-juara-dunia-efootball-iesf-wec-2026",
-      "publishedAt": "2026-12-19T11:49:15.000Z",
-      "category": "Internasional",
+      "url": "https://www.antaranews.com/berita/5931785/utusan-dewan-perdamaian-dorong-peluang-pelucutan-senjata-di-gaza",
+      "publishedAt": "2026-12-21T15:31:53.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Barantin usulkan kedeputian khusus penegakan hukum",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5931779/barantin-usulkan-kedeputian-khusus-penegakan-hukum",
+      "publishedAt": "2026-12-21T15:22:29.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "China yakin Anwar Ibrahim mampu atasi gejolak politik Malaysia",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5931776/china-yakin-anwar-ibrahim-mampu-atasi-gejolak-politik-malaysia",
+      "publishedAt": "2026-12-21T15:22:18.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Indonesia bawa kepentingan negara berkembang dalam forum AI di China",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5931773/indonesia-bawa-kepentingan-negara-berkembang-dalam-forum-ai-di-china",
+      "publishedAt": "2026-12-21T15:17:25.000Z",
+      "category": "Nasional",
       "trendScore": 74,
       "coverageCount": 1
     }
