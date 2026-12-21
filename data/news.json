@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-21T05:53:59.942Z",
+  "updatedAt": "2026-12-21T15:46:16.151Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "131 Tahun BRI, Peran Mantri Jadi Kunci UMKM Tumbuh dan Naik Kelas",
+      "title": "Front Persaudaraan Islam Ungkap Alasan Akhirnya Daftar sebagai Ormas",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261221120929-625-1441312/131-tahun-bri-peran-mantri-jadi-kunci-umkm-tumbuh-dan-naik-kelas",
-      "publishedAt": "2026-12-21T05:30:20.000Z",
+      "url": "https://www.cnnindonesia.com/nasional/20261221185208-20-1441546/front-persaudaraan-islam-ungkap-alasan-akhirnya-daftar-sebagai-ormas",
+      "publishedAt": "2026-12-21T12:52:30.000Z",
       "category": "Teknologi",
-      "trendScore": 87,
+      "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Iran Tetapkan Libur bagi Kantor Pemerintah dan Sekolah demi BBM",
+      "title": "Google, Gmail, dan Gemini Down Senin Sore, Pengguna Komplain di Medsos",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261221095737-8-795884/iran-tetapkan-libur-bagi-kantor-pemerintah-dan-sekolah-demi-bbm",
-      "publishedAt": "2026-12-21T05:13:40.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
+      "url": "https://www.cnbcindonesia.com/tech/20261221173829-37-796127/google-gmail-dan-gemini-down-senin-sore-pengguna-komplain-di-medsos",
+      "publishedAt": "2026-12-21T10:41:04.000Z",
+      "category": "Teknologi",
+      "trendScore": 81,
       "coverageCount": 2
     },
     {
-      "title": "BNI Jadi Bank Pertama Integrasikan Auto Collection SNAP dengan Pelindo",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261221104443-625-1441263/bni-jadi-bank-pertama-integrasikan-auto-collection-snap-dengan-pelindo",
-      "publishedAt": "2026-12-21T04:01:28.000Z",
-      "category": "Ekonomi",
-      "trendScore": 85,
-      "coverageCount": 2
-    },
-    {
-      "title": "Rupiah Dibuka Melemah ke Rp18.428 per Dolar AS Pagi Ini",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261221091836-78-1441235/rupiah-dibuka-melemah-ke-rp18428-per-dolar-as-pagi-ini",
-      "publishedAt": "2026-12-21T02:26:29.000Z",
-      "category": "Ekonomi",
-      "trendScore": 83,
-      "coverageCount": 2
-    },
-    {
-      "title": "Polri jamin kebebasan penyampaian pendapat lewat pengamanan humanis",
+      "title": "Sidang eks Jampidsus: 3 polisi mengaku tak tahu kepemilikan emas 74 kg",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930447/polri-jamin-kebebasan-penyampaian-pendapat-lewat-pengamanan-humanis",
-      "publishedAt": "2026-12-21T05:50:23.000Z",
+      "url": "https://www.antaranews.com/berita/5931803/sidang-eks-jampidsus-3-polisi-mengaku-tak-tahu-kepemilikan-emas-74-kg",
+      "publishedAt": "2026-12-21T15:42:01.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "DKPP berhentikan Ketua dan Anggota KPU RI terkait pencalonan Gibran",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5931782/dkpp-berhentikan-ketua-dan-anggota-kpu-ri-terkait-pencalonan-gibran",
+      "publishedAt": "2026-12-21T15:36:47.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Gejolak politik Malaysia, Partai UMNO ancam cabut dukungan",
+      "title": "Petambak udang Jatim minta hentikan impor udang lewat aksi demo",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930444/gejolak-politik-malaysia-partai-umno-ancam-cabut-dukungan",
-      "publishedAt": "2026-12-21T05:47:09.000Z",
+      "url": "https://www.antaranews.com/berita/5931794/petambak-udang-jatim-minta-hentikan-impor-udang-lewat-aksi-demo",
+      "publishedAt": "2026-12-21T15:34:32.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Utusan Dewan Perdamaian dorong peluang pelucutan senjata di Gaza",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5931785/utusan-dewan-perdamaian-dorong-peluang-pelucutan-senjata-di-gaza",
+      "publishedAt": "2026-12-21T15:31:53.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Barantin usulkan kedeputian khusus penegakan hukum",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5931779/barantin-usulkan-kedeputian-khusus-penegakan-hukum",
+      "publishedAt": "2026-12-21T15:22:29.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Pemerintah akan bangun industri sagu di Papua",
+      "title": "China yakin Anwar Ibrahim mampu atasi gejolak politik Malaysia",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930432/pemerintah-akan-bangun-industri-sagu-di-papua",
-      "publishedAt": "2026-12-21T05:44:45.000Z",
+      "url": "https://www.antaranews.com/berita/5931776/china-yakin-anwar-ibrahim-mampu-atasi-gejolak-politik-malaysia",
+      "publishedAt": "2026-12-21T15:22:18.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Hoaks! Video Bahlil menangis karena dipecat dan dicampakkan Presiden Prabowo dari jabatan Menteri",
+      "title": "Indonesia bawa kepentingan negara berkembang dalam forum AI di China",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5930429/hoaks-video-bahlil-menangis-karena-dipecat-dan-dicampakkan-presiden-prabowo-dari-jabatan-menteri",
-      "publishedAt": "2026-12-21T05:42:21.000Z",
+      "url": "https://www.antaranews.com/berita/5931773/indonesia-bawa-kepentingan-negara-berkembang-dalam-forum-ai-di-china",
+      "publishedAt": "2026-12-21T15:17:25.000Z",
       "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "GAC Indonesia mulai distribusi AION i60 ke konsumen",
-      "source": "ANTARA",
-      "url": "https://otomotif.antaranews.com/berita/5930426/gac-indonesia-mulai-distribusi-aion-i60-ke-konsumen",
-      "publishedAt": "2026-12-21T05:42:15.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
