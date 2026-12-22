@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-22T15:57:35.004Z",
+  "updatedAt": "2026-12-22T21:33:54.829Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
+    {
+      "title": "PLN Berhasil Pulihkan Pasokan Listrik Usai Gardu Sentul Terbakar",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261222230543-20-1442066/pln-berhasil-pulihkan-pasokan-listrik-usai-gardu-sentul-terbakar",
+      "publishedAt": "2026-12-22T16:11:44.000Z",
+      "category": "Teknologi",
+      "trendScore": 81,
+      "coverageCount": 2
+    },
     {
       "title": "Mantap! 45 Jembatan Nasional Terdampak Bencana di Sumatra Telah Pulih",
       "source": "CNBC Indonesia",
       "url": "https://www.cnbcindonesia.com/news/20261222210810-4-796542/mantap-45-jembatan-nasional-terdampak-bencana-di-sumatra-telah-pulih",
       "publishedAt": "2026-12-22T14:13:09.000Z",
       "category": "Nasional",
-      "trendScore": 85,
+      "trendScore": 78,
       "coverageCount": 2
     },
     {
@@ -18,26 +27,35 @@
       "url": "https://www.cnbcindonesia.com/news/20261222195331-4-796502/satu-abad-panas-bumi-indonesia-pertamina-perkuat-energi-bersih-dunia",
       "publishedAt": "2026-12-22T13:05:05.000Z",
       "category": "Nasional",
-      "trendScore": 84,
+      "trendScore": 77,
       "coverageCount": 2
     },
     {
-      "title": "Yaqut Banding Usai Divonis 6 Tahun Penjara Kasus Korupsi Haji",
+      "title": "Pemerintah Perketat Pengawasan 202 Kawasan Wisata Alam di Libur Nataru",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261222155546-12-1441901/yaqut-banding-usai-divonis-6-tahun-penjara-kasus-korupsi-haji",
-      "publishedAt": "2026-12-22T11:11:40.000Z",
-      "category": "Teknologi",
-      "trendScore": 82,
-      "coverageCount": 2
-    },
-    {
-      "title": "VIDEO: Presiden Prabowo: Saya Mau Disogok US$ 1 Miliar",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261222181016-400-1441976/video-presiden-prabowo-saya-mau-disogok-us-1-miliar",
-      "publishedAt": "2026-12-22T11:15:20.000Z",
+      "url": "https://www.cnnindonesia.com/nasional/20261222203916-20-1442046/pemerintah-perketat-pengawasan-202-kawasan-wisata-alam-di-libur-nataru",
+      "publishedAt": "2026-12-22T21:20:28.000Z",
       "category": "Nasional",
-      "trendScore": 82,
-      "coverageCount": 2
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Perbaiki sistem pendataan, Mensos tegaskan bansos tidak boleh dipotong",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5933675/perbaiki-sistem-pendataan-mensos-tegaskan-bansos-tidak-boleh-dipotong",
+      "publishedAt": "2026-12-22T21:06:48.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Barantin Buka Akses Ekspor Durian Segar RI ke China",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261221210322-92-1441597/barantin-buka-akses-ekspor-durian-segar-ri-ke-china",
+      "publishedAt": "2026-12-22T20:45:13.000Z",
+      "category": "Ekonomi",
+      "trendScore": 74,
+      "coverageCount": 1
     },
     {
       "title": "Prabowo Puji Pidato Jaksa Agung, Diberi Nilai 7",
@@ -45,43 +63,25 @@
       "url": "https://www.cnbcindonesia.com/news/20261222170632-4-796439/prabowo-puji-pidato-jaksa-agung-diberi-nilai-7",
       "publishedAt": "2026-12-22T11:00:32.000Z",
       "category": "Teknologi",
-      "trendScore": 81,
+      "trendScore": 74,
       "coverageCount": 2
     },
     {
-      "title": "Slank siapkan album ke-27, mulai rekaman saat Ramadan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5933549/slank-siapkan-album-ke-27-mulai-rekaman-saat-ramadan",
-      "publishedAt": "2026-12-22T15:52:18.000Z",
+      "title": "Lika-liku Persita: Medioker Separuh Dasawarsa, Kini Pesaing Juara",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261222163640-142-1441939/lika-liku-persita-medioker-separuh-dasawarsa-kini-pesaing-juara",
+      "publishedAt": "2026-12-22T20:00:30.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "Fadli Zon siapkan tiga strategi tingkatkan indeks budaya nasional",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5933540/fadli-zon-siapkan-tiga-strategi-tingkatkan-indeks-budaya-nasional",
-      "publishedAt": "2026-12-22T15:47:59.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kemenkum jadikan Dieng kawasan \"GI Tourism\" pertama Indonesia",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5933486/kemenkum-jadikan-dieng-kawasan-gi-tourism-pertama-indonesia",
-      "publishedAt": "2026-12-22T15:45:27.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kemenekraf manfaatkan momentum konser BTS sebagai diplomasi ekonomi",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5933534/kemenekraf-manfaatkan-momentum-konser-bts-sebagai-diplomasi-ekonomi",
-      "publishedAt": "2026-12-22T15:42:31.000Z",
+      "title": "FOTO: Banjir Sampai Istana Paraguay, Jalur ke Argentina Ditutup",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261222140220-136-1441832/foto-banjir-sampai-istana-paraguay-jalur-ke-argentina-ditutup",
+      "publishedAt": "2026-12-22T19:30:03.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
