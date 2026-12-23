@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-22T21:33:54.829Z",
+  "updatedAt": "2026-12-23T02:34:53.222Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "PLN Berhasil Pulihkan Pasokan Listrik Usai Gardu Sentul Terbakar",
+      "title": "Rupiah pada Rabu pagi menguat jadi Rp18.438 per dolar AS",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5933807/rupiah-pada-rabu-pagi-menguat-jadi-rp18438-per-dolar-as",
+      "publishedAt": "2026-12-23T02:11:06.000Z",
+      "category": "Ekonomi",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Trump Umumkan Tarif Impor Batu Bara 100 Persen, Berlaku Januari 2027",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261222230543-20-1442066/pln-berhasil-pulihkan-pasokan-listrik-usai-gardu-sentul-terbakar",
-      "publishedAt": "2026-12-22T16:11:44.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223082614-85-1442100/trump-umumkan-tarif-impor-batu-bara-100-persen-berlaku-januari-2027",
+      "publishedAt": "2026-12-23T02:04:36.000Z",
+      "category": "Ekonomi",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Tumbangkan Inter Milan, Lazio juarai Piala Super Italia 2026",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5933711/tumbangkan-inter-milan-lazio-juarai-piala-super-italia-2026",
+      "publishedAt": "2026-12-22T23:22:07.000Z",
       "category": "Teknologi",
-      "trendScore": 81,
+      "trendScore": 83,
       "coverageCount": 2
     },
     {
-      "title": "Mantap! 45 Jembatan Nasional Terdampak Bencana di Sumatra Telah Pulih",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261222210810-4-796542/mantap-45-jembatan-nasional-terdampak-bencana-di-sumatra-telah-pulih",
-      "publishedAt": "2026-12-22T14:13:09.000Z",
-      "category": "Nasional",
-      "trendScore": 78,
-      "coverageCount": 2
+      "title": "Bos mobil China: Pabrikan Jepang dan Eropa terancam tertinggal",
+      "source": "ANTARA",
+      "url": "https://otomotif.antaranews.com/berita/5933816/bos-mobil-china-pabrikan-jepang-dan-eropa-terancam-tertinggal",
+      "publishedAt": "2026-12-23T02:27:04.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
+      "coverageCount": 1
     },
     {
-      "title": "Satu Abad Panas Bumi Indonesia, Pertamina Perkuat Energi Bersih Dunia",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261222195331-4-796502/satu-abad-panas-bumi-indonesia-pertamina-perkuat-energi-bersih-dunia",
-      "publishedAt": "2026-12-22T13:05:05.000Z",
-      "category": "Nasional",
-      "trendScore": 77,
-      "coverageCount": 2
-    },
-    {
-      "title": "Pemerintah Perketat Pengawasan 202 Kawasan Wisata Alam di Libur Nataru",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261222203916-20-1442046/pemerintah-perketat-pengawasan-202-kawasan-wisata-alam-di-libur-nataru",
-      "publishedAt": "2026-12-22T21:20:28.000Z",
+      "title": "Komisi XI DPR: Pemerintah berkomitmen pertahankan subsidi energi",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5933810/komisi-xi-dpr-pemerintah-berkomitmen-pertahankan-subsidi-energi",
+      "publishedAt": "2026-12-23T02:15:08.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Perbaiki sistem pendataan, Mensos tegaskan bansos tidak boleh dipotong",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5933675/perbaiki-sistem-pendataan-mensos-tegaskan-bansos-tidak-boleh-dipotong",
-      "publishedAt": "2026-12-22T21:06:48.000Z",
+      "title": "Reaksi Pelatih Inter usai Gagal Juara Piala Super Italia",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261223092503-142-1442114/reaksi-pelatih-inter-usai-gagal-juara-piala-super-italia",
+      "publishedAt": "2026-12-23T02:28:08.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Barantin Buka Akses Ekspor Durian Segar RI ke China",
+      "title": "Rupiah Dibuka Perkasa ke Rp18.440 per Dolar AS Jelang Libur Nataru",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261221210322-92-1441597/barantin-buka-akses-ekspor-durian-segar-ri-ke-china",
-      "publishedAt": "2026-12-22T20:45:13.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223091555-78-1442110/rupiah-dibuka-perkasa-ke-rp18440-per-dolar-as-jelang-libur-nataru",
+      "publishedAt": "2026-12-23T02:21:07.000Z",
       "category": "Ekonomi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Prabowo Puji Pidato Jaksa Agung, Diberi Nilai 7",
+      "title": "Fakta-fakta Gonjang-ganjing Politik Malaysia",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261223085327-106-1442105/fakta-fakta-gonjang-ganjing-politik-malaysia",
+      "publishedAt": "2026-12-23T02:20:05.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pemerintah Incar Rp224 Triliun dari Cukai Rokok di 2027",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261222170632-4-796439/prabowo-puji-pidato-jaksa-agung-diberi-nilai-7",
-      "publishedAt": "2026-12-22T11:00:32.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 2
-    },
-    {
-      "title": "Lika-liku Persita: Medioker Separuh Dasawarsa, Kini Pesaing Juara",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261222163640-142-1441939/lika-liku-persita-medioker-separuh-dasawarsa-kini-pesaing-juara",
-      "publishedAt": "2026-12-22T20:00:30.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "FOTO: Banjir Sampai Istana Paraguay, Jalur ke Argentina Ditutup",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261222140220-136-1441832/foto-banjir-sampai-istana-paraguay-jalur-ke-argentina-ditutup",
-      "publishedAt": "2026-12-22T19:30:03.000Z",
-      "category": "Teknologi",
-      "trendScore": 72,
+      "url": "https://www.cnbcindonesia.com/news/20261223085151-4-796602/pemerintah-incar-rp224-triliun-dari-cukai-rokok-di-2027",
+      "publishedAt": "2026-12-23T02:30:35.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
