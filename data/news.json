@@ -1,86 +1,86 @@
 {
-  "updatedAt": "2026-12-23T02:34:53.222Z",
+  "updatedAt": "2026-12-23T11:38:11.741Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Rupiah pada Rabu pagi menguat jadi Rp18.438 per dolar AS",
+      "title": "Presiden resmikan akad massal 71.000 KPR subsidi",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5933807/rupiah-pada-rabu-pagi-menguat-jadi-rp18438-per-dolar-as",
-      "publishedAt": "2026-12-23T02:11:06.000Z",
-      "category": "Ekonomi",
-      "trendScore": 87,
+      "url": "https://www.antaranews.com/video/5934692/presiden-resmikan-akad-massal-71000-kpr-subsidi",
+      "publishedAt": "2026-12-23T10:44:20.000Z",
+      "category": "Nasional",
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Trump Umumkan Tarif Impor Batu Bara 100 Persen, Berlaku Januari 2027",
+      "title": "BRI Siapkan Uang Tunai Rp27,55 T Saat Nataru, Minta Waspada Penipuan",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261223082614-85-1442100/trump-umumkan-tarif-impor-batu-bara-100-persen-berlaku-januari-2027",
-      "publishedAt": "2026-12-23T02:04:36.000Z",
-      "category": "Ekonomi",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Tumbangkan Inter Milan, Lazio juarai Piala Super Italia 2026",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5933711/tumbangkan-inter-milan-lazio-juarai-piala-super-italia-2026",
-      "publishedAt": "2026-12-22T23:22:07.000Z",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223143420-625-1442305/bri-siapkan-uang-tunai-rp2755-t-saat-nataru-minta-waspada-penipuan",
+      "publishedAt": "2026-12-23T07:51:20.000Z",
       "category": "Teknologi",
       "trendScore": 83,
       "coverageCount": 2
     },
     {
-      "title": "Bos mobil China: Pabrikan Jepang dan Eropa terancam tertinggal",
+      "title": "Diisukan bakal jadi Mentan, Kepala BGN: Jangan berandai-andai",
       "source": "ANTARA",
-      "url": "https://otomotif.antaranews.com/berita/5933816/bos-mobil-china-pabrikan-jepang-dan-eropa-terancam-tertinggal",
-      "publishedAt": "2026-12-23T02:27:04.000Z",
-      "category": "Internasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Komisi XI DPR: Pemerintah berkomitmen pertahankan subsidi energi",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5933810/komisi-xi-dpr-pemerintah-berkomitmen-pertahankan-subsidi-energi",
-      "publishedAt": "2026-12-23T02:15:08.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Reaksi Pelatih Inter usai Gagal Juara Piala Super Italia",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261223092503-142-1442114/reaksi-pelatih-inter-usai-gagal-juara-piala-super-italia",
-      "publishedAt": "2026-12-23T02:28:08.000Z",
+      "url": "https://www.antaranews.com/berita/5934791/diisukan-bakal-jadi-mentan-kepala-bgn-jangan-berandai-andai",
+      "publishedAt": "2026-12-23T11:27:34.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Rupiah Dibuka Perkasa ke Rp18.440 per Dolar AS Jelang Libur Nataru",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261223091555-78-1442110/rupiah-dibuka-perkasa-ke-rp18440-per-dolar-as-jelang-libur-nataru",
-      "publishedAt": "2026-12-23T02:21:07.000Z",
+      "title": "Pertumbuhan ekonomi Yunani terancam penurunan populasi penduduk",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5934776/pertumbuhan-ekonomi-yunani-terancam-penurunan-populasi-penduduk",
+      "publishedAt": "2026-12-23T11:19:41.000Z",
       "category": "Ekonomi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Fakta-fakta Gonjang-ganjing Politik Malaysia",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261223085327-106-1442105/fakta-fakta-gonjang-ganjing-politik-malaysia",
-      "publishedAt": "2026-12-23T02:20:05.000Z",
+      "title": "Puncak mudik Nataru, penumpang kapal di Ambon naik hampir 20 persen",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5934734/puncak-mudik-nataru-penumpang-kapal-di-ambon-naik-hampir-20-persen",
+      "publishedAt": "2026-12-23T11:17:22.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Guru Besar UMM: Arah pembangunan nasional perlihatkan karakter hibrida",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5934767/guru-besar-umm-arah-pembangunan-nasional-perlihatkan-karakter-hibrida",
+      "publishedAt": "2026-12-23T11:14:56.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Pemerintah Incar Rp224 Triliun dari Cukai Rokok di 2027",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261223085151-4-796602/pemerintah-incar-rp224-triliun-dari-cukai-rokok-di-2027",
-      "publishedAt": "2026-12-23T02:30:35.000Z",
+      "title": "Section Head Social Media CNN Indonesia Pradana Putra Berpulang",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261223174638-20-1442433/section-head-social-media-cnn-indonesia-pradana-putra-berpulang",
+      "publishedAt": "2026-12-23T11:21:24.000Z",
       "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Nuansa Natal Eropa Hadir di Puncak Ba Na Hills, Vietnam",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261223164456-274-1442404/nuansa-natal-eropa-hadir-di-puncak-ba-na-hills-vietnam",
+      "publishedAt": "2026-12-23T11:20:18.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Video: Puncak Arus Mudik Natal dan Tahun Baru di Stasiun Pasar Senen",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261223163912-8-796874/video-puncak-arus-mudik-natal-tahun-baru-di-stasiun-pasar-senen",
+      "publishedAt": "2026-12-23T11:30:45.000Z",
+      "category": "Ekonomi",
       "trendScore": 75,
       "coverageCount": 1
     }
