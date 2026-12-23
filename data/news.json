@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-23T11:38:11.741Z",
+  "updatedAt": "2026-12-23T19:07:55.590Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Presiden resmikan akad massal 71.000 KPR subsidi",
+      "title": "Airlangga sebut B50 butuh tambahan pasokan CPO hingga 4 juta ton",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5934692/presiden-resmikan-akad-massal-71000-kpr-subsidi",
-      "publishedAt": "2026-12-23T10:44:20.000Z",
-      "category": "Nasional",
-      "trendScore": 86,
+      "url": "https://www.antaranews.com/berita/5935331/airlangga-sebut-b50-butuh-tambahan-pasokan-cpo-hingga-4-juta-ton",
+      "publishedAt": "2026-12-23T16:33:54.000Z",
+      "category": "Teknologi",
+      "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "BRI Siapkan Uang Tunai Rp27,55 T Saat Nataru, Minta Waspada Penipuan",
+      "title": "Kementerian ESDM Pastikan Pasokan BBM Aman untuk Libur Nataru",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261223143420-625-1442305/bri-siapkan-uang-tunai-rp2755-t-saat-nataru-minta-waspada-penipuan",
-      "publishedAt": "2026-12-23T07:51:20.000Z",
-      "category": "Teknologi",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223214752-85-1442502/kementerian-esdm-pastikan-pasokan-bbm-aman-untuk-libur-nataru",
+      "publishedAt": "2026-12-23T15:16:43.000Z",
+      "category": "Nasional",
       "trendScore": 83,
       "coverageCount": 2
     },
     {
-      "title": "Diisukan bakal jadi Mentan, Kepala BGN: Jangan berandai-andai",
+      "title": "WMO sebut El Nino hampir capai puncak, dampaknya berlanjut hingga 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5934791/diisukan-bakal-jadi-mentan-kepala-bgn-jangan-berandai-andai",
-      "publishedAt": "2026-12-23T11:27:34.000Z",
+      "url": "https://www.antaranews.com/berita/5935379/wmo-sebut-el-nino-hampir-capai-puncak-dampaknya-berlanjut-hingga-2027",
+      "publishedAt": "2026-12-23T17:59:14.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Pertumbuhan ekonomi Yunani terancam penurunan populasi penduduk",
+      "title": "JTT imbau pengguna kendaraan listrik pastikan daya baterai mencukupi",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5934776/pertumbuhan-ekonomi-yunani-terancam-penurunan-populasi-penduduk",
-      "publishedAt": "2026-12-23T11:19:41.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Puncak mudik Nataru, penumpang kapal di Ambon naik hampir 20 persen",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5934734/puncak-mudik-nataru-penumpang-kapal-di-ambon-naik-hampir-20-persen",
-      "publishedAt": "2026-12-23T11:17:22.000Z",
+      "url": "https://www.antaranews.com/berita/5935373/jtt-imbau-pengguna-kendaraan-listrik-pastikan-daya-baterai-mencukupi",
+      "publishedAt": "2026-12-23T17:27:32.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "Guru Besar UMM: Arah pembangunan nasional perlihatkan karakter hibrida",
+      "title": "Sekjen PBB desak pemimpin dunia hentikan perang dan buka akses bantuan",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5934767/guru-besar-umm-arah-pembangunan-nasional-perlihatkan-karakter-hibrida",
-      "publishedAt": "2026-12-23T11:14:56.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Section Head Social Media CNN Indonesia Pradana Putra Berpulang",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261223174638-20-1442433/section-head-social-media-cnn-indonesia-pradana-putra-berpulang",
-      "publishedAt": "2026-12-23T11:21:24.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Nuansa Natal Eropa Hadir di Puncak Ba Na Hills, Vietnam",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261223164456-274-1442404/nuansa-natal-eropa-hadir-di-puncak-ba-na-hills-vietnam",
-      "publishedAt": "2026-12-23T11:20:18.000Z",
+      "url": "https://www.antaranews.com/berita/5935364/sekjen-pbb-desak-pemimpin-dunia-hentikan-perang-dan-buka-akses-bantuan",
+      "publishedAt": "2026-12-23T17:13:43.000Z",
       "category": "Internasional",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "Video: Puncak Arus Mudik Natal dan Tahun Baru di Stasiun Pasar Senen",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261223163912-8-796874/video-puncak-arus-mudik-natal-tahun-baru-di-stasiun-pasar-senen",
-      "publishedAt": "2026-12-23T11:30:45.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
+      "title": "Museum Bank Indonesia hadirkan pameran edukasi hingga hiburan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5935361/museum-bank-indonesia-hadirkan-pameran-edukasi-hingga-hiburan",
+      "publishedAt": "2026-12-23T17:10:51.000Z",
+      "category": "Nasional",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "GP Ansor: Indonesia Emas 2045 ditentukan ekonomi tumbuh dan SDM unggul",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5935358/gp-ansor-indonesia-emas-2045-ditentukan-ekonomi-tumbuh-dan-sdm-unggul",
+      "publishedAt": "2026-12-23T17:09:31.000Z",
+      "category": "Nasional",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Libur Nataru, MenPPPA tinjau area bermain anak Terminal Pulo Gebang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5935346/libur-nataru-menpppa-tinjau-area-bermain-anak-terminal-pulo-gebang",
+      "publishedAt": "2026-12-23T16:49:58.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pemerintah perkuat cadangan dan skema distribusi BBM jelang Nataru",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5935325/pemerintah-perkuat-cadangan-dan-skema-distribusi-bbm-jelang-nataru",
+      "publishedAt": "2026-12-23T16:37:18.000Z",
+      "category": "Nasional",
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
