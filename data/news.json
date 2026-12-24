@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-23T19:07:55.590Z",
+  "updatedAt": "2026-12-24T00:30:02.443Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
-    {
-      "title": "Airlangga sebut B50 butuh tambahan pasokan CPO hingga 4 juta ton",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5935331/airlangga-sebut-b50-butuh-tambahan-pasokan-cpo-hingga-4-juta-ton",
-      "publishedAt": "2026-12-23T16:33:54.000Z",
-      "category": "Teknologi",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
     {
       "title": "Kementerian ESDM Pastikan Pasokan BBM Aman untuk Libur Nataru",
       "source": "CNN Indonesia",
       "url": "https://www.cnnindonesia.com/ekonomi/20261223214752-85-1442502/kementerian-esdm-pastikan-pasokan-bbm-aman-untuk-libur-nataru",
       "publishedAt": "2026-12-23T15:16:43.000Z",
       "category": "Nasional",
-      "trendScore": 83,
+      "trendScore": 76,
       "coverageCount": 2
     },
     {
-      "title": "WMO sebut El Nino hampir capai puncak, dampaknya berlanjut hingga 2027",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5935379/wmo-sebut-el-nino-hampir-capai-puncak-dampaknya-berlanjut-hingga-2027",
-      "publishedAt": "2026-12-23T17:59:14.000Z",
+      "title": "Polisi Bantah 3 Warga Batam Ajukan Suntik Mati ke Pengadilan",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261224065916-12-1442534/polisi-bantah-3-warga-batam-ajukan-suntik-mati-ke-pengadilan",
+      "publishedAt": "2026-12-24T00:20:16.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Defenders Juara Liga India, Luvi Raih Penghargaan",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261224065945-142-1442535/defenders-juara-liga-india-luvi-raih-penghargaan",
+      "publishedAt": "2026-12-24T00:12:42.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Klasemen Super League usai Persib Ditahan Imbang Bhayangkara",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261224064240-142-1442533/klasemen-super-league-usai-persib-ditahan-imbang-bhayangkara",
+      "publishedAt": "2026-12-23T23:59:28.000Z",
       "category": "Teknologi",
       "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "JTT imbau pengguna kendaraan listrik pastikan daya baterai mencukupi",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5935373/jtt-imbau-pengguna-kendaraan-listrik-pastikan-daya-baterai-mencukupi",
-      "publishedAt": "2026-12-23T17:27:32.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
+      "title": "Apakah Hukuman Tolic untuk Thom Haye Terus Berlanjut?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261224061418-142-1442532/apakah-hukuman-tolic-untuk-thom-haye-terus-berlanjut",
+      "publishedAt": "2026-12-23T23:32:55.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Sekjen PBB desak pemimpin dunia hentikan perang dan buka akses bantuan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5935364/sekjen-pbb-desak-pemimpin-dunia-hentikan-perang-dan-buka-akses-bantuan",
-      "publishedAt": "2026-12-23T17:13:43.000Z",
+      "title": "Utang Pemerintah Indonesia Tembus Rp10.000 Triliun",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261223164333-4-796878/utang-pemerintah-indonesia-tembus-rp10000-triliun",
+      "publishedAt": "2026-12-24T00:00:18.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Tok! AS-China Sepakat Tahan Tarif, Perang Dagang Ditunda 6 Bulan",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261224063014-4-796965/tok-as-china-sepakat-tahan-tarif-perang-dagang-ditunda-6-bulan",
+      "publishedAt": "2026-12-23T23:33:28.000Z",
       "category": "Internasional",
-      "trendScore": 73,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Museum Bank Indonesia hadirkan pameran edukasi hingga hiburan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5935361/museum-bank-indonesia-hadirkan-pameran-edukasi-hingga-hiburan",
-      "publishedAt": "2026-12-23T17:10:51.000Z",
+      "title": "Polisi Sebut Bos Showroom Steven Positif Narkoba Etomidate",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261223224013-12-1442506/polisi-sebut-bos-showroom-steven-positif-narkoba-etomidate",
+      "publishedAt": "2026-12-23T23:10:14.000Z",
       "category": "Nasional",
       "trendScore": 73,
       "coverageCount": 1
     },
     {
-      "title": "GP Ansor: Indonesia Emas 2045 ditentukan ekonomi tumbuh dan SDM unggul",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5935358/gp-ansor-indonesia-emas-2045-ditentukan-ekonomi-tumbuh-dan-sdm-unggul",
-      "publishedAt": "2026-12-23T17:09:31.000Z",
-      "category": "Nasional",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Libur Nataru, MenPPPA tinjau area bermain anak Terminal Pulo Gebang",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5935346/libur-nataru-menpppa-tinjau-area-bermain-anak-terminal-pulo-gebang",
-      "publishedAt": "2026-12-23T16:49:58.000Z",
+      "title": "FOTO: Serangkaian Serangan Udara Hantam Wilayah Sanaa, 20 Orang Tewas",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261223161806-122-1442380/foto-serangkaian-serangan-udara-hantam-wilayah-sanaa-20-orang-tewas",
+      "publishedAt": "2026-12-23T21:00:20.000Z",
       "category": "Teknologi",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pemerintah perkuat cadangan dan skema distribusi BBM jelang Nataru",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5935325/pemerintah-perkuat-cadangan-dan-skema-distribusi-bbm-jelang-nataru",
-      "publishedAt": "2026-12-23T16:37:18.000Z",
-      "category": "Nasional",
-      "trendScore": 72,
+      "trendScore": 71,
       "coverageCount": 1
     }
   ]
