@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-24T00:30:02.443Z",
+  "updatedAt": "2026-12-24T08:59:13.185Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Kementerian ESDM Pastikan Pasokan BBM Aman untuk Libur Nataru",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261223214752-85-1442502/kementerian-esdm-pastikan-pasokan-bbm-aman-untuk-libur-nataru",
-      "publishedAt": "2026-12-23T15:16:43.000Z",
+      "title": "Terus Kebut Realisasi RUPTL, PLN Kembali Teken Kontrak Strategis, Bangun Pembangkit EBT Hingga Jaringan Kelistrikan Nasional",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5935901/terus-kebut-realisasi-ruptl-pln-kembali-teken-kontrak-strategis-bangun-pembangkit-ebt-hingga-jaringan-kelistrikan-nasional",
+      "publishedAt": "2026-12-24T07:35:16.000Z",
       "category": "Nasional",
-      "trendScore": 76,
+      "trendScore": 98,
+      "coverageCount": 3
+    },
+    {
+      "title": "BGN siapkan penyelesaian 315 SPPG yang dibangun melalui APBN 2025",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5936051/bgn-siapkan-penyelesaian-315-sppg-yang-dibangun-melalui-apbn-2025",
+      "publishedAt": "2026-12-24T08:57:38.000Z",
+      "category": "Teknologi",
+      "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Polisi Bantah 3 Warga Batam Ajukan Suntik Mati ke Pengadilan",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261224065916-12-1442534/polisi-bantah-3-warga-batam-ajukan-suntik-mati-ke-pengadilan",
-      "publishedAt": "2026-12-24T00:20:16.000Z",
+      "title": "PLN dan Badan Bank Tanah Teken MoU untuk Proyek Ketenagalistrikan",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261224151538-4-797041/pln-badan-bank-tanah-teken-mou-untuk-proyek-ketenagalistrikan",
+      "publishedAt": "2026-12-24T08:20:10.000Z",
+      "category": "Ekonomi",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Antisipasi Kenaikan Kebutuhan Nataru, Pemerintah Tambah Stok BBM sejak November",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5935907/antisipasi-kenaikan-kebutuhan-nataru-pemerintah-tambah-stok-bbm-sejak-november",
+      "publishedAt": "2026-12-24T07:39:37.000Z",
       "category": "Nasional",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Kabin Pelita Air Berasap, Kemenhub Awasi Penanganan Teknis Pesawat",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261224134546-92-1442640/kabin-pelita-air-berasap-kemenhub-awasi-penanganan-teknis-pesawat",
+      "publishedAt": "2026-12-24T06:52:51.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Ramai-Ramai Tarik Uang Tunai di ATM, Warga Panik Hadapi Ancaman Hacker",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/tech/20261224103702-37-796997/ramai-ramai-tarik-uang-tunai-di-atm-warga-panik-hadapi-ancaman-hacker",
+      "publishedAt": "2026-12-24T07:15:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "KAI Jakarta catat 48 ribu orang penumpang berangkat pada H-1 Natal",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5936048/kai-jakarta-catat-48-ribu-orang-penumpang-berangkat-pada-h-1-natal",
+      "publishedAt": "2026-12-24T08:55:44.000Z",
+      "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Defenders Juara Liga India, Luvi Raih Penghargaan",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261224065945-142-1442535/defenders-juara-liga-india-luvi-raih-penghargaan",
-      "publishedAt": "2026-12-24T00:12:42.000Z",
+      "title": "BI: Eksportir terpilih bisa beli valas lagi tanpa underlying usai jual",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5936045/bi-eksportir-terpilih-bisa-beli-valas-lagi-tanpa-underlying-usai-jual",
+      "publishedAt": "2026-12-24T08:54:32.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Klasemen Super League usai Persib Ditahan Imbang Bhayangkara",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261224064240-142-1442533/klasemen-super-league-usai-persib-ditahan-imbang-bhayangkara",
-      "publishedAt": "2026-12-23T23:59:28.000Z",
+      "title": "Kenaikan kasus flu dan COVID-19 di Eropa jelang masa liburan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5936024/kenaikan-kasus-flu-dan-covid-19-di-eropa-jelang-masa-liburan",
+      "publishedAt": "2026-12-24T08:40:42.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Apakah Hukuman Tolic untuk Thom Haye Terus Berlanjut?",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261224061418-142-1442532/apakah-hukuman-tolic-untuk-thom-haye-terus-berlanjut",
-      "publishedAt": "2026-12-23T23:32:55.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Utang Pemerintah Indonesia Tembus Rp10.000 Triliun",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261223164333-4-796878/utang-pemerintah-indonesia-tembus-rp10000-triliun",
-      "publishedAt": "2026-12-24T00:00:18.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Tok! AS-China Sepakat Tahan Tarif, Perang Dagang Ditunda 6 Bulan",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261224063014-4-796965/tok-as-china-sepakat-tahan-tarif-perang-dagang-ditunda-6-bulan",
-      "publishedAt": "2026-12-23T23:33:28.000Z",
-      "category": "Internasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Polisi Sebut Bos Showroom Steven Positif Narkoba Etomidate",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261223224013-12-1442506/polisi-sebut-bos-showroom-steven-positif-narkoba-etomidate",
-      "publishedAt": "2026-12-23T23:10:14.000Z",
-      "category": "Nasional",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "FOTO: Serangkaian Serangan Udara Hantam Wilayah Sanaa, 20 Orang Tewas",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261223161806-122-1442380/foto-serangkaian-serangan-udara-hantam-wilayah-sanaa-20-orang-tewas",
-      "publishedAt": "2026-12-23T21:00:20.000Z",
-      "category": "Teknologi",
-      "trendScore": 71,
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
