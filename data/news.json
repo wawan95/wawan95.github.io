@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-25T15:49:47.363Z",
+  "updatedAt": "2026-12-25T21:22:51.270Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
+    {
+      "title": "Mike Penders tegaskan ambisi raih banyak trofi bersama Chelsea",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5937668/mike-penders-tegaskan-ambisi-raih-banyak-trofi-bersama-chelsea",
+      "publishedAt": "2026-12-25T20:22:24.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
     {
       "title": "12 Tradisi Natal Unik di Berbagai Negara, Ada yang Seram",
       "source": "CNN Indonesia",
       "url": "https://www.cnnindonesia.com/gaya-hidup/20261211102203-284-1437552/12-tradisi-natal-unik-di-berbagai-negara-ada-yang-seram",
       "publishedAt": "2026-12-25T09:30:20.000Z",
       "category": "Teknologi",
-      "trendScore": 80,
+      "trendScore": 73,
       "coverageCount": 2
     },
     {
@@ -18,70 +27,61 @@
       "url": "https://www.cnbcindonesia.com/news/20261223110554-8-796684/video-kemeriahan-perayaan-natal-di-berbagai-negara",
       "publishedAt": "2026-12-25T10:00:01.000Z",
       "category": "Teknologi",
-      "trendScore": 80,
+      "trendScore": 73,
       "coverageCount": 2
     },
     {
-      "title": "Tingkah Lucu Gajah di India Minum dari Truk Tangki Air",
+      "title": "Bahu Kiri Cedera, Cedric Doumbe Bikin KO Jake Paul Pakai Satu Tangan",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/teknologi/20261225123246-203-1442874/tingkah-lucu-gajah-di-india-minum-dari-truk-tangki-air",
-      "publishedAt": "2026-12-25T15:40:41.000Z",
+      "url": "https://www.cnnindonesia.com/olahraga/20261225204221-178-1443004/bahu-kiri-cedera-cedric-doumbe-bikin-ko-jake-paul-pakai-satu-tangan",
+      "publishedAt": "2026-12-25T18:30:07.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 71,
       "coverageCount": 1
     },
     {
-      "title": "Pemerintah setujui usulan perluasan KEK Galang Batang",
+      "title": "Libur Natal dorong pencapaian target kunjungan wisatawan ke Batam",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5937554/pemerintah-setujui-usulan-perluasan-kek-galang-batang",
-      "publishedAt": "2026-12-25T15:24:03.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Polisi catat 60.000 kendaraan lintasi Puncak pada libur Natal 2026",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5937545/polisi-catat-60000-kendaraan-lintasi-puncak-pada-libur-natal-2026",
-      "publishedAt": "2026-12-25T15:19:18.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "KAI Commuter Bandung proyeksi 1,23 juta pengguna saat Nataru",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5937539/kai-commuter-bandung-proyeksi-123-juta-pengguna-saat-nataru",
-      "publishedAt": "2026-12-25T15:17:00.000Z",
+      "url": "https://www.antaranews.com/video/5937656/libur-natal-dorong-pencapaian-target-kunjungan-wisatawan-ke-batam",
+      "publishedAt": "2026-12-25T17:45:28.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 70,
       "coverageCount": 1
     },
     {
-      "title": "BPDP setujui pembebasan pungutan ekspor sawit ke Uni Eropa",
+      "title": "Permudah aduan masyarakat, Pemko Banda Aceh hadirkan aplikasi Saleum",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5937542/bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa",
-      "publishedAt": "2026-12-25T15:16:11.000Z",
+      "url": "https://www.antaranews.com/video/5937650/permudah-aduan-masyarakat-pemko-banda-aceh-hadirkan-aplikasi-saleum",
+      "publishedAt": "2026-12-25T17:36:27.000Z",
+      "category": "Teknologi",
+      "trendScore": 70,
+      "coverageCount": 1
+    },
+    {
+      "title": "Mensos gelar doa bersama untuk siswa SR meninggal tenggelam di sungai",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5937653/mensos-gelar-doa-bersama-untuk-siswa-sr-meninggal-tenggelam-di-sungai",
+      "publishedAt": "2026-12-25T17:32:58.000Z",
+      "category": "Teknologi",
+      "trendScore": 70,
+      "coverageCount": 1
+    },
+    {
+      "title": "China komentari ucapan Trump soal tidak veto UU pembatasan ekspor cip",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5937644/china-komentari-ucapan-trump-soal-tidak-veto-uu-pembatasan-ekspor-cip",
+      "publishedAt": "2026-12-25T16:59:40.000Z",
       "category": "Ekonomi",
-      "trendScore": 74,
+      "trendScore": 70,
       "coverageCount": 1
     },
     {
-      "title": "Masyarakat ramaikan kawasan Istana saksikan pohon natal 17 meter",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5937521/masyarakat-ramaikan-kawasan-istana-saksikan-pohon-natal-17-meter",
-      "publishedAt": "2026-12-25T14:58:07.000Z",
+      "title": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261225203419-12-1443002/marinir-tni-al-tak-lagi-pakai-pdl-malvinas-mulai-januari-2027",
+      "publishedAt": "2026-12-25T17:30:36.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "23–24 Desember Jadi Puncak Keberangkatan Nataru, KAI Daop 8 Surabaya Layani 49 Ribu Pelanggan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5937533/23-24-desember-jadi-puncak-keberangkatan-nataru-kai-daop-8-surabaya-layani-49-ribu-pelanggan",
-      "publishedAt": "2026-12-25T14:51:42.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 70,
       "coverageCount": 1
     }
   ]
