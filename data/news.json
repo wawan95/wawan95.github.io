@@ -1,85 +1,85 @@
 {
-  "updatedAt": "2026-12-25T06:25:42.209Z",
+  "updatedAt": "2026-12-25T15:49:47.363Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Presiden Prabowo Ucapkan Selamat Natal 2026",
+      "title": "12 Tradisi Natal Unik di Berbagai Negara, Ada yang Seram",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261225095637-24-1442828/presiden-prabowo-ucapkan-selamat-natal-2026",
-      "publishedAt": "2026-12-25T04:20:00.000Z",
-      "category": "Nasional",
-      "trendScore": 85,
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261211102203-284-1437552/12-tradisi-natal-unik-di-berbagai-negara-ada-yang-seram",
+      "publishedAt": "2026-12-25T09:30:20.000Z",
+      "category": "Teknologi",
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
-      "title": "Tito Tinjau Malam Natal, Pemerintah Pastikan Ibadah Aman dan Kondusif",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261225095354-20-1442826/tito-tinjau-malam-natal-pemerintah-pastikan-ibadah-aman-dan-kondusif",
-      "publishedAt": "2026-12-25T03:02:17.000Z",
-      "category": "Nasional",
-      "trendScore": 83,
+      "title": "Video: Kemeriahan Perayaan Natal di Berbagai Negara",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261223110554-8-796684/video-kemeriahan-perayaan-natal-di-berbagai-negara",
+      "publishedAt": "2026-12-25T10:00:01.000Z",
+      "category": "Teknologi",
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
-      "title": "KAI Jakarta: 292 ribu tiket KA diskon terjual",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5936978/kai-jakarta-292-ribu-tiket-ka-diskon-terjual",
-      "publishedAt": "2026-12-25T06:20:50.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Gerbang tol Cikatama terpantau ramai lancar pada libur Natal 2026",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5936969/gerbang-tol-cikatama-terpantau-ramai-lancar-pada-libur-natal-2026",
-      "publishedAt": "2026-12-25T06:20:26.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Polisi Catat 126 Ribu Kendaraan Keluar Jakarta H-1 Natal",
+      "title": "Tingkah Lucu Gajah di India Minum dari Truk Tangki Air",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261225131239-20-1442892/polisi-catat-126-ribu-kendaraan-keluar-jakarta-h-1-natal",
-      "publishedAt": "2026-12-25T06:20:13.000Z",
-      "category": "Nasional",
+      "url": "https://www.cnnindonesia.com/teknologi/20261225123246-203-1442874/tingkah-lucu-gajah-di-india-minum-dari-truk-tangki-air",
+      "publishedAt": "2026-12-25T15:40:41.000Z",
+      "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Trump berharap gencatan senjata Natal Rusia-Ukraina tidak dilanggar",
+      "title": "Pemerintah setujui usulan perluasan KEK Galang Batang",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5936945/trump-berharap-gencatan-senjata-natal-rusia-ukraina-tidak-dilanggar",
-      "publishedAt": "2026-12-25T05:52:09.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Beragam cara dunia merayakan Natal",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/infografik/5936930/beragam-cara-dunia-merayakan-natal",
-      "publishedAt": "2026-12-25T05:45:00.000Z",
-      "category": "Internasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Menteri Agus tegaskan remisi bermasalah akan dicabut",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5936942/menteri-agus-tegaskan-remisi-bermasalah-akan-dicabut",
-      "publishedAt": "2026-12-25T05:44:28.000Z",
+      "url": "https://www.antaranews.com/berita/5937554/pemerintah-setujui-usulan-perluasan-kek-galang-batang",
+      "publishedAt": "2026-12-25T15:24:03.000Z",
       "category": "Nasional",
       "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Libur Nataru, Belanja hingga Kuliner Lebih Hemat Pakai Allo PayLater",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261224132533-282-1442635/libur-nataru-belanja-hingga-kuliner-lebih-hemat-pakai-allo-paylater",
-      "publishedAt": "2026-12-25T05:58:33.000Z",
+      "title": "Polisi catat 60.000 kendaraan lintasi Puncak pada libur Natal 2026",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5937545/polisi-catat-60000-kendaraan-lintasi-puncak-pada-libur-natal-2026",
+      "publishedAt": "2026-12-25T15:19:18.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "KAI Commuter Bandung proyeksi 1,23 juta pengguna saat Nataru",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5937539/kai-commuter-bandung-proyeksi-123-juta-pengguna-saat-nataru",
+      "publishedAt": "2026-12-25T15:17:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "BPDP setujui pembebasan pungutan ekspor sawit ke Uni Eropa",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5937542/bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa",
+      "publishedAt": "2026-12-25T15:16:11.000Z",
+      "category": "Ekonomi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Masyarakat ramaikan kawasan Istana saksikan pohon natal 17 meter",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5937521/masyarakat-ramaikan-kawasan-istana-saksikan-pohon-natal-17-meter",
+      "publishedAt": "2026-12-25T14:58:07.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "23–24 Desember Jadi Puncak Keberangkatan Nataru, KAI Daop 8 Surabaya Layani 49 Ribu Pelanggan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5937533/23-24-desember-jadi-puncak-keberangkatan-nataru-kai-daop-8-surabaya-layani-49-ribu-pelanggan",
+      "publishedAt": "2026-12-25T14:51:42.000Z",
       "category": "Teknologi",
       "trendScore": 74,
       "coverageCount": 1
