@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-26T17:44:22.971Z",
+  "updatedAt": "2026-12-26T22:02:04.524Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "“Hooligan” jadi lagu pembuka konser “ARIRANG” di Jakarta",
+      "title": "\"Hooligan\" jadi lagu pembuka konser \"ARIRANG\" di Jakarta",
       "source": "ANTARA",
       "url": "https://www.antaranews.com/berita/5938385/hooligan-jadi-lagu-pembuka-konser-arirang-di-jakarta",
       "publishedAt": "2026-12-26T16:41:48.000Z",
       "category": "Olahraga",
-      "trendScore": 86,
+      "trendScore": 81,
       "coverageCount": 2
     },
     {
@@ -18,7 +18,7 @@
       "url": "https://www.antaranews.com/berita/5938361/tidak-kebagian-tiket-ribuan-army-ramaikan-konser-bts-di-luar-gbk",
       "publishedAt": "2026-12-26T16:06:57.000Z",
       "category": "Teknologi",
-      "trendScore": 85,
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
@@ -27,7 +27,7 @@
       "url": "https://www.antaranews.com/berita/5938388/konser-bts-hari-pertama-berakhir-lalu-lintas-padat-di-sekitar-gbk",
       "publishedAt": "2026-12-26T16:47:33.000Z",
       "category": "Umum",
-      "trendScore": 84,
+      "trendScore": 78,
       "coverageCount": 3
     },
     {
@@ -36,52 +36,52 @@
       "url": "https://www.antaranews.com/berita/5938298/akhir-pekan-prabowo-diskusi-dengan-akademisi-ekonomi-di-hambalang",
       "publishedAt": "2026-12-26T14:00:42.000Z",
       "category": "Ekonomi",
-      "trendScore": 83,
-      "coverageCount": 2
-    },
-    {
-      "title": "Tarif Transjakarta Jadi Rp5.000 per 3 Jam Mulai 2 Januari 2027",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
-      "publishedAt": "2026-12-26T09:35:39.000Z",
-      "category": "Teknologi",
       "trendScore": 77,
       "coverageCount": 2
     },
     {
-      "title": "Cabai Bisa Bikin Lalat Menjauh? Ini Penjelasan Ilmiahnya",
+      "title": "Setara Salmon, Ikan Kembung Jadi Pilihan yang Baik Buat Kesehatan Otak",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261207155635-262-1435922/cabai-bisa-bikin-lalat-menjauh-ini-penjelasan-ilmiahnya",
-      "publishedAt": "2026-12-26T17:30:19.000Z",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261223150142-262-1442343/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak",
+      "publishedAt": "2026-12-26T21:30:29.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pupuk Indonesia bangun Pabrik Pusri 3B perkuat pupuk nasional",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938397/pupuk-indonesia-bangun-pabrik-pusri-3b-perkuat-pupuk-nasional",
-      "publishedAt": "2026-12-26T17:18:38.000Z",
-      "category": "Nasional",
       "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Titiek Soeharto dan Dirut Pupuk Indonesia dukung pemulihan Wamena",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938391/titiek-soeharto-dan-dirut-pupuk-indonesia-dukung-pemulihan-wamena",
-      "publishedAt": "2026-12-26T17:16:34.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Hasil Liga Inggris: Brighton dan Spurs Perkasa di Boxing Day",
+      "title": "Hasil Liga Inggris: Liverpool Gagal Menang di Markas Hull",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261226234510-142-1443231/hasil-liga-inggris-brighton-dan-spurs-perkasa-di-boxing-day",
-      "publishedAt": "2026-12-26T16:56:17.000Z",
+      "url": "https://www.cnnindonesia.com/olahraga/20261227040940-142-1443232/hasil-liga-inggris-liverpool-gagal-menang-di-markas-hull",
+      "publishedAt": "2026-12-26T21:16:12.000Z",
       "category": "Olahraga",
       "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "AI Dinilai Lampaui Manusia, Bos OpenAI Minta Badan Pengawas Pemerintah",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/teknologi/20261226134624-192-1443089/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah",
+      "publishedAt": "2026-12-26T20:30:09.000Z",
+      "category": "Nasional",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "300 Ribu Data Warga Jepang Terancam usai Serangan Siber ke Portal Ini",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261226180718-113-1443192/300-ribu-data-warga-jepang-terancam-usai-serangan-siber-ke-portal-ini",
+      "publishedAt": "2026-12-26T19:30:15.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Jadwal Liga Inggris Hari Ini, Minggu 27 Desember: Ada MU dan Chelsea",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261226152314-142-1443133/jadwal-liga-inggris-hari-ini-minggu-27-desember-ada-mu-dan-chelsea",
+      "publishedAt": "2026-12-26T19:15:47.000Z",
+      "category": "Olahraga",
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
