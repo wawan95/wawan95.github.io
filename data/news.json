@@ -1,85 +1,85 @@
 {
-  "updatedAt": "2026-12-26T02:25:39.818Z",
+  "updatedAt": "2026-12-26T11:05:41.889Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Wabah Campak Tiba-Tiba Merebak, 73 Orang Sampai Dikarantina",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261226060356-4-797270/wabah-campak-tiba-tiba-merebak-73-orang-sampai-dikarantina",
-      "publishedAt": "2026-12-25T23:30:01.000Z",
+      "title": "Tarif Transjakarta Jadi Rp5.000 per 3 Jam Mulai 2 Januari 2027",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+      "publishedAt": "2026-12-26T09:35:39.000Z",
       "category": "Teknologi",
-      "trendScore": 84,
+      "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "PIHPS catat harga cabai rawit Rp89.700/kg, telur ayam Rp29.500/kg",
+      "title": "Korsel mulai proses pembangunan kapal selam bertenaga nuklir",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5937743/pihps-catat-harga-cabai-rawit-rp89700-kg-telur-ayam-rp29500-kg",
-      "publishedAt": "2026-12-26T02:19:01.000Z",
+      "url": "https://www.antaranews.com/berita/5938040/korsel-mulai-proses-pembangunan-kapal-selam-bertenaga-nuklir",
+      "publishedAt": "2026-12-26T08:50:55.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pogacar terpilih sebagai atlet terbaik Eropa 2026",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5938163/pogacar-terpilih-sebagai-atlet-terbaik-eropa-2026",
+      "publishedAt": "2026-12-26T10:53:20.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Serangan siber berbasis AI semakin mengancam industri perbankan",
+      "title": "Intip uniknya monorel Panda di Chongqing China yang resmi meluncur, desain depannya bikin salah fokus",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5937740/serangan-siber-berbasis-ai-semakin-mengancam-industri-perbankan",
-      "publishedAt": "2026-12-26T02:05:38.000Z",
+      "url": "https://www.antaranews.com/foto/5938154/intip-uniknya-monorel-panda-di-chongqing-china-yang-resmi-meluncur-desain-depannya-bikin-salah-fokus",
+      "publishedAt": "2026-12-26T10:49:15.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Evakuasi Pakai Helikopter di Gunung Fuji, Bayar Rp1,1 Juta per 5 Menit",
+      "title": "Pemerintah Yaman: 140 anggota Houthi tewas dalam perebutan Al Arous",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5938145/pemerintah-yaman-140-anggota-houthi-tewas-dalam-perebutan-al-arous",
+      "publishedAt": "2026-12-26T10:48:09.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "UEA Imbau Pemerintah-Swasta Tingkatkan Kewaspadaa ke Serangan Siber",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261223132311-269-1442249/evakuasi-pakai-helikopter-di-gunung-fuji-bayar-rp11-juta-per-5-menit",
-      "publishedAt": "2026-12-26T02:10:18.000Z",
+      "url": "https://www.cnnindonesia.com/internasional/20261226150058-134-1443123/uea-imbau-pemerintah-swasta-tingkatkan-kewaspadaa-ke-serangan-siber",
+      "publishedAt": "2026-12-26T10:57:28.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pelatih Panggil Pemain Muda Al Nassr Jelang ACL Elite, Ada Ronaldo Jr?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261226174216-142-1443188/pelatih-panggil-pemain-muda-al-nassr-jelang-acl-elite-ada-ronaldo-jr",
+      "publishedAt": "2026-12-26T10:51:31.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "VIDEO: Warga Malaysia dan Singapura Ramai-Ramai Liburan ke Batam",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261225175830-400-1442966/video-warga-malaysia-dan-singapura-ramai-ramai-liburan-ke-batam",
-      "publishedAt": "2026-12-26T02:08:31.000Z",
-      "category": "Teknologi",
+      "title": "Video: Ekonomi Kelas Menengah Tertekan, Pemerintah Punya Strategi Ini!",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261217160048-8-795143/video-ekonomi-kelas-menengah-tertekan-pemerintah-punya-strategi-ini",
+      "publishedAt": "2026-12-26T11:00:03.000Z",
+      "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Literasi digital harus perhatikan CABE (2)",
+      "title": "Okupansi penerbangan Jember-Denpasar capai 95 persen saat libur Nataru",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5937635/literasi-digital-harus-perhatikan-cabe-2",
-      "publishedAt": "2026-12-26T01:59:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Nadal fokus jadikan akademi tenis proyek global, Lombok masuk ekspansi",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5937737/nadal-fokus-jadikan-akademi-tenis-proyek-global-lombok-masuk-ekspansi",
-      "publishedAt": "2026-12-26T01:56:18.000Z",
-      "category": "Internasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Gencatan senjata Natal berakhir, Rusia-Ukraina saling tuduh melanggar",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5937734/gencatan-senjata-natal-berakhir-rusia-ukraina-saling-tuduh-melanggar",
-      "publishedAt": "2026-12-26T01:50:20.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Mensos Evaluasi Tata Kelola Sekolah Rakyat Usai Siswa Tewas di Sungai",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261226084156-20-1443032/mensos-evaluasi-tata-kelola-sekolah-rakyat-usai-siswa-tewas-di-sungai",
-      "publishedAt": "2026-12-26T01:45:06.000Z",
+      "url": "https://www.antaranews.com/berita/5938142/okupansi-penerbangan-jember-denpasar-capai-95-persen-saat-libur-nataru",
+      "publishedAt": "2026-12-26T10:38:13.000Z",
       "category": "Teknologi",
       "trendScore": 74,
       "coverageCount": 1
