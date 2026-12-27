@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-27T08:59:19.705Z",
+  "updatedAt": "2026-12-27T17:00:14.076Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Polisi Terima 14 Laporan Kasus Dugaan Penipuan Tiket Konser BTS",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261227125135-12-1443323/polisi-terima-14-laporan-kasus-dugaan-penipuan-tiket-konser-bts",
-      "publishedAt": "2026-12-27T05:55:43.000Z",
-      "category": "Nasional",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "Korlantas prediksi arus balik Natal masyarakat mulai Minggu siang",
+      "title": "Wapres tunjuk eks Mendes Eko Putro Sandjojo sebagai Plt. Setwapres",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938676/korlantas-prediksi-arus-balik-natal-masyarakat-mulai-minggu-siang",
-      "publishedAt": "2026-12-27T06:07:35.000Z",
+      "url": "https://www.antaranews.com/berita/5939006/wapres-tunjuk-eks-mendes-eko-putro-sandjojo-sebagai-plt-setwapres",
+      "publishedAt": "2026-12-27T14:19:28.000Z",
       "category": "Teknologi",
       "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "718 Orang Berhasil Dievakuasi dari Insiden KMP Tribuana 1",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261227114048-4-797487/718-orang-berhasil-dievakuasi-dari-insiden-kmp-tribuana-1",
-      "publishedAt": "2026-12-27T06:45:48.000Z",
-      "category": "Umum",
-      "trendScore": 82,
-      "coverageCount": 3
-    },
-    {
-      "title": "Teater musikal Maipa Deapati gambaran kisah cinta dan kesetiaan dari Makassar",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/foto/5938796/teater-musikal-maipa-deapati-gambaran-kisah-cinta-dan-kesetiaan-dari-makassar",
-      "publishedAt": "2026-12-27T08:54:05.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Protes pemerintahan baru Israel di Tel Aviv berujung bentrok",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5938757/protes-pemerintahan-baru-israel-di-tel-aviv-berujung-bentrok",
-      "publishedAt": "2026-12-27T08:52:59.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Ekonom: Portal NADI untuk perbaiki tata kelola ekspor perlu didukung",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938790/ekonom-portal-nadi-untuk-perbaiki-tata-kelola-ekspor-perlu-didukung",
-      "publishedAt": "2026-12-27T08:49:48.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "KAI Semarang pastikan jalur aman dilewati perjalanan KA",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938787/kai-semarang-pastikan-jalur-aman-dilewati-perjalanan-ka",
-      "publishedAt": "2026-12-27T08:44:30.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Korban Penipuan Tiket BTS Capai 118 Orang, Total Kerugian Rp1,52 M",
+      "title": "Kata-kata Tolic usai Persib Gagal Menang di Kandang",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261227153102-12-1443350/korban-penipuan-tiket-bts-capai-118-orang-total-kerugian-rp152-m",
-      "publishedAt": "2026-12-27T08:36:11.000Z",
+      "url": "https://www.cnnindonesia.com/olahraga/20261227231728-142-1443452/kata-kata-tolic-usai-persib-gagal-menang-di-kandang",
+      "publishedAt": "2026-12-27T16:40:15.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "KAI Semarang catat 557.142 penumpang saat libur Natal",
+      "title": "ARMY senang Indonesia sambut hangat konser BTS World Tour Arirang",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938772/kai-semarang-catat-557142-penumpang-saat-libur-natal",
-      "publishedAt": "2026-12-27T08:34:51.000Z",
+      "url": "https://www.antaranews.com/berita/5939096/army-senang-indonesia-sambut-hangat-konser-bts-world-tour-arirang",
+      "publishedAt": "2026-12-27T16:31:45.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Abdul Mu’ti: Muhammadiyah berkembang menjadi gerakan internasional",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939093/abdul-muti-muhammadiyah-berkembang-menjadi-gerakan-internasional",
+      "publishedAt": "2026-12-27T16:20:43.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Caleb Wilson kembali main usai absen 20 pertandingan",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939090/caleb-wilson-kembali-main-usai-absen-20-pertandingan",
+      "publishedAt": "2026-12-27T16:06:51.000Z",
       "category": "Teknologi",
       "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pelatih Persita ingin pemain pertahankan konsistensi saat hadapi Arema",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939084/pelatih-persita-ingin-pemain-pertahankan-konsistensi-saat-hadapi-arema",
+      "publishedAt": "2026-12-27T15:54:49.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Trail Blazers datangkan kembali Gary Trent Jr. untuk perkuat skuad",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939078/trail-blazers-datangkan-kembali-gary-trent-jr-untuk-perkuat-skuad",
+      "publishedAt": "2026-12-27T15:50:33.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Hasil Liga Inggris: Joao Pedro Hattrick, Chelsea Gilas Coventry 3-1",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261227223949-142-1443448/hasil-liga-inggris-joao-pedro-hattrick-chelsea-gilas-coventry-3-1",
+      "publishedAt": "2026-12-27T15:56:28.000Z",
+      "category": "Olahraga",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "LeBron James ukir sejarah usai lawan anak sendiri dalam laga NBA",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939075/lebron-james-ukir-sejarah-usai-lawan-anak-sendiri-dalam-laga-nba",
+      "publishedAt": "2026-12-27T15:43:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
       "coverageCount": 1
     }
   ]
