@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:02:04.524Z",
+  "updatedAt": "2026-12-27T01:40:57.279Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
@@ -9,7 +9,7 @@
       "url": "https://www.antaranews.com/berita/5938385/hooligan-jadi-lagu-pembuka-konser-arirang-di-jakarta",
       "publishedAt": "2026-12-26T16:41:48.000Z",
       "category": "Olahraga",
-      "trendScore": 81,
+      "trendScore": 76,
       "coverageCount": 2
     },
     {
@@ -18,70 +18,70 @@
       "url": "https://www.antaranews.com/berita/5938361/tidak-kebagian-tiket-ribuan-army-ramaikan-konser-bts-di-luar-gbk",
       "publishedAt": "2026-12-26T16:06:57.000Z",
       "category": "Teknologi",
-      "trendScore": 80,
+      "trendScore": 76,
       "coverageCount": 2
     },
     {
-      "title": "Konser BTS hari pertama berakhir, lalu lintas padat di sekitar GBK",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938388/konser-bts-hari-pertama-berakhir-lalu-lintas-padat-di-sekitar-gbk",
-      "publishedAt": "2026-12-26T16:47:33.000Z",
-      "category": "Umum",
-      "trendScore": 78,
-      "coverageCount": 3
-    },
-    {
-      "title": "Akhir pekan, Prabowo diskusi dengan akademisi ekonomi di Hambalang",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5938298/akhir-pekan-prabowo-diskusi-dengan-akademisi-ekonomi-di-hambalang",
-      "publishedAt": "2026-12-26T14:00:42.000Z",
-      "category": "Ekonomi",
-      "trendScore": 77,
-      "coverageCount": 2
-    },
-    {
-      "title": "Setara Salmon, Ikan Kembung Jadi Pilihan yang Baik Buat Kesehatan Otak",
+      "title": "Pancing Kekuatan Terbaik MU, Pochettino Beri Libur Natal",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261223150142-262-1442343/setara-salmon-ikan-kembung-jadi-pilihan-yang-baik-buat-kesehatan-otak",
-      "publishedAt": "2026-12-26T21:30:29.000Z",
+      "url": "https://www.cnnindonesia.com/olahraga/20261227080620-142-1443254/pancing-kekuatan-terbaik-mu-pochettino-beri-libur-natal",
+      "publishedAt": "2026-12-27T01:30:20.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Hasil Liga Inggris: Liverpool Gagal Menang di Markas Hull",
+      "title": "'Dosa' Angkatan Laut Australia Sampai Ditetapkan Iran Sebagai Teroris",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261227040940-142-1443232/hasil-liga-inggris-liverpool-gagal-menang-di-markas-hull",
-      "publishedAt": "2026-12-26T21:16:12.000Z",
-      "category": "Olahraga",
-      "trendScore": 74,
+      "url": "https://www.cnnindonesia.com/internasional/20261227080156-120-1443253/dosa-angkatan-laut-australia-sampai-ditetapkan-iran-sebagai-teroris",
+      "publishedAt": "2026-12-27T01:20:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "AI Dinilai Lampaui Manusia, Bos OpenAI Minta Badan Pengawas Pemerintah",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/teknologi/20261226134624-192-1443089/ai-dinilai-lampaui-manusia-bos-openai-minta-badan-pengawas-pemerintah",
-      "publishedAt": "2026-12-26T20:30:09.000Z",
+      "title": "Bukan Cuma Lucu, Ini 7 Manfaat Punya Kucing di Rumah Menurut Sains",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/lifestyle/20261227072111-33-797457/bukan-cuma-lucu-ini-7-manfaat-punya-kucing-di-rumah-menurut-sains",
+      "publishedAt": "2026-12-27T01:30:11.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Agar nikel Indonesia diserap pasar kendaraan listrik",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5938487/agar-nikel-indonesia-diserap-pasar-kendaraan-listrik",
+      "publishedAt": "2026-12-27T01:10:30.000Z",
       "category": "Nasional",
-      "trendScore": 73,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "300 Ribu Data Warga Jepang Terancam usai Serangan Siber ke Portal Ini",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261226180718-113-1443192/300-ribu-data-warga-jepang-terancam-usai-serangan-siber-ke-portal-ini",
-      "publishedAt": "2026-12-26T19:30:15.000Z",
+      "title": "BYD Denza N8 capai produksi 10.000 unit dalam 44 hari",
+      "source": "ANTARA",
+      "url": "https://otomotif.antaranews.com/berita/5938481/byd-denza-n8-capai-produksi-10000-unit-dalam-44-hari",
+      "publishedAt": "2026-12-27T01:06:42.000Z",
       "category": "Teknologi",
-      "trendScore": 72,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Jadwal Liga Inggris Hari Ini, Minggu 27 Desember: Ada MU dan Chelsea",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261226152314-142-1443133/jadwal-liga-inggris-hari-ini-minggu-27-desember-ada-mu-dan-chelsea",
-      "publishedAt": "2026-12-26T19:15:47.000Z",
-      "category": "Olahraga",
-      "trendScore": 72,
+      "title": "Pendukung Hizbullah blokir jalan menuju bandara internasional Beirut",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5938478/pendukung-hizbullah-blokir-jalan-menuju-bandara-internasional-beirut",
+      "publishedAt": "2026-12-27T01:00:40.000Z",
+      "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Akhir pekan diwarnai hujan ringan hingga sedang di sebagian wilayah RI",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5938472/akhir-pekan-diwarnai-hujan-ringan-hingga-sedang-di-sebagian-wilayah-ri",
+      "publishedAt": "2026-12-27T00:52:44.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
