@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-27T22:27:53.032Z",
+  "updatedAt": "2026-12-28T06:56:15.693Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Hasil Liga Inggris: Joao Pedro Hattrick, Chelsea Gilas Coventry 3-1",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261227223949-142-1443448/hasil-liga-inggris-joao-pedro-hattrick-chelsea-gilas-coventry-3-1",
-      "publishedAt": "2026-12-27T15:56:28.000Z",
-      "category": "Olahraga",
-      "trendScore": 79,
-      "coverageCount": 2
-    },
-    {
-      "title": "Wapres tunjuk eks Mendes Eko Putro Sandjojo sebagai Plt. Setwapres",
+      "title": "Polisi tegaskan informasi jenazah SS dibawa ke Singapura adalah hoaks",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939006/wapres-tunjuk-eks-mendes-eko-putro-sandjojo-sebagai-plt-setwapres",
-      "publishedAt": "2026-12-27T14:19:28.000Z",
-      "category": "Teknologi",
-      "trendScore": 77,
-      "coverageCount": 2
-    },
-    {
-      "title": "Arsenal gagal menjauh di puncak usai ditahan imbang Crystal Palace 1-1",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939147/arsenal-gagal-menjauh-di-puncak-usai-ditahan-imbang-crystal-palace-1-1",
-      "publishedAt": "2026-12-27T22:13:41.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Jalur Kereta Trans-Siberia Terpanjang di Dunia 9.288 Kilometer",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/gaya-hidup/20261227141021-269-1443332/jalur-kereta-trans-siberia-terpanjang-di-dunia-9288-kilometer",
-      "publishedAt": "2026-12-27T22:15:59.000Z",
-      "category": "Internasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Harga Calo Bikin Nyesek, Tiket Konser BTS Capai Rp10 Juta",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/hiburan/20261227181047-227-1443389/harga-calo-bikin-nyesek-tiket-konser-bts-capai-rp10-juta",
-      "publishedAt": "2026-12-27T22:00:52.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Hasil Liga Inggris: Diwarnai Kontroversi, Arsenal Gagal Tekuk Palace",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261228045551-142-1443454/hasil-liga-inggris-diwarnai-kontroversi-arsenal-gagal-tekuk-palace",
-      "publishedAt": "2026-12-27T21:57:40.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Hasil Liga Inggris: MU Keluar dari Zona Degradasi usai Hajar Forest",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261228042511-142-1443453/hasil-liga-inggris-mu-keluar-dari-zona-degradasi-usai-hajar-forest",
-      "publishedAt": "2026-12-27T21:28:13.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Xabi Alonso sebut Joao Pedro sebagai salah satu striker terbaik dunia",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939135/xabi-alonso-sebut-joao-pedro-sebagai-salah-satu-striker-terbaik-dunia",
-      "publishedAt": "2026-12-27T20:42:59.000Z",
-      "category": "Teknologi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kementerian PU pastikan kesiapan tol Solo-Ngawi hadapi Libur Nataru",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939132/kementerian-pu-pastikan-kesiapan-tol-solo-ngawi-hadapi-libur-nataru",
-      "publishedAt": "2026-12-27T20:42:21.000Z",
+      "url": "https://www.antaranews.com/berita/5939588/polisi-tegaskan-informasi-jenazah-ss-dibawa-ke-singapura-adalah-hoaks",
+      "publishedAt": "2026-12-28T06:45:45.000Z",
       "category": "Nasional",
-      "trendScore": 73,
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Polisi prioritaskan pemulihan kerugian korban penipuan tiket BTS",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939573/polisi-prioritaskan-pemulihan-kerugian-korban-penipuan-tiket-bts",
+      "publishedAt": "2026-12-28T06:31:57.000Z",
+      "category": "Nasional",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pramono: BTS Tidak ke Balai Kota, Sudah Kunjungi Monas",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261228124123-20-1443600/pramono-bts-tidak-ke-balai-kota-sudah-kunjungi-monas",
+      "publishedAt": "2026-12-28T05:55:42.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Stasiun LRT Jakarta Proklamasi dan Matraman resmi beroperasi",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939582/stasiun-lrt-jakarta-proklamasi-dan-matraman-resmi-beroperasi",
+      "publishedAt": "2026-12-28T06:41:34.000Z",
+      "category": "Umum",
+      "trendScore": 85,
+      "coverageCount": 3
+    },
+    {
+      "title": "Media Asing Soroti Penipuan Tiket Konser BTS di Jakarta Capai Rp1,5 M",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261228090521-106-1443500/media-asing-soroti-penipuan-tiket-konser-bts-di-jakarta-capai-rp15-m",
+      "publishedAt": "2026-12-28T02:40:41.000Z",
+      "category": "Teknologi",
+      "trendScore": 82,
+      "coverageCount": 2
+    },
+    {
+      "title": "Wapres: Pemerintah buka pintu untuk swasta dukung pembangunan Papua",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939591/wapres-pemerintah-buka-pintu-untuk-swasta-dukung-pembangunan-papua",
+      "publishedAt": "2026-12-28T06:47:39.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "KPK umumkan tersangka kasus ATR/BPN telah selesai rehabilitasi di BNN",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5939579/kpk-umumkan-tersangka-kasus-atr-bpn-telah-selesai-rehabilitasi-di-bnn",
+      "publishedAt": "2026-12-28T06:36:41.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "BSU Rp600 Ribu untuk 55.796 Guru Madrasah Sudah Cair, Ini Cara Ceknya",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261228122515-532-1443583/bsu-rp600-ribu-untuk-55796-guru-madrasah-sudah-cair-ini-cara-ceknya",
+      "publishedAt": "2026-12-28T06:55:09.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "RUU Pemilu Segera Dibahas, DPR Minta MK Berhenti Tambah Putusan",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261228131431-32-1443613/ruu-pemilu-segera-dibahas-dpr-minta-mk-berhenti-tambah-putusan",
+      "publishedAt": "2026-12-28T06:37:46.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
