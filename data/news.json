@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-28T06:56:15.693Z",
+  "updatedAt": "2026-12-28T19:13:45.451Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Polisi tegaskan informasi jenazah SS dibawa ke Singapura adalah hoaks",
+      "title": "China kecam keras serangan militer AS ke Kuba",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939588/polisi-tegaskan-informasi-jenazah-ss-dibawa-ke-singapura-adalah-hoaks",
-      "publishedAt": "2026-12-28T06:45:45.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
+      "url": "https://www.antaranews.com/berita/5940506/china-kecam-keras-serangan-militer-as-ke-kuba",
+      "publishedAt": "2026-12-28T16:25:32.000Z",
+      "category": "Internasional",
+      "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Polisi prioritaskan pemulihan kerugian korban penipuan tiket BTS",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939573/polisi-prioritaskan-pemulihan-kerugian-korban-penipuan-tiket-bts",
-      "publishedAt": "2026-12-28T06:31:57.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Pramono: BTS Tidak ke Balai Kota, Sudah Kunjungi Monas",
+      "title": "Trump Sebut The Fed Musuh Terbesar AS: Bukan China atau Rusia",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261228124123-20-1443600/pramono-bts-tidak-ke-balai-kota-sudah-kunjungi-monas",
-      "publishedAt": "2026-12-28T05:55:42.000Z",
-      "category": "Teknologi",
-      "trendScore": 86,
+      "url": "https://www.cnnindonesia.com/ekonomi/20261228183552-532-1443810/trump-sebut-the-fed-musuh-terbesar-as-bukan-china-atau-rusia",
+      "publishedAt": "2026-12-28T12:07:25.000Z",
+      "category": "Internasional",
+      "trendScore": 79,
       "coverageCount": 2
     },
     {
-      "title": "Stasiun LRT Jakarta Proklamasi dan Matraman resmi beroperasi",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939582/stasiun-lrt-jakarta-proklamasi-dan-matraman-resmi-beroperasi",
-      "publishedAt": "2026-12-28T06:41:34.000Z",
-      "category": "Umum",
-      "trendScore": 85,
-      "coverageCount": 3
-    },
-    {
-      "title": "Media Asing Soroti Penipuan Tiket Konser BTS di Jakarta Capai Rp1,5 M",
+      "title": "Zero ODOL, Mendagri Minta Pemda Perkuat Regulasi dan Penegakan Hukum",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261228090521-106-1443500/media-asing-soroti-penipuan-tiket-konser-bts-di-jakarta-capai-rp15-m",
-      "publishedAt": "2026-12-28T02:40:41.000Z",
-      "category": "Teknologi",
-      "trendScore": 82,
+      "url": "https://www.cnnindonesia.com/nasional/20261228182908-633-1443804/zero-odol-mendagri-minta-pemda-perkuat-regulasi-penegakan-hukum",
+      "publishedAt": "2026-12-28T11:33:14.000Z",
+      "category": "Nasional",
+      "trendScore": 78,
       "coverageCount": 2
     },
     {
-      "title": "Wapres: Pemerintah buka pintu untuk swasta dukung pembangunan Papua",
+      "title": "Delapan gol lagi capai 1.000, Cristiano Ronaldo berharap tidak cedera",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939591/wapres-pemerintah-buka-pintu-untuk-swasta-dukung-pembangunan-papua",
-      "publishedAt": "2026-12-28T06:47:39.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "KPK umumkan tersangka kasus ATR/BPN telah selesai rehabilitasi di BNN",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5939579/kpk-umumkan-tersangka-kasus-atr-bpn-telah-selesai-rehabilitasi-di-bnn",
-      "publishedAt": "2026-12-28T06:36:41.000Z",
+      "url": "https://www.antaranews.com/berita/5940542/delapan-gol-lagi-capai-1000-cristiano-ronaldo-berharap-tidak-cedera",
+      "publishedAt": "2026-12-28T18:53:36.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "BSU Rp600 Ribu untuk 55.796 Guru Madrasah Sudah Cair, Ini Cara Ceknya",
+      "title": "Kubu Febrie Klaim Temuan Emas 74 Kg di Rumah Sentul Didramatisasi",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261228122515-532-1443583/bsu-rp600-ribu-untuk-55796-guru-madrasah-sudah-cair-ini-cara-ceknya",
-      "publishedAt": "2026-12-28T06:55:09.000Z",
+      "url": "https://www.cnnindonesia.com/nasional/20261228223726-12-1443872/kubu-febrie-klaim-temuan-emas-74-kg-di-rumah-sentul-didramatisasi",
+      "publishedAt": "2026-12-28T19:00:26.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "RUU Pemilu Segera Dibahas, DPR Minta MK Berhenti Tambah Putusan",
+      "title": "Jadwal Siaran Langsung KB Stars vs Korean Air di Liga Voli Korea",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261228131431-32-1443613/ruu-pemilu-segera-dibahas-dpr-minta-mk-berhenti-tambah-putusan",
-      "publishedAt": "2026-12-28T06:37:46.000Z",
+      "url": "https://www.cnnindonesia.com/olahraga/20261228155242-178-1443700/jadwal-siaran-langsung-kb-stars-vs-korean-air-di-liga-voli-korea",
+      "publishedAt": "2026-12-28T18:30:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Kesegaran jadi kunci ekspor bunga potong, dari Yunnan hingga Cianjur",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5940536/kesegaran-jadi-kunci-ekspor-bunga-potong-dari-yunnan-hingga-cianjur",
+      "publishedAt": "2026-12-28T17:49:19.000Z",
+      "category": "Ekonomi",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Menteri PU percepat penanganan banjir di Limapuluh Kota",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5940533/menteri-pu-percepat-penanganan-banjir-di-limapuluh-kota",
+      "publishedAt": "2026-12-28T17:27:27.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Denpasar Festival perkuat kolaborasi seni tradisi dan modern",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5940482/denpasar-festival-perkuat-kolaborasi-seni-tradisi-dan-modern",
+      "publishedAt": "2026-12-28T17:22:48.000Z",
+      "category": "Ekonomi",
+      "trendScore": 73,
       "coverageCount": 1
     }
   ]
