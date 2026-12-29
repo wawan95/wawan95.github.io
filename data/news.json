@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-29T12:47:34.537Z",
+  "updatedAt": "2026-12-29T21:19:43.338Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
+    {
+      "title": "VIDEO: Demo Kecam Serangan Amerika ke Kuba",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/tv/20261229194724-401-1444219/video-demo-kecam-serangan-amerika-ke-kuba",
+      "publishedAt": "2026-12-29T14:30:39.000Z",
+      "category": "Internasional",
+      "trendScore": 79,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pemerintah Kuba Siapkan Langkah Pastikan WNI Aman di Havana",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261229191747-134-1444199/pemerintah-kuba-siapkan-langkah-pastikan-wni-aman-di-havana",
+      "publishedAt": "2026-12-29T13:00:20.000Z",
+      "category": "Nasional",
+      "trendScore": 77,
+      "coverageCount": 2
+    },
+    {
+      "title": "Jakpro targetkan pembangunan LRT Jakarta fase 1C mulai berjalan 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5942111/jakpro-targetkan-pembangunan-lrt-jakarta-fase-1c-mulai-berjalan-2027",
+      "publishedAt": "2026-12-29T21:09:14.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "6 Resolusi Kesehatan 2027 Selain Diet dan Menurunkan Berat Badan",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20261218075807-284-1440283/6-resolusi-kesehatan-2027-selain-diet-dan-menurunkan-berat-badan",
+      "publishedAt": "2026-12-29T21:00:22.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
     {
       "title": "Pertamina Angkut 2,4 Juta Barel Minyak dari Aset di Malaysia-Aljazair",
       "source": "CNN Indonesia",
       "url": "https://www.cnnindonesia.com/ekonomi/20261229175829-85-1444166/pertamina-angkut-24-juta-barel-minyak-dari-aset-di-malaysia-aljazair",
       "publishedAt": "2026-12-29T11:37:59.000Z",
       "category": "Teknologi",
-      "trendScore": 86,
+      "trendScore": 75,
       "coverageCount": 2
     },
     {
-      "title": "Trump Sebut Kuba Ancam AS, Presiden Kuba Bantah Kembangkan Senjata",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261229131511-8-798076/trump-sebut-kuba-ancam-as-presiden-kuba-bantah-kembangkan-senjata",
-      "publishedAt": "2026-12-29T07:40:28.000Z",
-      "category": "Nasional",
-      "trendScore": 81,
-      "coverageCount": 2
-    },
-    {
-      "title": "Polri dan Bea Cukai amankan 163 kontainer bawang putih impor",
+      "title": "Menteri PU instruksikan Jembatan Lampahan dibangun lebih tinggi",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5941688/polri-dan-bea-cukai-amankan-163-kontainer-bawang-putih-impor",
-      "publishedAt": "2026-12-29T12:40:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "vivo Y700 Pro Max debut 5 Januari 2027, bawa baterai 12.300 mAh",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5941685/vivo-y700-pro-max-debut-5-januari-2027-bawa-baterai-12300-mah",
-      "publishedAt": "2026-12-29T12:36:36.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "VIDEO: Ancaman Siber Perbankan, Bagaimana Melindungi Dana Nasabah?",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261229191125-402-1444205/video-ancaman-siber-perbankan-bagaimana-melindungi-dana-nasabah",
-      "publishedAt": "2026-12-29T12:35:50.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Polisi Dalami Mahasiswa UNS Diduga Pelaku Kekerasan Verbal Seks Anak",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261229185727-20-1444191/polisi-dalami-mahasiswa-uns-diduga-pelaku-kekerasan-verbal-seks-anak",
-      "publishedAt": "2026-12-29T12:33:07.000Z",
+      "url": "https://www.antaranews.com/video/5942105/menteri-pu-instruksikan-jembatan-lampahan-dibangun-lebih-tinggi",
+      "publishedAt": "2026-12-29T20:25:23.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Video: China Kecam Undang-Undang Pengendalian Ekspor AS",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261229183423-8-798216/video-china-kecam-undang-undang-pengendalian-ekspor-as",
-      "publishedAt": "2026-12-29T12:40:02.000Z",
-      "category": "Ekonomi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Panas! Trump Sebut Taiwan Bagian dari China",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261228170909-4-797849/panas-trump-sebut-taiwan-bagian-dari-china",
-      "publishedAt": "2026-12-29T12:40:00.000Z",
+      "title": "363 Ribu Warga RI Kerja di Luar Negeri Pada 2026, Terbanyak ke Taiwan",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261229063917-92-1443889/363-ribu-warga-ri-kerja-di-luar-negeri-pada-2026-terbanyak-ke-taiwan",
+      "publishedAt": "2026-12-29T20:45:05.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Video: Marak Serangan Siber, OJK Perkuat Pengawasan Digital 24 Jam",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261229183207-8-798215/video-marak-serangan-siber-ojk-perkuat-pengawasan-digital-24-jam",
-      "publishedAt": "2026-12-29T12:37:03.000Z",
+      "title": "Jadwal Liga Inggris: Arsenal, Liverpool, dan MU Incar Poin Penuh",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261229164729-142-1444137/jadwal-liga-inggris-arsenal-liverpool-dan-mu-incar-poin-penuh",
+      "publishedAt": "2026-12-29T20:30:30.000Z",
+      "category": "Olahraga",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "LRT Jakarta catat penumpang sepanjang 2026 capai 2.115.042 orang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5942099/lrt-jakarta-catat-penumpang-sepanjang-2026-capai-2115042-orang",
+      "publishedAt": "2026-12-29T19:32:56.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
+      "trendScore": 73,
       "coverageCount": 1
     }
   ]
