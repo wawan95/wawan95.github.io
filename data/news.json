@@ -1,86 +1,86 @@
 {
-  "updatedAt": "2026-12-29T03:03:23.635Z",
+  "updatedAt": "2026-12-29T12:47:34.537Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Rupiah pada Selasa pagi melemah jadi Rp18.478 per dolar AS",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940734/rupiah-pada-selasa-pagi-melemah-jadi-rp18478-per-dolar-as",
-      "publishedAt": "2026-12-29T02:15:21.000Z",
-      "category": "Ekonomi",
-      "trendScore": 99,
-      "coverageCount": 3
-    },
-    {
-      "title": "Presiden Prabowo resmikan RSUP Jayapura",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/foto/5940740/presiden-prabowo-resmikan-rsup-jayapura",
-      "publishedAt": "2026-12-29T02:15:44.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Konsumsi BBM Naik Selama Natal, Pertamina Pastikan Layanan Optimal",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261229090349-4-797954/konsumsi-bbm-naik-selama-natal-pertamina-pastikan-layanan-optimal",
-      "publishedAt": "2026-12-29T02:06:09.000Z",
+      "title": "Pertamina Angkut 2,4 Juta Barel Minyak dari Aset di Malaysia-Aljazair",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261229175829-85-1444166/pertamina-angkut-24-juta-barel-minyak-dari-aset-di-malaysia-aljazair",
+      "publishedAt": "2026-12-29T11:37:59.000Z",
       "category": "Teknologi",
       "trendScore": 86,
       "coverageCount": 2
     },
     {
-      "title": "Sabah Tolak Klaim Filipina, Tetap Gabung Malaysia",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261229080237-113-1443904/sabah-tolak-klaim-filipina-tetap-gabung-malaysia",
-      "publishedAt": "2026-12-29T01:10:25.000Z",
-      "category": "Teknologi",
-      "trendScore": 85,
-      "coverageCount": 2
-    },
-    {
-      "title": "Presiden Prabowo direncanakan kunjungi Maluku Tenggara dan Tual",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940644/presiden-prabowo-direncanakan-kunjungi-maluku-tenggara-dan-tual",
-      "publishedAt": "2026-12-29T00:19:44.000Z",
+      "title": "Trump Sebut Kuba Ancam AS, Presiden Kuba Bantah Kembangkan Senjata",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261229131511-8-798076/trump-sebut-kuba-ancam-as-presiden-kuba-bantah-kembangkan-senjata",
+      "publishedAt": "2026-12-29T07:40:28.000Z",
       "category": "Nasional",
-      "trendScore": 84,
+      "trendScore": 81,
       "coverageCount": 2
     },
     {
-      "title": "Rupiah melemah seiring serangan militer AS terhadap Kuba",
+      "title": "Polri dan Bea Cukai amankan 163 kontainer bawang putih impor",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940758/rupiah-melemah-seiring-serangan-militer-as-terhadap-kuba",
-      "publishedAt": "2026-12-29T02:56:44.000Z",
+      "url": "https://www.antaranews.com/berita/5941688/polri-dan-bea-cukai-amankan-163-kontainer-bawang-putih-impor",
+      "publishedAt": "2026-12-29T12:40:00.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "vivo Y700 Pro Max debut 5 Januari 2027, bawa baterai 12.300 mAh",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5941685/vivo-y700-pro-max-debut-5-januari-2027-bawa-baterai-12300-mah",
+      "publishedAt": "2026-12-29T12:36:36.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "VIDEO: Ancaman Siber Perbankan, Bagaimana Melindungi Dana Nasabah?",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/tv/20261229191125-402-1444205/video-ancaman-siber-perbankan-bagaimana-melindungi-dana-nasabah",
+      "publishedAt": "2026-12-29T12:35:50.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Polisi Dalami Mahasiswa UNS Diduga Pelaku Kekerasan Verbal Seks Anak",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261229185727-20-1444191/polisi-dalami-mahasiswa-uns-diduga-pelaku-kekerasan-verbal-seks-anak",
+      "publishedAt": "2026-12-29T12:33:07.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Video: China Kecam Undang-Undang Pengendalian Ekspor AS",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261229183423-8-798216/video-china-kecam-undang-undang-pengendalian-ekspor-as",
+      "publishedAt": "2026-12-29T12:40:02.000Z",
       "category": "Ekonomi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Dengue mengintai di balik rumah yang ditinggal mudik",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940755/dengue-mengintai-di-balik-rumah-yang-ditinggal-mudik",
-      "publishedAt": "2026-12-29T02:42:08.000Z",
+      "title": "Panas! Trump Sebut Taiwan Bagian dari China",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261228170909-4-797849/panas-trump-sebut-taiwan-bagian-dari-china",
+      "publishedAt": "2026-12-29T12:40:00.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "349.868 pelanggan naik MRT Jakarta selama tarif Rp1 libur Natal 2026",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940752/349868-pelanggan-naik-mrt-jakarta-selama-tarif-rp1-libur-natal-2026",
-      "publishedAt": "2026-12-29T02:40:56.000Z",
+      "title": "Video: Marak Serangan Siber, OJK Perkuat Pengawasan Digital 24 Jam",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261229183207-8-798215/video-marak-serangan-siber-ojk-perkuat-pengawasan-digital-24-jam",
+      "publishedAt": "2026-12-29T12:37:03.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "AS serang Kuba, Indonesia tegaskan kedaulatan negara harus dihormati",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940749/as-serang-kuba-indonesia-tegaskan-kedaulatan-negara-harus-dihormati",
-      "publishedAt": "2026-12-29T02:40:13.000Z",
-      "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     }
