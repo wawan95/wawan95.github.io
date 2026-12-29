@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-28T19:13:45.451Z",
+  "updatedAt": "2026-12-29T03:03:23.635Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "China kecam keras serangan militer AS ke Kuba",
+      "title": "Rupiah pada Selasa pagi melemah jadi Rp18.478 per dolar AS",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940506/china-kecam-keras-serangan-militer-as-ke-kuba",
-      "publishedAt": "2026-12-28T16:25:32.000Z",
-      "category": "Internasional",
+      "url": "https://www.antaranews.com/berita/5940734/rupiah-pada-selasa-pagi-melemah-jadi-rp18478-per-dolar-as",
+      "publishedAt": "2026-12-29T02:15:21.000Z",
+      "category": "Ekonomi",
+      "trendScore": 99,
+      "coverageCount": 3
+    },
+    {
+      "title": "Presiden Prabowo resmikan RSUP Jayapura",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/foto/5940740/presiden-prabowo-resmikan-rsup-jayapura",
+      "publishedAt": "2026-12-29T02:15:44.000Z",
+      "category": "Nasional",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Konsumsi BBM Naik Selama Natal, Pertamina Pastikan Layanan Optimal",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261229090349-4-797954/konsumsi-bbm-naik-selama-natal-pertamina-pastikan-layanan-optimal",
+      "publishedAt": "2026-12-29T02:06:09.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Sabah Tolak Klaim Filipina, Tetap Gabung Malaysia",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261229080237-113-1443904/sabah-tolak-klaim-filipina-tetap-gabung-malaysia",
+      "publishedAt": "2026-12-29T01:10:25.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Presiden Prabowo direncanakan kunjungi Maluku Tenggara dan Tual",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5940644/presiden-prabowo-direncanakan-kunjungi-maluku-tenggara-dan-tual",
+      "publishedAt": "2026-12-29T00:19:44.000Z",
+      "category": "Nasional",
       "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Trump Sebut The Fed Musuh Terbesar AS: Bukan China atau Rusia",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261228183552-532-1443810/trump-sebut-the-fed-musuh-terbesar-as-bukan-china-atau-rusia",
-      "publishedAt": "2026-12-28T12:07:25.000Z",
-      "category": "Internasional",
-      "trendScore": 79,
-      "coverageCount": 2
-    },
-    {
-      "title": "Zero ODOL, Mendagri Minta Pemda Perkuat Regulasi dan Penegakan Hukum",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261228182908-633-1443804/zero-odol-mendagri-minta-pemda-perkuat-regulasi-penegakan-hukum",
-      "publishedAt": "2026-12-28T11:33:14.000Z",
-      "category": "Nasional",
-      "trendScore": 78,
-      "coverageCount": 2
-    },
-    {
-      "title": "Delapan gol lagi capai 1.000, Cristiano Ronaldo berharap tidak cedera",
+      "title": "Rupiah melemah seiring serangan militer AS terhadap Kuba",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940542/delapan-gol-lagi-capai-1000-cristiano-ronaldo-berharap-tidak-cedera",
-      "publishedAt": "2026-12-28T18:53:36.000Z",
+      "url": "https://www.antaranews.com/berita/5940758/rupiah-melemah-seiring-serangan-militer-as-terhadap-kuba",
+      "publishedAt": "2026-12-29T02:56:44.000Z",
+      "category": "Ekonomi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Dengue mengintai di balik rumah yang ditinggal mudik",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5940755/dengue-mengintai-di-balik-rumah-yang-ditinggal-mudik",
+      "publishedAt": "2026-12-29T02:42:08.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Kubu Febrie Klaim Temuan Emas 74 Kg di Rumah Sentul Didramatisasi",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261228223726-12-1443872/kubu-febrie-klaim-temuan-emas-74-kg-di-rumah-sentul-didramatisasi",
-      "publishedAt": "2026-12-28T19:00:26.000Z",
+      "title": "349.868 pelanggan naik MRT Jakarta selama tarif Rp1 libur Natal 2026",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5940752/349868-pelanggan-naik-mrt-jakarta-selama-tarif-rp1-libur-natal-2026",
+      "publishedAt": "2026-12-29T02:40:56.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Jadwal Siaran Langsung KB Stars vs Korean Air di Liga Voli Korea",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261228155242-178-1443700/jadwal-siaran-langsung-kb-stars-vs-korean-air-di-liga-voli-korea",
-      "publishedAt": "2026-12-28T18:30:00.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kesegaran jadi kunci ekspor bunga potong, dari Yunnan hingga Cianjur",
+      "title": "AS serang Kuba, Indonesia tegaskan kedaulatan negara harus dihormati",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940536/kesegaran-jadi-kunci-ekspor-bunga-potong-dari-yunnan-hingga-cianjur",
-      "publishedAt": "2026-12-28T17:49:19.000Z",
-      "category": "Ekonomi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Menteri PU percepat penanganan banjir di Limapuluh Kota",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5940533/menteri-pu-percepat-penanganan-banjir-di-limapuluh-kota",
-      "publishedAt": "2026-12-28T17:27:27.000Z",
+      "url": "https://www.antaranews.com/berita/5940749/as-serang-kuba-indonesia-tegaskan-kedaulatan-negara-harus-dihormati",
+      "publishedAt": "2026-12-29T02:40:13.000Z",
       "category": "Nasional",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "Denpasar Festival perkuat kolaborasi seni tradisi dan modern",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5940482/denpasar-festival-perkuat-kolaborasi-seni-tradisi-dan-modern",
-      "publishedAt": "2026-12-28T17:22:48.000Z",
-      "category": "Ekonomi",
-      "trendScore": 73,
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
