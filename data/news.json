@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-30T11:59:34.542Z",
+  "updatedAt": "2026-12-30T19:43:17.732Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Menlu Tata sampaikan kondisi terkini WNI di Kuba ke Presiden Prabowo",
+      "title": "OJK sebut tiga tersangka manipulasi saham DSSA masih dalam pengejaran",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5943173/menlu-tata-sampaikan-kondisi-terkini-wni-di-kuba-ke-presiden-prabowo",
-      "publishedAt": "2026-12-30T11:22:35.000Z",
-      "category": "Nasional",
-      "trendScore": 87,
-      "coverageCount": 2
-    },
-    {
-      "title": "Bareskrim bongkar dugaan manipulasi perdagangan saham DSSA",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943161/bareskrim-bongkar-dugaan-manipulasi-perdagangan-saham-dssa",
-      "publishedAt": "2026-12-30T10:54:28.000Z",
+      "url": "https://www.antaranews.com/berita/5943575/ojk-sebut-tiga-tersangka-manipulasi-saham-dssa-masih-dalam-pengejaran",
+      "publishedAt": "2026-12-30T14:54:30.000Z",
       "category": "Ekonomi",
-      "trendScore": 86,
+      "trendScore": 81,
       "coverageCount": 2
     },
     {
-      "title": "11 Perusahaan di British Virgin Keruk Rp10 T Kasus Goreng Saham DSSA",
+      "title": "VIDEO: Bareskrim Tetapkan 18 Tersangka Manipulasi Saham Dssa",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261230170240-12-1444550/11-perusahaan-di-british-virgin-keruk-rp10-t-kasus-goreng-saham-dssa",
-      "publishedAt": "2026-12-30T10:18:03.000Z",
+      "url": "https://www.cnnindonesia.com/tv/20261230193653-407-1444630/video-bareskrim-tetapkan-18-tersangka-manipulasi-saham-dssa",
+      "publishedAt": "2026-12-30T13:30:53.000Z",
       "category": "Ekonomi",
-      "trendScore": 85,
+      "trendScore": 80,
       "coverageCount": 2
     },
     {
-      "title": "IHSG Akhir 2026 Ditutup Menguat ke 5.151, Ada 204 Saham Hijau",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261230162306-92-1444527/ihsg-akhir-2026-ditutup-menguat-ke-5151-ada-204-saham-hijau",
-      "publishedAt": "2026-12-30T09:33:18.000Z",
-      "category": "Ekonomi",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "Ini Peran Dirut Supra Sekuritas di Kasus Manipulasi Saham DSSA",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261230161348-12-1444522/ini-peran-dirut-supra-sekuritas-di-kasus-manipulasi-saham-dssa",
-      "publishedAt": "2026-12-30T09:32:50.000Z",
-      "category": "Ekonomi",
-      "trendScore": 84,
-      "coverageCount": 2
-    },
-    {
-      "title": "Pemerintah Paparkan Capaian:Dari Desa Mandiri hingga Informasi Publik",
+      "title": "Dokter Kuba Terbanyak di Dunia - OJK Siapkan Private Placement di 2027",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261230150753-4-798482/pemerintah-paparkan-capaiandari-desa-mandiri-hingga-informasi-publik",
-      "publishedAt": "2026-12-30T08:13:10.000Z",
-      "category": "Nasional",
-      "trendScore": 83,
+      "url": "https://www.cnbcindonesia.com/news/20261230152841-8-798504/dokter-kuba-terbanyak-di-dunia--ojk-siapkan-private-placement-di-2027",
+      "publishedAt": "2026-12-30T11:00:28.000Z",
+      "category": "Internasional",
+      "trendScore": 77,
       "coverageCount": 2
     },
     {
-      "title": "OJK: Tak ada ruang praktik manipulatif di pasar modal RI",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943269/ojk-tak-ada-ruang-praktik-manipulatif-di-pasar-modal-ri",
-      "publishedAt": "2026-12-30T11:57:27.000Z",
-      "category": "Ekonomi",
+      "title": "289 Titik Keramaian Malam Tahun Baru 2027 di Bali",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261230202842-20-1444648/289-titik-keramaian-malam-tahun-baru-2027-di-bali",
+      "publishedAt": "2026-12-30T19:30:55.000Z",
+      "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Polisi salurkan 1.237 warga Sumsel ke dunia kerja",
+      "title": "Polda Sumsel periksa polisi diduga lindungi kartel narkoba Air Itam",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943260/polisi-salurkan-1237-warga-sumsel-ke-dunia-kerja",
-      "publishedAt": "2026-12-30T11:54:42.000Z",
+      "url": "https://www.antaranews.com/berita/5943692/polda-sumsel-periksa-polisi-diduga-lindungi-kartel-narkoba-air-itam",
+      "publishedAt": "2026-12-30T18:53:30.000Z",
       "category": "Nasional",
-      "trendScore": 75,
+      "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
-      "publishedAt": "2026-12-30T11:48:06.000Z",
+      "title": "Matricardi Jadi Pemain Persib dengan Menit Main Terbanyak, Eliano ke-2",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20261230224510-142-1444661/matricardi-jadi-pemain-persib-dengan-menit-main-terbanyak-eliano-ke-2",
+      "publishedAt": "2026-12-30T18:30:53.000Z",
+      "category": "Teknologi",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "CEO XPeng prediksi bisnis robot bakal lebih menguntungkan dari mobil",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5943680/ceo-xpeng-prediksi-bisnis-robot-bakal-lebih-menguntungkan-dari-mobil",
+      "publishedAt": "2026-12-30T17:35:18.000Z",
       "category": "Ekonomi",
-      "trendScore": 75,
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Aroma teh dan kopi Yunnan menembus pasar global",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5943677/aroma-teh-dan-kopi-yunnan-menembus-pasar-global",
+      "publishedAt": "2026-12-30T17:28:46.000Z",
+      "category": "Ekonomi",
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Kemenko Perekonomian: Subsidi rumah kelas menengah optimalkan FLPP",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5943674/kemenko-perekonomian-subsidi-rumah-kelas-menengah-optimalkan-flpp",
+      "publishedAt": "2026-12-30T17:26:11.000Z",
+      "category": "Ekonomi",
+      "trendScore": 72,
       "coverageCount": 1
     }
   ]
