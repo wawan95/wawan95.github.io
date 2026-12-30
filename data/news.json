@@ -1,85 +1,85 @@
 {
-  "updatedAt": "2026-12-30T02:47:32.950Z",
+  "updatedAt": "2026-12-30T11:59:34.542Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Rupiah pada Rabu pagi melemah jadi Rp18.476 per dolar AS",
+      "title": "Menlu Tata sampaikan kondisi terkini WNI di Kuba ke Presiden Prabowo",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5942312/rupiah-pada-rabu-pagi-melemah-jadi-rp18476-per-dolar-as",
-      "publishedAt": "2026-12-30T02:11:14.000Z",
-      "category": "Ekonomi",
+      "url": "https://www.antaranews.com/video/5943173/menlu-tata-sampaikan-kondisi-terkini-wni-di-kuba-ke-presiden-prabowo",
+      "publishedAt": "2026-12-30T11:22:35.000Z",
+      "category": "Nasional",
       "trendScore": 87,
       "coverageCount": 2
     },
     {
-      "title": "Potret Demo Kecam Serangan AS ke Kuba di Seluruh Dunia",
+      "title": "Bareskrim bongkar dugaan manipulasi perdagangan saham DSSA",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5943161/bareskrim-bongkar-dugaan-manipulasi-perdagangan-saham-dssa",
+      "publishedAt": "2026-12-30T10:54:28.000Z",
+      "category": "Ekonomi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "11 Perusahaan di British Virgin Keruk Rp10 T Kasus Goreng Saham DSSA",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261230170240-12-1444550/11-perusahaan-di-british-virgin-keruk-rp10-t-kasus-goreng-saham-dssa",
+      "publishedAt": "2026-12-30T10:18:03.000Z",
+      "category": "Ekonomi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "IHSG Akhir 2026 Ditutup Menguat ke 5.151, Ada 204 Saham Hijau",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261230162306-92-1444527/ihsg-akhir-2026-ditutup-menguat-ke-5151-ada-204-saham-hijau",
+      "publishedAt": "2026-12-30T09:33:18.000Z",
+      "category": "Ekonomi",
+      "trendScore": 84,
+      "coverageCount": 2
+    },
+    {
+      "title": "Ini Peran Dirut Supra Sekuritas di Kasus Manipulasi Saham DSSA",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20261230161348-12-1444522/ini-peran-dirut-supra-sekuritas-di-kasus-manipulasi-saham-dssa",
+      "publishedAt": "2026-12-30T09:32:50.000Z",
+      "category": "Ekonomi",
+      "trendScore": 84,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pemerintah Paparkan Capaian:Dari Desa Mandiri hingga Informasi Publik",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261229193901-7-798220/potret-demo-kecam-serangan-as-ke-kuba-di-seluruh-dunia",
-      "publishedAt": "2026-12-29T23:30:00.000Z",
-      "category": "Internasional",
+      "url": "https://www.cnbcindonesia.com/news/20261230150753-4-798482/pemerintah-paparkan-capaiandari-desa-mandiri-hingga-informasi-publik",
+      "publishedAt": "2026-12-30T08:13:10.000Z",
+      "category": "Nasional",
       "trendScore": 83,
       "coverageCount": 2
     },
     {
-      "title": "Ekonom: Perbaikan sasaran bertahap diperlukan bagi penyesuaian subsidi",
+      "title": "OJK: Tak ada ruang praktik manipulatif di pasar modal RI",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5942345/ekonom-perbaikan-sasaran-bertahap-diperlukan-bagi-penyesuaian-subsidi",
-      "publishedAt": "2026-12-30T02:41:33.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pemerintah mulai terapkan Zero ODOL secara serentak 1 Januari 2027",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5942342/pemerintah-mulai-terapkan-zero-odol-secara-serentak-1-januari-2027",
-      "publishedAt": "2026-12-30T02:37:50.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Membangun ekosistem migrasi aman bagi pekerja migran Indonesia",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5942339/membangun-ekosistem-migrasi-aman-bagi-pekerja-migran-indonesia",
-      "publishedAt": "2026-12-30T02:37:48.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kerugian capai Rp3,7 M, Polisi terima 45 laporan penipuan tiket BTS",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5942336/kerugian-capai-rp37-m-polisi-terima-45-laporan-penipuan-tiket-bts",
-      "publishedAt": "2026-12-30T02:29:22.000Z",
-      "category": "Nasional",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Rupiah melemah dipengaruhi nada The Fed yang masih \"hawkish\"",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5942327/rupiah-melemah-dipengaruhi-nada-the-fed-yang-masih-hawkish",
-      "publishedAt": "2026-12-30T02:24:30.000Z",
+      "url": "https://www.antaranews.com/berita/5943269/ojk-tak-ada-ruang-praktik-manipulatif-di-pasar-modal-ri",
+      "publishedAt": "2026-12-30T11:57:27.000Z",
       "category": "Ekonomi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "IHSG Rontok 40% di 2026, Asing Banyak Buang Saham-Saham Ini",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20261230091511-17-798302/ihsg-rontok-40-di-2026-asing-banyak-buang-saham-saham-ini",
-      "publishedAt": "2026-12-30T02:35:00.000Z",
-      "category": "Ekonomi",
+      "title": "Polisi salurkan 1.237 warga Sumsel ke dunia kerja",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5943260/polisi-salurkan-1237-warga-sumsel-ke-dunia-kerja",
+      "publishedAt": "2026-12-30T11:54:42.000Z",
+      "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Apa Itu Artex? Otak Serangan Siber yang Bikin Bank Sedunia Kewalahan",
+      "title": "Bareskrim Masih Kejar 3 DPO Kasus Goreng Saham DSSA",
       "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/tech/20261230090549-37-798299/apa-itu-artex-otak-serangan-siber-yang-bikin-bank-sedunia-kewalahan",
-      "publishedAt": "2026-12-30T02:30:00.000Z",
+      "url": "https://www.cnbcindonesia.com/market/20261230181637-17-798555/bareskrim-masih-kejar-3-dpo-kasus-goreng-saham-dssa",
+      "publishedAt": "2026-12-30T11:48:06.000Z",
       "category": "Ekonomi",
       "trendScore": 75,
       "coverageCount": 1
