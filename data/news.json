@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-30T19:43:17.732Z",
+  "updatedAt": "2026-12-31T01:07:57.195Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "OJK sebut tiga tersangka manipulasi saham DSSA masih dalam pengejaran",
+      "title": "KAI Jakarta tambah pemberhentian 21 KAJJ di Stasiun Jatinegara",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943575/ojk-sebut-tiga-tersangka-manipulasi-saham-dssa-masih-dalam-pengejaran",
-      "publishedAt": "2026-12-30T14:54:30.000Z",
-      "category": "Ekonomi",
-      "trendScore": 81,
-      "coverageCount": 2
-    },
-    {
-      "title": "VIDEO: Bareskrim Tetapkan 18 Tersangka Manipulasi Saham Dssa",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/tv/20261230193653-407-1444630/video-bareskrim-tetapkan-18-tersangka-manipulasi-saham-dssa",
-      "publishedAt": "2026-12-30T13:30:53.000Z",
-      "category": "Ekonomi",
-      "trendScore": 80,
-      "coverageCount": 2
-    },
-    {
-      "title": "Dokter Kuba Terbanyak di Dunia - OJK Siapkan Private Placement di 2027",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/news/20261230152841-8-798504/dokter-kuba-terbanyak-di-dunia--ojk-siapkan-private-placement-di-2027",
-      "publishedAt": "2026-12-30T11:00:28.000Z",
-      "category": "Internasional",
-      "trendScore": 77,
-      "coverageCount": 2
-    },
-    {
-      "title": "289 Titik Keramaian Malam Tahun Baru 2027 di Bali",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261230202842-20-1444648/289-titik-keramaian-malam-tahun-baru-2027-di-bali",
-      "publishedAt": "2026-12-30T19:30:55.000Z",
+      "url": "https://www.antaranews.com/berita/5943773/kai-jakarta-tambah-pemberhentian-21-kajj-di-stasiun-jatinegara",
+      "publishedAt": "2026-12-31T00:45:41.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Polda Sumsel periksa polisi diduga lindungi kartel narkoba Air Itam",
+      "title": "AS Klaim Sukses Bom Situs Drone Kuba, Tenyata Gudang Pabrik Kompor",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20261231075828-134-1444690/as-klaim-sukses-bom-situs-drone-kuba-tenyata-gudang-pabrik-kompor",
+      "publishedAt": "2026-12-31T01:01:02.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Petaka Sudah Muncul di Mana-Mana, Satu Dunia Diminta Siaga Penuh",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/tech/20261230144034-37-798460/petaka-sudah-muncul-di-mana-mana-satu-dunia-diminta-siaga-penuh",
+      "publishedAt": "2026-12-31T01:00:00.000Z",
+      "category": "Internasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Harga Batu Bara Membeku, India Beri kabar Baik Buat RI",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/research/20261231072235-128-798603/harga-batu-bara-membeku-india-beri-kabar-baik-buat-ri",
+      "publishedAt": "2026-12-31T00:45:30.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Gerai Samsat keliling tersedia di 14 wilayah Jadetabek pada Kamis",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943692/polda-sumsel-periksa-polisi-diduga-lindungi-kartel-narkoba-air-itam",
-      "publishedAt": "2026-12-30T18:53:30.000Z",
+      "url": "https://www.antaranews.com/berita/5943767/gerai-samsat-keliling-tersedia-di-14-wilayah-jadetabek-pada-kamis",
+      "publishedAt": "2026-12-31T00:33:16.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Akhir tahun, harga emas tiga jenama Pegadaian kompak turun",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5943764/akhir-tahun-harga-emas-tiga-jenama-pegadaian-kompak-turun",
+      "publishedAt": "2026-12-31T00:31:31.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "DKI kemarin, teknologi deteksi pohon hingga tarif KRL Jabodetabek Rp1",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5943758/dki-kemarin-teknologi-deteksi-pohon-hingga-tarif-krl-jabodetabek-rp1",
+      "publishedAt": "2026-12-31T00:24:01.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Kaleidoskop capaian Indonesia 2026 di berbagai sektor",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/video/5943407/kaleidoskop-capaian-indonesia-2026-di-berbagai-sektor",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
       "category": "Nasional",
       "trendScore": 74,
       "coverageCount": 1
     },
     {
-      "title": "Matricardi Jadi Pemain Persib dengan Menit Main Terbanyak, Eliano ke-2",
+      "title": "Megawati Buka Peluang Kembali ke Korea usai Tinggalkan Hillstate",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261230224510-142-1444661/matricardi-jadi-pemain-persib-dengan-menit-main-terbanyak-eliano-ke-2",
-      "publishedAt": "2026-12-30T18:30:53.000Z",
+      "url": "https://www.cnnindonesia.com/olahraga/20261231072257-178-1444684/megawati-buka-peluang-kembali-ke-korea-usai-tinggalkan-hillstate",
+      "publishedAt": "2026-12-31T00:36:35.000Z",
       "category": "Teknologi",
-      "trendScore": 73,
-      "coverageCount": 1
-    },
-    {
-      "title": "CEO XPeng prediksi bisnis robot bakal lebih menguntungkan dari mobil",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943680/ceo-xpeng-prediksi-bisnis-robot-bakal-lebih-menguntungkan-dari-mobil",
-      "publishedAt": "2026-12-30T17:35:18.000Z",
-      "category": "Ekonomi",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Aroma teh dan kopi Yunnan menembus pasar global",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943677/aroma-teh-dan-kopi-yunnan-menembus-pasar-global",
-      "publishedAt": "2026-12-30T17:28:46.000Z",
-      "category": "Ekonomi",
-      "trendScore": 72,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kemenko Perekonomian: Subsidi rumah kelas menengah optimalkan FLPP",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943674/kemenko-perekonomian-subsidi-rumah-kelas-menengah-optimalkan-flpp",
-      "publishedAt": "2026-12-30T17:26:11.000Z",
-      "category": "Ekonomi",
-      "trendScore": 72,
+      "trendScore": 74,
       "coverageCount": 1
     }
   ]
