@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-31T01:07:57.195Z",
+  "updatedAt": "2026-12-31T09:35:44.187Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "KAI Jakarta tambah pemberhentian 21 KAJJ di Stasiun Jatinegara",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943773/kai-jakarta-tambah-pemberhentian-21-kajj-di-stasiun-jatinegara",
-      "publishedAt": "2026-12-31T00:45:41.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "AS Klaim Sukses Bom Situs Drone Kuba, Tenyata Gudang Pabrik Kompor",
+      "title": "VIDEO: Menlu: 41 WNI di Kuba Dalam Kondisi Baik",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20261231075828-134-1444690/as-klaim-sukses-bom-situs-drone-kuba-tenyata-gudang-pabrik-kompor",
-      "publishedAt": "2026-12-31T01:01:02.000Z",
+      "url": "https://www.cnnindonesia.com/tv/20261231140251-400-1444864/video-menlu-41-wni-di-kuba-dalam-kondisi-baik",
+      "publishedAt": "2026-12-31T07:39:30.000Z",
+      "category": "Teknologi",
+      "trendScore": 85,
+      "coverageCount": 2
+    },
+    {
+      "title": "Putra Bungsu Presiden ke-3 RI BJ Habibie, Thareq Kemal, Meninggal",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261231120208-4-798756/putra-bungsu-presiden-ke-3-ri-bj-habibie-thareq-kemal-meninggal",
+      "publishedAt": "2026-12-31T06:01:40.000Z",
+      "category": "Nasional",
+      "trendScore": 83,
+      "coverageCount": 2
+    },
+    {
+      "title": "Polda Jatim sita aset TPPU narkotika senilai Rp71 miliar",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5944631/polda-jatim-sita-aset-tppu-narkotika-senilai-rp71-miliar",
+      "publishedAt": "2026-12-31T09:33:01.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Petaka Sudah Muncul di Mana-Mana, Satu Dunia Diminta Siaga Penuh",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/tech/20261230144034-37-798460/petaka-sudah-muncul-di-mana-mana-satu-dunia-diminta-siaga-penuh",
-      "publishedAt": "2026-12-31T01:00:00.000Z",
+      "title": "Intelijen AS nilai pemerintahan Kuba masih kokoh meski diserang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5944595/intelijen-as-nilai-pemerintahan-kuba-masih-kokoh-meski-diserang",
+      "publishedAt": "2026-12-31T09:26:56.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Tencent Cloud AI Gateway Luncurkan Versi Terbaru, Satukan Pengelolaan Panggilan AI dalam Satu Gerbang",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5944592/tencent-cloud-ai-gateway-luncurkan-versi-terbaru-satukan-pengelolaan-panggilan-ai-dalam-satu-gerbang",
+      "publishedAt": "2026-12-31T09:26:05.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Kasus tiket BTS tunjukkan tantangan perlindungan konsumen digital",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5944589/kasus-tiket-bts-tunjukkan-tantangan-perlindungan-konsumen-digital",
+      "publishedAt": "2026-12-31T09:25:37.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Xi dan Putin perkuat komitmen hubungan China-Rusia pada 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5944583/xi-dan-putin-perkuat-komitmen-hubungan-china-rusia-pada-2027",
+      "publishedAt": "2026-12-31T09:23:23.000Z",
       "category": "Internasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Harga Batu Bara Membeku, India Beri kabar Baik Buat RI",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/research/20261231072235-128-798603/harga-batu-bara-membeku-india-beri-kabar-baik-buat-ri",
-      "publishedAt": "2026-12-31T00:45:30.000Z",
+      "title": "KAI perluas fasilitas pengelolaan sampah di enam wilayah Daop 1",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5944568/kai-perluas-fasilitas-pengelolaan-sampah-di-enam-wilayah-daop-1",
+      "publishedAt": "2026-12-31T09:21:12.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Gerai Samsat keliling tersedia di 14 wilayah Jadetabek pada Kamis",
+      "title": "Thailand pilih Wat Arun jadi lokasi hitung mundur Tahun Baru 2027",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943767/gerai-samsat-keliling-tersedia-di-14-wilayah-jadetabek-pada-kamis",
-      "publishedAt": "2026-12-31T00:33:16.000Z",
+      "url": "https://www.antaranews.com/berita/5944565/thailand-pilih-wat-arun-jadi-lokasi-hitung-mundur-tahun-baru-2027",
+      "publishedAt": "2026-12-31T09:19:42.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Akhir tahun, harga emas tiga jenama Pegadaian kompak turun",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943764/akhir-tahun-harga-emas-tiga-jenama-pegadaian-kompak-turun",
-      "publishedAt": "2026-12-31T00:31:31.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "DKI kemarin, teknologi deteksi pohon hingga tarif KRL Jabodetabek Rp1",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5943758/dki-kemarin-teknologi-deteksi-pohon-hingga-tarif-krl-jabodetabek-rp1",
-      "publishedAt": "2026-12-31T00:24:01.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Kaleidoskop capaian Indonesia 2026 di berbagai sektor",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5943407/kaleidoskop-capaian-indonesia-2026-di-berbagai-sektor",
-      "publishedAt": "2026-12-31T00:00:00.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Megawati Buka Peluang Kembali ke Korea usai Tinggalkan Hillstate",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20261231072257-178-1444684/megawati-buka-peluang-kembali-ke-korea-usai-tinggalkan-hillstate",
-      "publishedAt": "2026-12-31T00:36:35.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
