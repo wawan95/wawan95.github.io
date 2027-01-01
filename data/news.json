@@ -1,87 +1,87 @@
 {
-  "updatedAt": "2026-12-31T23:43:45.580Z",
+  "updatedAt": "2027-01-01T07:14:10.444Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Presiden ajak masyarakat sambut 2027 dengan optimisme",
+      "title": "Trump sahkan larangan impor mobil China ke AS selama 15 tahun",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5945619/presiden-ajak-masyarakat-sambut-2027-dengan-optimisme",
-      "publishedAt": "2026-12-31T21:00:09.000Z",
+      "url": "https://www.antaranews.com/berita/5946091/trump-sahkan-larangan-impor-mobil-china-ke-as-selama-15-tahun",
+      "publishedAt": "2027-01-01T06:58:31.000Z",
+      "category": "Ekonomi",
+      "trendScore": 87,
+      "coverageCount": 2
+    },
+    {
+      "title": "Pagi 1 Januari 2027, Polisi Terapkan One Way Arah Puncak Bogor",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/nasional/20270101104948-20-1445147/pagi-1-januari-2027-polisi-terapkan-one-way-arah-puncak-bogor",
+      "publishedAt": "2027-01-01T04:05:27.000Z",
       "category": "Nasional",
       "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Presiden Prabowo: Selamat Tahun Baru 2027",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5945567/presiden-prabowo-selamat-tahun-baru-2027",
-      "publishedAt": "2026-12-31T17:32:53.000Z",
-      "category": "Nasional",
-      "trendScore": 80,
+      "title": "Siap-Siap! Westlife dan Maroon 5 Bakal Ramaikan 500 Tahun Jakarta",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/lifestyle/20270101090559-33-799050/siap-siap-westlife-dan-maroon-5-bakal-ramaikan-500-tahun-jakarta",
+      "publishedAt": "2027-01-01T04:35:02.000Z",
+      "category": "Teknologi",
+      "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Apa itu personalized wellness? Tren hidup sehat sesuai kebutuhan",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5945743/apa-itu-personalized-wellness-tren-hidup-sehat-sesuai-kebutuhan",
-      "publishedAt": "2026-12-31T23:39:44.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Tips mencegah diare akibat air dan makanan tercemar banjir",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5945731/tips-mencegah-diare-akibat-air-dan-makanan-tercemar-banjir",
-      "publishedAt": "2026-12-31T23:34:42.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Lontang-lantung di Liga Inggris, Garnacho Buka Hati ke AS Roma",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20270101062801-142-1445104/lontang-lantung-di-liga-inggris-garnacho-buka-hati-ke-as-roma",
-      "publishedAt": "2026-12-31T23:40:02.000Z",
-      "category": "Olahraga",
-      "trendScore": 75,
-      "coverageCount": 1
+      "title": "Ini Pesan Prabowo untuk Rakyat Indonesia di Tahun Baru 2027",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20270101080508-4-799023/ini-pesan-prabowo-untuk-rakyat-indonesia-di-tahun-baru-2027",
+      "publishedAt": "2027-01-01T03:30:08.000Z",
+      "category": "Nasional",
+      "trendScore": 83,
+      "coverageCount": 2
     },
     {
       "title": "Tarif Transjakarta Naik Jadi Rp5.000 Resmi Berlaku 2 Januari",
       "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/nasional/20261231191804-20-1445030/ongkos-transjakarta-rp5000-resmi-berlaku-2-januari-sabtu-masih-rp1",
+      "url": "https://www.cnnindonesia.com/nasional/20261231191804-20-1445030/ongkos-transjakarta-rp5000-resmi-berlaku-2-januari-jumat-masih-rp1",
       "publishedAt": "2026-12-31T23:30:44.000Z",
+      "category": "Teknologi",
+      "trendScore": 78,
+      "coverageCount": 2
+    },
+    {
+      "title": "Okupansi penginapan di Mandalika capai 90 persen saat Tahun Baru 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5946107/okupansi-penginapan-di-mandalika-capai-90-persen-saat-tahun-baru-2027",
+      "publishedAt": "2027-01-01T07:08:31.000Z",
       "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "6 penyebab kekurangan magnesium yang perlu diwaspadai",
+      "title": "Wamentan: Riset dan teknologi jadi penentu masa depan pertanian",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5945691/6-penyebab-kekurangan-magnesium-yang-perlu-diwaspadai",
-      "publishedAt": "2026-12-31T23:16:15.000Z",
+      "url": "https://www.antaranews.com/berita/5946103/wamentan-riset-dan-teknologi-jadi-penentu-masa-depan-pertanian",
+      "publishedAt": "2027-01-01T07:07:19.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Lama tidak olahraga saat liburan? Ini cara memulainya lagi",
+      "title": "Pengamat: Kiriman minyak dari Aljazair perkuat posisi global Pertamina",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5945663/lama-tidak-olahraga-saat-liburan-ini-cara-memulainya-lagi",
-      "publishedAt": "2026-12-31T22:59:33.000Z",
+      "url": "https://www.antaranews.com/berita/5946099/pengamat-kiriman-minyak-dari-aljazair-perkuat-posisi-global-pertamina",
+      "publishedAt": "2027-01-01T07:01:46.000Z",
       "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "Mengapa Kuba masih dipenuhi mobil klasik Amerika era 1950-an?",
+      "title": "KAI Commuter layani 1,3 juta pengguna saat malam Tahun Baru 2027",
       "source": "ANTARA",
-      "url": "https://otomotif.antaranews.com/berita/5945659/mengapa-kuba-masih-dipenuhi-mobil-klasik-amerika-era-1950-an",
-      "publishedAt": "2026-12-31T22:55:13.000Z",
-      "category": "Internasional",
-      "trendScore": 74,
+      "url": "https://www.antaranews.com/berita/5946095/kai-commuter-layani-13-juta-pengguna-saat-malam-tahun-baru-2027",
+      "publishedAt": "2027-01-01T06:59:08.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
       "coverageCount": 1
     }
   ]
