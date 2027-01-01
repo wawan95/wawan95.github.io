@@ -1,16 +1,70 @@
 {
-  "updatedAt": "2027-01-01T16:47:58.678Z",
+  "updatedAt": "2027-01-01T23:51:02.271Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
+    {
+      "title": "Jadwal Siaran Langsung Brighton vs MU di Liga Inggris",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20270101151315-142-1445219/jadwal-siaran-langsung-brighton-vs-mu-di-liga-inggris",
+      "publishedAt": "2027-01-01T19:20:29.000Z",
+      "category": "Olahraga",
+      "trendScore": 82,
+      "coverageCount": 2
+    },
     {
       "title": "Mau Pindah? Ini 10 Kota Paling Rendah Stres di Dunia",
       "source": "CNBC Indonesia",
       "url": "https://www.cnbcindonesia.com/lifestyle/20270101200046-33-799125/mau-pindah-ini-10-kota-paling-rendah-stres-di-dunia",
       "publishedAt": "2027-01-01T14:30:46.000Z",
       "category": "Internasional",
-      "trendScore": 85,
+      "trendScore": 76,
       "coverageCount": 2
+    },
+    {
+      "title": "Menteri Pendidikan Mundur Gegara Lakukan Penggalangan Dana",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20270102062809-4-799133/menteri-pendidikan-mundur-gegara-lakukan-penggalangan-dana",
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "category": "Nasional",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Masuk Tempat Wisata di Bandung Gratis Pakai Tiket Whoosh, Ini Caranya",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/gaya-hidup/20270101171536-269-1445257/masuk-tempat-wisata-di-bandung-gratis-pakai-tiket-whoosh-ini-caranya",
+      "publishedAt": "2027-01-01T23:00:20.000Z",
+      "category": "Teknologi",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Hasil Liga Inggris: Leeds United Kalahkan Everton",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20270102043850-142-1445325/hasil-liga-inggris-leeds-united-kalahkan-everton",
+      "publishedAt": "2027-01-01T21:57:07.000Z",
+      "category": "Olahraga",
+      "trendScore": 73,
+      "coverageCount": 1
+    },
+    {
+      "title": "Biaya Izin Tinggal Pekerja Asing Naik, Perusahaan Jepang Mulai Cemas",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/internasional/20270101175913-113-1445270/biaya-izin-tinggal-pekerja-asing-naik-perusahaan-jepang-mulai-cemas",
+      "publishedAt": "2027-01-01T21:30:46.000Z",
+      "category": "Teknologi",
+      "trendScore": 72,
+      "coverageCount": 1
+    },
+    {
+      "title": "Israr Megantara Masuk Nominasi Pemain Muda Terbaik Futsal Dunia 2026",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/olahraga/20270101231737-142-1445320/israr-megantara-masuk-nominasi-pemain-muda-terbaik-futsal-dunia-2026",
+      "publishedAt": "2027-01-01T20:15:29.000Z",
+      "category": "Teknologi",
+      "trendScore": 71,
+      "coverageCount": 1
     },
     {
       "title": "20 Bank Tutup Sepanjang 2026, Jawa Barat Paling Banyak",
@@ -18,70 +72,16 @@
       "url": "https://www.cnnindonesia.com/ekonomi/20270101154503-78-1445231/20-bank-tutup-sepanjang-2026-jawa-barat-paling-banyak",
       "publishedAt": "2027-01-01T09:00:46.000Z",
       "category": "Ekonomi",
-      "trendScore": 78,
+      "trendScore": 69,
       "coverageCount": 2
     },
     {
-      "title": "Jadwal Liga Prancis: Verdonk dkk jamu Strasbourg, PSG diuji Lens",
+      "title": "Iran bongkar jaringan penyalur senjata yang terkait Mossad",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5946699/jadwal-liga-prancis-verdonk-dkk-jamu-strasbourg-psg-diuji-lens",
-      "publishedAt": "2027-01-01T16:38:23.000Z",
-      "category": "Olahraga",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Jadwal Liga Italia: Inter hadapi Jay Idzes dkk, Lazio diuji Fiorentina",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5946695/jadwal-liga-italia-inter-hadapi-jay-idzes-dkk-lazio-diuji-fiorentina",
-      "publishedAt": "2027-01-01T16:24:56.000Z",
-      "category": "Olahraga",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Usai Larang Impor Mobil China, Trump Naikkan Tarif Mobil Kanada",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20270101190612-134-1445281/usai-larang-impor-mobil-china-trump-naikkan-tarif-mobil-kanada",
-      "publishedAt": "2027-01-01T16:25:25.000Z",
+      "url": "https://www.antaranews.com/berita/5946727/iran-bongkar-jaringan-penyalur-senjata-yang-terkait-mossad",
+      "publishedAt": "2027-01-01T18:35:38.000Z",
       "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 1
-    },
-    {
-      "title": "Fantastis! Tutup 2026, Harta Elon Musk Salip Nilai PDB Belgia-Samsung",
-      "source": "CNBC Indonesia",
-      "url": "https://www.cnbcindonesia.com/market/20270101124224-17-799064/fantastis-tutup-2026-harta-elon-musk-salip-nilai-pdb-belgia-samsung",
-      "publishedAt": "2027-01-01T07:00:43.000Z",
-      "category": "Teknologi",
-      "trendScore": 75,
-      "coverageCount": 2
-    },
-    {
-      "title": "Menteri PU targetkan akses jalan menuju SDN di Nagekeo rampung Agustus",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5946679/menteri-pu-targetkan-akses-jalan-menuju-sdn-di-nagekeo-rampung-agustus",
-      "publishedAt": "2027-01-01T16:02:19.000Z",
-      "category": "Nasional",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Jadwal Liga Inggris: MU diuji Brighton, Arsenal jamu Ipswich",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5946675/jadwal-liga-inggris-mu-diuji-brighton-arsenal-jamu-ipswich",
-      "publishedAt": "2027-01-01T15:58:32.000Z",
-      "category": "Olahraga",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Juara dunia Formula 1 Norris raih MBE dari Raja Charles III",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5946651/juara-dunia-formula-1-norris-raih-mbe-dari-raja-charles-iii",
-      "publishedAt": "2027-01-01T15:42:15.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
+      "trendScore": 68,
       "coverageCount": 1
     }
   ]
