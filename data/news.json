@@ -1,86 +1,86 @@
 {
-  "updatedAt": "2027-01-02T06:45:16.216Z",
+  "updatedAt": "2027-01-02T15:29:32.731Z",
   "isDemo": false,
   "rankingMethod": "freshness-relevance-cross-source",
   "articles": [
     {
-      "title": "Usai serang Iran, Trump sebut IRGC \"kanker\" yang harus dibasmi",
+      "title": "Bapanas siapkan 100 ribu ton kedelai untuk pasokan perajin tahu tempe",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5946923/usai-serang-iran-trump-sebut-irgc-kanker-yang-harus-dibasmi",
-      "publishedAt": "2027-01-02T04:03:27.000Z",
+      "url": "https://www.antaranews.com/berita/5947639/bapanas-siapkan-100-ribu-ton-kedelai-untuk-pasokan-perajin-tahu-tempe",
+      "publishedAt": "2027-01-02T14:33:01.000Z",
+      "category": "Teknologi",
+      "trendScore": 86,
+      "coverageCount": 2
+    },
+    {
+      "title": "Ipswich Town resmi tunjuk Rafael Benitez sebagai pelatih baru",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5947563/ipswich-town-resmi-tunjuk-rafael-benitez-sebagai-pelatih-baru",
+      "publishedAt": "2027-01-02T12:52:50.000Z",
       "category": "Teknologi",
       "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Iran Tutup Wilayah Udara Usai Serangan AS dan Israel",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/internasional/20270102074846-120-1445346/iran-tutup-wilayah-udara-usai-serangan-as-dan-israel",
-      "publishedAt": "2027-01-02T00:53:02.000Z",
+      "title": "Iran sebut 97 orang tewas, 389 lainnya terluka akibat serangan AS",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5947543/iran-sebut-97-orang-tewas-389-lainnya-terluka-akibat-serangan-as",
+      "publishedAt": "2027-01-02T12:27:07.000Z",
       "category": "Teknologi",
-      "trendScore": 80,
+      "trendScore": 84,
       "coverageCount": 2
     },
     {
-      "title": "Wapres imbau kolaborasi pastikan lompatan eksponensial Indonesia",
+      "title": "Pemerintah pastikan PLTS Cirata memenuhi pasokan listrik selama Nataru",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5947067/wapres-imbau-kolaborasi-pastikan-lompatan-eksponensial-indonesia",
-      "publishedAt": "2027-01-02T06:37:57.000Z",
+      "url": "https://www.antaranews.com/berita/5947695/pemerintah-pastikan-plts-cirata-memenuhi-pasokan-listrik-selama-nataru",
+      "publishedAt": "2027-01-02T15:25:00.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "17 ribu kendaraan menuju Puncak, polisi berlakukan sistem satu arah",
+      "title": "Pakar nilai larangan AS tak surutkan ekspansi otomotif China",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/video/5947035/17-ribu-kendaraan-menuju-puncak-polisi-berlakukan-sistem-satu-arah",
-      "publishedAt": "2027-01-02T06:22:27.000Z",
+      "url": "https://www.antaranews.com/berita/5947683/pakar-nilai-larangan-as-tak-surutkan-ekspansi-otomotif-china",
+      "publishedAt": "2027-01-02T15:17:09.000Z",
+      "category": "Teknologi",
+      "trendScore": 75,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pupuk Indonesia: Petani bisa tebus pupuk bersubsidi sejak hari pertama 2027",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5947671/pupuk-indonesia-petani-bisa-tebus-pupuk-bersubsidi-sejak-hari-pertama-2027",
+      "publishedAt": "2027-01-02T15:06:01.000Z",
       "category": "Nasional",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "BAMTC, Turnamen Pertama Pebulutangkis Indonesia di 2027",
-      "source": "CNN Indonesia",
-      "url": "https://www.cnnindonesia.com/olahraga/20270102125042-170-1445447/bamtc-turnamen-pertama-pebulutangkis-indonesia-di-2027",
-      "publishedAt": "2027-01-02T06:21:31.000Z",
-      "category": "Nasional",
+      "title": "Nonton Film Gratis Tak Harus di LK21, Ini 20 Aplikasi Legal",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/lifestyle/20270102174641-33-799224/nonton-film-gratis-tak-harus-di-lk21-ini-20-aplikasi-legal",
+      "publishedAt": "2027-01-02T15:10:41.000Z",
+      "category": "Teknologi",
       "trendScore": 75,
       "coverageCount": 1
     },
     {
-      "title": "KAI Daop 4 Semarang angkut gratis 1.652 motor selama libur Nataru",
+      "title": "Polisi tahan delapan tersangka penipuan tiket BTS, kerugian capai Rp5 M",
       "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5947047/kai-daop-4-semarang-angkut-gratis-1652-motor-selama-libur-nataru",
-      "publishedAt": "2027-01-02T06:13:23.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Arema: Kehadiran Iwan Budianto di agenda Asia tak berkaitan kongres",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5947043/arema-kehadiran-iwan-budianto-di-agenda-asia-tak-berkaitan-kongres",
-      "publishedAt": "2027-01-02T06:13:12.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Jumlah wisatawan yang beribur tahun baru di pantai Anyer terus meningkat",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/foto/5947039/jumlah-wisatawan-yang-beribur-tahun-baru-di-pantai-anyer-terus-meningkat",
-      "publishedAt": "2027-01-02T06:10:42.000Z",
-      "category": "Teknologi",
-      "trendScore": 74,
-      "coverageCount": 1
-    },
-    {
-      "title": "Pemprov Jatim perkuat kerja sama hukum dengan Kejati",
-      "source": "ANTARA",
-      "url": "https://www.antaranews.com/berita/5947031/pemprov-jatim-perkuat-kerja-sama-hukum-dengan-kejati",
-      "publishedAt": "2027-01-02T06:06:42.000Z",
+      "url": "https://www.antaranews.com/berita/5947651/polisi-tahan-delapan-tersangka-penipuan-tiket-bts-kerugian-capai-rp5-m",
+      "publishedAt": "2027-01-02T14:43:07.000Z",
       "category": "Nasional",
+      "trendScore": 74,
+      "coverageCount": 1
+    },
+    {
+      "title": "Pemimpin Eropa serukan deeskalasi konflik AS-Israel dan Iran",
+      "source": "ANTARA",
+      "url": "https://www.antaranews.com/berita/5947647/pemimpin-eropa-serukan-deeskalasi-konflik-as-israel-dan-iran",
+      "publishedAt": "2027-01-02T14:39:52.000Z",
+      "category": "Internasional",
       "trendScore": 74,
       "coverageCount": 1
     }
